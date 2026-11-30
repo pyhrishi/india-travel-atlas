@@ -3345,6 +3345,1398 @@
     "veg": true,
     "when": "Afternoon"
    }
+  },
+  {
+   "n": 174,
+   "name": "Jama Masjid, Agra",
+   "district": "Agra",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 27.181,
+   "lng": 78.015,
+   "why": "1648 mosque built by Shah Jahan's daughter Jahanara beside the old bazaar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 175,
+   "name": "Kinari Bazaar",
+   "district": "Agra",
+   "category": "Market",
+   "g": "culture",
+   "lat": 27.183,
+   "lng": 78.014,
+   "why": "Old Agra's packed lanes of wedding trims, spices and sweets",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 176,
+   "name": "Mariam's Tomb",
+   "district": "Agra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.229,
+   "lng": 77.962,
+   "why": "Tomb of Akbar's wife near Sikandra, in a quiet garden",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 177,
+   "name": "Guru ka Taal",
+   "district": "Agra",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 27.216,
+   "lng": 77.97,
+   "why": "Gurdwara where Guru Tegh Bahadur offered himself for arrest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 178,
+   "name": "Ram Bagh (Aram Bagh)",
+   "district": "Agra",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 27.203,
+   "lng": 78.03,
+   "why": "The oldest Mughal garden in India, laid out by Babur in 1528",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 179,
+   "name": "Taj Nature Walk",
+   "district": "Agra",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 27.169,
+   "lng": 78.05,
+   "why": "Wooded park with views of the Taj Mahal from its east side",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 180,
+   "name": "Jaswant ki Chhatri",
+   "district": "Agra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.198,
+   "lng": 78.018,
+   "why": "Rare Rajput cenotaph on the Yamuna in Mughal Agra",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 181,
+   "name": "Roman Catholic Cemetery, Agra",
+   "district": "Agra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.2,
+   "lng": 78.006,
+   "why": "Old cemetery with Mughal-style tombs of European adventurers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 182,
+   "name": "Sheroes Hangout",
+   "district": "Agra",
+   "category": "Café",
+   "g": "culture",
+   "lat": 27.166,
+   "lng": 78.05,
+   "why": "Café run by survivors of acid attacks, near the Taj",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 183,
+   "name": "Kusum Sarovar",
+   "district": "Mathura",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.513,
+   "lng": 77.463,
+   "why": "Sandstone ghats and chhatris of a 1764 tank on the Govardhan parikrama",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 184,
+   "name": "Radha Raman Temple",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.581,
+   "lng": 77.698,
+   "why": "1542 Vrindavan temple of a self-manifested Krishna image",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 185,
+   "name": "Madan Mohan Temple, Vrindavan",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.585,
+   "lng": 77.7,
+   "why": "Tall red sandstone temple above the Yamuna, one of Vrindavan's oldest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 186,
+   "name": "Govind Dev Temple, Vrindavan",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.5815,
+   "lng": 77.7015,
+   "why": "1590 red sandstone temple built by Raja Man Singh, partly ruined",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 187,
+   "name": "Rangji Temple, Vrindavan",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.58,
+   "lng": 77.702,
+   "why": "South Indian-style temple with a gopuram and a gold-plated pillar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 188,
+   "name": "Keshi Ghat",
+   "district": "Mathura",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 27.585,
+   "lng": 77.702,
+   "why": "Vrindavan's main ghat for evening aarti and boat rides",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 189,
+   "name": "Dwarkadhish Temple, Mathura",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.504,
+   "lng": 77.683,
+   "why": "1814 temple near Vishram Ghat famous for its swing festival",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 190,
+   "name": "Raman Reti, Mahavan",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.433,
+   "lng": 77.746,
+   "why": "Sandy grove where Krishna is said to have played as a child",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Baldeo (Dauji Temple)",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.415,
+   "lng": 77.82,
+   "why": "Temple of Balarama famous for its Huranga at Holi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 192,
+   "name": "Kokilavan Shani Temple",
+   "district": "Mathura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.73,
+   "lng": 77.4,
+   "why": "Forest Shani temple near Kosi, busy on Saturdays",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 193,
+   "name": "Mathura Peda",
+   "district": "Mathura",
+   "category": "Food",
+   "g": "culture",
+   "lat": 27.496,
+   "lng": 77.683,
+   "why": "Mathura's browned-milk pedas from shops near the Janmabhoomi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 194,
+   "name": "Tulsi Ghat",
+   "district": "Varanasi",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 25.289,
+   "lng": 83.007,
+   "why": "Ghat where Tulsidas wrote the Ramcharitmanas",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 195,
+   "name": "Kedar Ghat",
+   "district": "Varanasi",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 25.299,
+   "lng": 83.008,
+   "why": "Colourful ghat of a south Indian Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 196,
+   "name": "Panchganga Ghat",
+   "district": "Varanasi",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 25.317,
+   "lng": 83.017,
+   "why": "Ghat of five mythic rivers, crowned by Aurangzeb's Alamgir mosque",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 197,
+   "name": "Harishchandra Ghat",
+   "district": "Varanasi",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 25.297,
+   "lng": 83.008,
+   "why": "Varanasi's second cremation ghat",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 198,
+   "name": "Kaal Bhairav Temple, Varanasi",
+   "district": "Varanasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.32,
+   "lng": 83.013,
+   "why": "Temple of Kashi's guardian deity",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 199,
+   "name": "Bharat Mata Mandir",
+   "district": "Varanasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.32,
+   "lng": 82.993,
+   "why": "Temple holding a marble relief map of undivided India, opened by Gandhi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 200,
+   "name": "New Vishwanath Temple, BHU",
+   "district": "Varanasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.269,
+   "lng": 82.993,
+   "why": "Tall white marble temple in the Banaras Hindu University campus",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 201,
+   "name": "Chaukhandi Stupa",
+   "district": "Varanasi",
+   "category": "Stupa",
+   "g": "buddhist",
+   "lat": 25.37,
+   "lng": 83.023,
+   "why": "Brick stupa marking where the Buddha met his first five disciples",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 202,
+   "name": "Kabir Chaura Math",
+   "district": "Varanasi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.317,
+   "lng": 82.997,
+   "why": "Monastery at the home of the poet-saint Kabir",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 203,
+   "name": "Sant Ravidas Janmasthan, Seer Govardhan",
+   "district": "Varanasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.27,
+   "lng": 82.99,
+   "why": "Birthplace temple of the poet-saint Ravidas",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 204,
+   "name": "Alopi Devi Temple",
+   "district": "Prayagraj",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.443,
+   "lng": 81.858,
+   "why": "Shakti Peetha with no idol, only a wooden cradle",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 205,
+   "name": "Swaraj Bhawan",
+   "district": "Prayagraj",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 25.461,
+   "lng": 81.86,
+   "why": "Nehru family's first home, given to the Congress in 1930",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 206,
+   "name": "Muir College",
+   "district": "Prayagraj",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.47,
+   "lng": 81.859,
+   "why": "Indo-Saracenic university building with a tall minaret",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 207,
+   "name": "Bharadwaj Ashram",
+   "district": "Prayagraj",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.462,
+   "lng": 81.852,
+   "why": "Site where Rama visited the sage Bharadwaj",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 208,
+   "name": "Nageshwarnath Temple",
+   "district": "Ayodhya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.801,
+   "lng": 82.205,
+   "why": "Shiva temple said to be founded by Rama's son Kush",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 209,
+   "name": "Dashrath Mahal",
+   "district": "Ayodhya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.798,
+   "lng": 82.199,
+   "why": "Temple on the site of King Dashrath's palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 210,
+   "name": "Bharat Kund (Nandigram)",
+   "district": "Ayodhya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.69,
+   "lng": 82.15,
+   "why": "Where Bharata ruled with Rama's sandals during his exile",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Gurudwara Brahmkund, Ayodhya",
+   "district": "Ayodhya",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 26.8,
+   "lng": 82.2,
+   "why": "Gurdwara visited by three Sikh Gurus",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 212,
+   "name": "Bahu Begum ka Maqbara",
+   "district": "Ayodhya",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.779,
+   "lng": 82.134,
+   "why": "Tall Awadhi tomb of a Nawab's wife in Faizabad",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 213,
+   "name": "Safed Baradari & Kaiserbagh",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.854,
+   "lng": 80.938,
+   "why": "White mourning hall in the ruins of Wajid Ali Shah's Kaiserbagh palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 214,
+   "name": "Shah Najaf Imambara",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.859,
+   "lng": 80.946,
+   "why": "1818 imambara of Nawab Ghazi-ud-Din Haidar, lit up at Muharram",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 215,
+   "name": "Sikandar Bagh",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.86,
+   "lng": 80.952,
+   "why": "Walled garden of a fierce 1857 battle",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 216,
+   "name": "Satkhanda",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.871,
+   "lng": 80.909,
+   "why": "Unfinished leaning watchtower near the Husainabad clock tower",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 217,
+   "name": "Chattar Manzil",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.858,
+   "lng": 80.938,
+   "why": "Umbrella-topped Nawabi palace on the Gomti",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 218,
+   "name": "Janeshwar Mishra Park",
+   "district": "Lucknow",
+   "category": "Park",
+   "g": "culture",
+   "lat": 26.837,
+   "lng": 80.993,
+   "why": "One of Asia's largest city parks, with a lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 219,
+   "name": "Kukrail Forest & Gharial Centre",
+   "district": "Lucknow",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 26.915,
+   "lng": 80.988,
+   "why": "City forest with a gharial breeding centre",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 220,
+   "name": "Chandrika Devi Temple",
+   "district": "Lucknow",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.97,
+   "lng": 80.82,
+   "why": "Old goddess temple on the Gomti north of Lucknow",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Charbagh Railway Station",
+   "district": "Lucknow",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.832,
+   "lng": 80.922,
+   "why": "1914 station of Rajput and Mughal domes",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 222,
+   "name": "JK Temple, Kanpur",
+   "district": "Kanpur Nagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.48,
+   "lng": 80.305,
+   "why": "Modern marble temple of the Singhania family",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 223,
+   "name": "Nana Rao Park",
+   "district": "Kanpur Nagar",
+   "category": "Park",
+   "g": "heritage",
+   "lat": 26.474,
+   "lng": 80.353,
+   "why": "Park on the site of the 1857 Bibighar, renamed for Nana Sahib",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 224,
+   "name": "Bhitargaon Temple",
+   "district": "Kanpur Nagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.214,
+   "lng": 80.261,
+   "why": "5th-century Gupta brick temple, one of India's oldest standing temples",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 225,
+   "name": "Ashtabhuja & Kali Khoh",
+   "district": "Mirzapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.17,
+   "lng": 82.48,
+   "why": "Hill temples completing the Vindhyachal triangle",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 226,
+   "name": "Agori Fort",
+   "district": "Sonbhadra",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 24.48,
+   "lng": 83.04,
+   "why": "Fort at the meeting of the Son and Rihand",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 227,
+   "name": "Mukha Falls",
+   "district": "Sonbhadra",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 24.6,
+   "lng": 83.13,
+   "why": "Wide forest falls on the Belan river",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 228,
+   "name": "Latif Shah Dam",
+   "district": "Chandauli",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.2,
+   "lng": 83.25,
+   "why": "Old dam with a tomb in the Vindhyan foothills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 229,
+   "name": "Naugarh Fort",
+   "district": "Chandauli",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 24.84,
+   "lng": 83.32,
+   "why": "Forest fort in the Chandraprabha hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 230,
+   "name": "Bhitri Gupta Pillar",
+   "district": "Ghazipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.55,
+   "lng": 83.33,
+   "why": "Pillar inscribed by Skandagupta about the Hun wars",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 231,
+   "name": "Durvasa Ashram",
+   "district": "Azamgarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.13,
+   "lng": 83.2,
+   "why": "Confluence ashram of the sage Durvasa",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 232,
+   "name": "Lal Darwaza Mosque",
+   "district": "Jaunpur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 25.745,
+   "lng": 82.688,
+   "why": "1447 mosque of the Sharqi queen Bibi Raje",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 233,
+   "name": "Jama Masjid, Jaunpur",
+   "district": "Jaunpur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 25.753,
+   "lng": 82.688,
+   "why": "Grand Sharqi mosque of 1470 with a towering propylon",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 234,
+   "name": "Shahi Qila, Jaunpur",
+   "district": "Jaunpur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 25.747,
+   "lng": 82.683,
+   "why": "Tughlaq fort above the Gomti",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 235,
+   "name": "Gorakhpur Rail Museum",
+   "district": "Gorakhpur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 26.75,
+   "lng": 83.37,
+   "why": "Railway museum of old engines and saloons",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "Kusmi Forest & Budhiya Mai",
+   "district": "Gorakhpur",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 26.78,
+   "lng": 83.42,
+   "why": "Sal forest with a goddess shrine reached by boat",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 237,
+   "name": "Imambara, Gorakhpur",
+   "district": "Gorakhpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.76,
+   "lng": 83.37,
+   "why": "1717 imambara with a gold and silver tazia",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 238,
+   "name": "Wat Thai Kushinagar",
+   "district": "Kushinagar",
+   "category": "Temple",
+   "g": "buddhist",
+   "lat": 26.742,
+   "lng": 83.889,
+   "why": "Thai-style Buddhist temple and gardens",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 239,
+   "name": "Jetavana",
+   "district": "Shravasti",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 27.518,
+   "lng": 82.045,
+   "why": "Monastery garden where the Buddha spent many rainy seasons",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 240,
+   "name": "Dargah Salar Masud Ghazi",
+   "district": "Bahraich",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 27.58,
+   "lng": 81.6,
+   "why": "11th-century shrine with a big summer fair",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 241,
+   "name": "Misrikh",
+   "district": "Sitapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.43,
+   "lng": 80.53,
+   "why": "Tank where the sage Dadhichi gave his bones to the gods",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 242,
+   "name": "Chuka Beach (Sharda Sagar)",
+   "district": "Pilibhit",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 28.62,
+   "lng": 80.15,
+   "why": "Eco-huts on the Sharda reservoir inside Pilibhit Tiger Reserve",
+   "tier": "gem",
+   "months": [
+    11,
+    6
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 243,
+   "name": "Ahichhatra",
+   "district": "Bareilly",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.37,
+   "lng": 79.13,
+   "why": "Ruins of the ancient capital of north Panchala",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 244,
+   "name": "Rampur Jama Masjid",
+   "district": "Rampur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 28.81,
+   "lng": 79.03,
+   "why": "Nawabi mosque with gilded domes",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 245,
+   "name": "Amangarh Tiger Reserve",
+   "district": "Bijnor",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.55,
+   "lng": 78.62,
+   "why": "Forest buffer of Corbett on the UP side",
+   "tier": "gem",
+   "months": [
+    11,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 246,
+   "name": "Augharnath Temple",
+   "district": "Meerut",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.0,
+   "lng": 77.68,
+   "why": "Temple where Indian soldiers gathered before the 1857 uprising",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 247,
+   "name": "Shaheed Smarak, Meerut",
+   "district": "Meerut",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 28.99,
+   "lng": 77.7,
+   "why": "Memorial and museum of the 1857 revolt that began in Meerut",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 248,
+   "name": "Company Bagh, Saharanpur",
+   "district": "Saharanpur",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 29.97,
+   "lng": 77.55,
+   "why": "1817 botanical garden, one of India's oldest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 249,
+   "name": "Surajpur Wetland",
+   "district": "Gautam Buddha Nagar",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 28.53,
+   "lng": 77.5,
+   "why": "Lake and woodland of Greater Noida with winter birds",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 250,
+   "name": "Aligarh Fort",
+   "district": "Aligarh",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 27.92,
+   "lng": 78.08,
+   "why": "Fort captured by the British in 1803",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 251,
+   "name": "Sumer Singh Fort",
+   "district": "Etawah",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.78,
+   "lng": 79.03,
+   "why": "Riverside fort of the Chauhan chiefs",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 252,
+   "name": "Jhansi Government Museum",
+   "district": "Jhansi",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 25.46,
+   "lng": 78.58,
+   "why": "Museum of Bundelkhand sculpture and Rani Lakshmibai's era",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Parichha Dam",
+   "district": "Jhansi",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.5,
+   "lng": 78.77,
+   "why": "Betwa reservoir with boating and birds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 254,
+   "name": "Mata Tila Dam",
+   "district": "Lalitpur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.1,
+   "lng": 78.37,
+   "why": "Big Betwa reservoir on the MP border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 255,
+   "name": "Lanka Minar, Kalpi",
+   "district": "Jalaun",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 26.12,
+   "lng": 79.74,
+   "why": "Tall 19th-century tower painted with Ramayana figures",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 256,
+   "name": "Gorakhgiri",
+   "district": "Mahoba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.29,
+   "lng": 79.88,
+   "why": "Hill of caves where Guru Gorakhnath is said to have meditated",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 257,
+   "name": "Kakramath Temple",
+   "district": "Mahoba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.3,
+   "lng": 79.87,
+   "why": "Granite Chandela temple standing in a lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 258,
+   "name": "Ken River Shajar Stones",
+   "district": "Banda",
+   "category": "Craft",
+   "g": "culture",
+   "lat": 25.48,
+   "lng": 80.33,
+   "why": "Banda's GI-tagged agate stones with fern-like patterns",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 259,
+   "name": "Bharat Koop",
+   "district": "Chitrakoot",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.21,
+   "lng": 80.79,
+   "why": "Well where Bharata poured waters meant for Rama's coronation",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 260,
+   "name": "Rajapur",
+   "district": "Chitrakoot",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.38,
+   "lng": 81.13,
+   "why": "Yamuna town held to be Tulsidas's birthplace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [
