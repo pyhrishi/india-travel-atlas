@@ -4282,6 +4282,1862 @@
     "odds": "Leopards fair to good",
     "how": "Jeep safari"
    }
+  },
+  {
+   "n": 218,
+   "name": "Moti Doongri Ganesh Temple",
+   "district": "Jaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.892,
+   "lng": 75.815,
+   "why": "Jaipur's best-loved Ganesh temple below a small Scottish-style fort",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 219,
+   "name": "Govind Dev Ji Temple",
+   "district": "Jaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.929,
+   "lng": 75.824,
+   "why": "Krishna temple inside the City Palace grounds, crowded at each darshan",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 220,
+   "name": "Isarlat (Swargasuli)",
+   "district": "Jaipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.923,
+   "lng": 75.82,
+   "why": "Minaret of 1749 with the best view over the pink old city",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 221,
+   "name": "Chandpole & Kishanpole Bazaars",
+   "district": "Jaipur",
+   "category": "Market",
+   "g": "culture",
+   "lat": 26.924,
+   "lng": 75.813,
+   "why": "Old-city bazaars of brass, marble carvers and lac bangles",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 222,
+   "name": "Jawahar Kala Kendra",
+   "district": "Jaipur",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 26.892,
+   "lng": 75.809,
+   "why": "Charles Correa's arts centre laid out like the city's nine-square plan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 223,
+   "name": "Amrapali Museum",
+   "district": "Jaipur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 26.908,
+   "lng": 75.802,
+   "why": "Museum of Indian jewellery and silver objects",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Rambagh Palace",
+   "district": "Jaipur",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 26.898,
+   "lng": 75.808,
+   "why": "Former royal residence, now a hotel with gardens and a polo bar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 225,
+   "name": "Vidyadhar Garden",
+   "district": "Jaipur",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 26.908,
+   "lng": 75.858,
+   "why": "Terraced garden named after Jaipur's architect",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Galta's Surya Mandir & Chulgiri",
+   "district": "Jaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.918,
+   "lng": 75.877,
+   "why": "Hilltop Sun temple and Jain temple with views over Jaipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 227,
+   "name": "Masala Chowk",
+   "district": "Jaipur",
+   "category": "Food",
+   "g": "culture",
+   "lat": 26.918,
+   "lng": 75.818,
+   "why": "Open-air court of Jaipur's best-known street-food stalls",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Evening"
+  },
+  {
+   "n": 228,
+   "name": "Jagat Shiromani Temple",
+   "district": "Jaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.987,
+   "lng": 75.855,
+   "why": "Carved 17th-century Krishna temple in Amber town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 229,
+   "name": "Chomu Palace",
+   "district": "Jaipur",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 27.166,
+   "lng": 75.723,
+   "why": "Fortified palace north of Jaipur, now a heritage hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 230,
+   "name": "Dundlod Fort",
+   "district": "Jhunjhunu",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 27.86,
+   "lng": 75.23,
+   "why": "Painted fort-palace of the Shekhawati thakurs",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 231,
+   "name": "Mahansar",
+   "district": "Jhunjhunu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.23,
+   "lng": 75.25,
+   "why": "Village of the gold-painted Sone Chandi ki Haveli",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 232,
+   "name": "Alsisar",
+   "district": "Jhunjhunu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.3,
+   "lng": 75.29,
+   "why": "Painted village with a mahal that hosts a winter music festival",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 233,
+   "name": "Bissau",
+   "district": "Jhunjhunu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.24,
+   "lng": 75.08,
+   "why": "Small Shekhawati town with a fort and painted havelis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 234,
+   "name": "Lohargal",
+   "district": "Jhunjhunu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.8,
+   "lng": 75.29,
+   "why": "Pilgrimage spring in the Aravallis where the Pandavas' weapons are said to have melted",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 235,
+   "name": "Khetri Mahal",
+   "district": "Jhunjhunu",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 28.0,
+   "lng": 75.79,
+   "why": "Windy 18th-century palace of the Khetri thakurs, linked to Vivekananda",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "Mukundgarh",
+   "district": "Jhunjhunu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.0,
+   "lng": 75.24,
+   "why": "Fort town known for its handicraft market",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 237,
+   "name": "Lakshmangarh Fort",
+   "district": "Sikar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 27.82,
+   "lng": 75.03,
+   "why": "Hill fort above a grid-planned town of painted havelis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 238,
+   "name": "Jeen Mata Temple",
+   "district": "Sikar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.43,
+   "lng": 75.26,
+   "why": "Old goddess temple in the Aravalli hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 239,
+   "name": "Sakambhari Mata, Udaipurwati",
+   "district": "Jhunjhunu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.74,
+   "lng": 75.37,
+   "why": "Goddess shrine in a hill pass of the Aravallis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 240,
+   "name": "Ratangarh",
+   "district": "Churu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.08,
+   "lng": 74.62,
+   "why": "Desert town of a clock tower and painted havelis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 241,
+   "name": "Sardarshahar Havelis",
+   "district": "Churu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.44,
+   "lng": 74.49,
+   "why": "Town of large merchant havelis on the edge of the Thar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 242,
+   "name": "Kolayat",
+   "district": "Bikaner",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.83,
+   "lng": 72.95,
+   "why": "Lake town of ghats and temples, busy at the Kartik fair",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 243,
+   "name": "Devi Kund Sagar",
+   "district": "Bikaner",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.02,
+   "lng": 73.25,
+   "why": "Royal cenotaphs of the Bikaner rulers by a tank",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 244,
+   "name": "Kote Gate & Bhujia Shops",
+   "district": "Bikaner",
+   "category": "Food",
+   "g": "culture",
+   "lat": 28.018,
+   "lng": 73.312,
+   "why": "Bikaneri bhujia and rasgullas around the old city gate",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 245,
+   "name": "Ganga Government Museum",
+   "district": "Bikaner",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 28.015,
+   "lng": 73.313,
+   "why": "Museum of Harappan finds, sculpture and Bikaner paintings",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 246,
+   "name": "Shiv Bari Temple",
+   "district": "Bikaner",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.03,
+   "lng": 73.34,
+   "why": "19th-century red sandstone Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 247,
+   "name": "Jorbeer",
+   "district": "Bikaner",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 27.99,
+   "lng": 73.36,
+   "why": "Carcass dump that draws hundreds of vultures and eagles in winter",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 248,
+   "name": "Vyas Chhatri",
+   "district": "Jaisalmer",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.927,
+   "lng": 70.903,
+   "why": "Sunset cenotaphs facing the fort",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 249,
+   "name": "Desert Culture Centre & Museum",
+   "district": "Jaisalmer",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 26.916,
+   "lng": 70.917,
+   "why": "Small museum of desert life with an evening puppet show",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 250,
+   "name": "Ramdevra",
+   "district": "Jaisalmer",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.017,
+   "lng": 71.918,
+   "why": "Shrine of the folk saint Ramdev, revered across faiths, huge fair in Bhadrapad",
+   "tier": "top",
+   "months": [
+    8,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 251,
+   "name": "Pokaran Fort",
+   "district": "Jaisalmer",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.92,
+   "lng": 71.92,
+   "why": "Red sandstone fort of the Champawat Rathores",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 252,
+   "name": "Mool Sagar",
+   "district": "Jaisalmer",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 26.88,
+   "lng": 70.86,
+   "why": "Royal summer garden west of Jaisalmer",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Mahamandir",
+   "district": "Jodhpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.3,
+   "lng": 73.04,
+   "why": "Walled temple-town of 1812 with a 84-pillared hall",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 254,
+   "name": "Balsamand Lake Palace",
+   "district": "Jodhpur",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 26.34,
+   "lng": 73.0,
+   "why": "12th-century lake with a royal summer palace and gardens",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 255,
+   "name": "Umaid Garden & Museum",
+   "district": "Jodhpur",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 26.286,
+   "lng": 73.027,
+   "why": "Sardar Government Museum and zoo garden in the city",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 256,
+   "name": "Machia Biological Park",
+   "district": "Jodhpur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 26.3,
+   "lng": 72.98,
+   "why": "Desert wildlife park near Kaylana with a sunset point",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 257,
+   "name": "Fort Chanwa, Luni",
+   "district": "Jodhpur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.02,
+   "lng": 73.0,
+   "why": "Red sandstone fortress-hotel in a village of potters and weavers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 258,
+   "name": "Salawas Dhurrie Weavers",
+   "district": "Jodhpur",
+   "category": "Craft",
+   "g": "culture",
+   "lat": 26.13,
+   "lng": 73.01,
+   "why": "Village where cotton dhurries are woven on pit looms",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 259,
+   "name": "Makhaniya Lassi, Jodhpur",
+   "district": "Jodhpur",
+   "category": "Food",
+   "g": "culture",
+   "lat": 26.295,
+   "lng": 73.024,
+   "why": "Thick saffron lassi near the clock tower",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 260,
+   "name": "Ranisar & Padamsar",
+   "district": "Jodhpur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 26.3,
+   "lng": 73.02,
+   "why": "Twin 15th-century tanks below Mehrangarh",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 261,
+   "name": "Barmer Fort & Garh Temple",
+   "district": "Barmer",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 25.75,
+   "lng": 71.39,
+   "why": "Hill fort with a temple and views over the desert town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 262,
+   "name": "Bhinmal",
+   "district": "Jalore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.0,
+   "lng": 72.27,
+   "why": "Old capital with the Varaha Shyam temple, birthplace of the mathematician Brahmagupta",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 263,
+   "name": "Om Banna Shrine",
+   "district": "Pali",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.27,
+   "lng": 73.33,
+   "why": "Roadside shrine worshipping a motorcycle, on the Jodhpur–Pali highway",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 264,
+   "name": "Parshuram Mahadev",
+   "district": "Pali",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.3,
+   "lng": 73.58,
+   "why": "Cave Shiva temple in the Aravallis, reached by steps",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 265,
+   "name": "Narlai",
+   "district": "Pali",
+   "category": "Village",
+   "g": "heritage",
+   "lat": 25.28,
+   "lng": 73.53,
+   "why": "Village of temples below a granite hill, with a heritage lodge",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 266,
+   "name": "Rohet Garh",
+   "district": "Pali",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 25.93,
+   "lng": 73.07,
+   "why": "Lakeside fort-hotel where Bruce Chatwin wrote",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 267,
+   "name": "Sojat",
+   "district": "Pali",
+   "category": "Town",
+   "g": "culture",
+   "lat": 25.92,
+   "lng": 73.67,
+   "why": "Town famous for its mehendi (henna) fields",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 268,
+   "name": "Trevor's Tank",
+   "district": "Sirohi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.6,
+   "lng": 72.73,
+   "why": "Forest tank above Mount Abu for birds and sloth bears",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 269,
+   "name": "Sarneshwar Temple",
+   "district": "Sirohi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.89,
+   "lng": 72.85,
+   "why": "Fortified Shiva temple of the Sirohi rulers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 270,
+   "name": "Mirpur Jain Temple",
+   "district": "Sirohi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.94,
+   "lng": 72.89,
+   "why": "Rajasthan's oldest marble Jain temple, in a quiet valley",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 271,
+   "name": "Ahar Cenotaphs & Museum",
+   "district": "Udaipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.585,
+   "lng": 73.72,
+   "why": "Royal cenotaphs and a museum of the 4,000-year-old Ahar culture",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 272,
+   "name": "Vintage Car Collection",
+   "district": "Udaipur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.576,
+   "lng": 73.687,
+   "why": "Royal cars of the Mewar family in the Garden Hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 273,
+   "name": "Gulab Bagh",
+   "district": "Udaipur",
+   "category": "Garden",
+   "g": "heritage",
+   "lat": 24.572,
+   "lng": 73.69,
+   "why": "Rose garden and Saraswati Bhawan library",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 274,
+   "name": "Karni Mata Ropeway & Dudh Talai",
+   "district": "Udaipur",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 24.577,
+   "lng": 73.68,
+   "why": "Ropeway up Machhla Magra for sunset over Lake Pichola",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 275,
+   "name": "Bharatiya Lok Kala Mandal",
+   "district": "Udaipur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.588,
+   "lng": 73.693,
+   "why": "Folk-art museum with daily puppet shows",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 276,
+   "name": "Udai Sagar Lake",
+   "district": "Udaipur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 24.57,
+   "lng": 73.78,
+   "why": "1565 lake east of Udaipur, quieter than Pichola",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 277,
+   "name": "Ubeshwarji",
+   "district": "Udaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.62,
+   "lng": 73.57,
+   "why": "Shiva temple in the hills with a seasonal waterfall",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 278,
+   "name": "Hathi Pol Bazaar",
+   "district": "Udaipur",
+   "category": "Market",
+   "g": "culture",
+   "lat": 24.584,
+   "lng": 73.688,
+   "why": "Old-city market of miniature painters and textiles",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 279,
+   "name": "Rishabhdeo (Kesariyaji)",
+   "district": "Udaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.07,
+   "lng": 73.69,
+   "why": "Jain temple venerated by Jains, Hindus and Bhils, with saffron offerings",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 280,
+   "name": "Jagat Ambika Mata Temple",
+   "district": "Udaipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.37,
+   "lng": 73.87,
+   "why": "10th-century temple of exquisite sculpture, called the Khajuraho of Rajasthan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 281,
+   "name": "Zawar Mines",
+   "district": "Udaipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.35,
+   "lng": 73.72,
+   "why": "Site of the world's oldest known zinc smelting",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 282,
+   "name": "Phulwari ki Nal Sanctuary",
+   "district": "Udaipur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.07,
+   "lng": 73.3,
+   "why": "Teak and bamboo forest on the Gujarat border",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 283,
+   "name": "Dwarkadhish Temple, Kankroli",
+   "district": "Rajsamand",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.06,
+   "lng": 73.88,
+   "why": "Vaishnava temple on the banks of Rajsamand lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 284,
+   "name": "Charbhuja Temple",
+   "district": "Rajsamand",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.13,
+   "lng": 73.66,
+   "why": "Ancient four-armed Vishnu temple in the Aravallis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 285,
+   "name": "Deogarh Mahal",
+   "district": "Rajsamand",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 25.53,
+   "lng": 73.91,
+   "why": "17th-century palace of painted rooms, now a hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 286,
+   "name": "Salumbar Palace",
+   "district": "Salumbar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 24.13,
+   "lng": 74.04,
+   "why": "Hill-top palace of the Chundawat chiefs above a lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 287,
+   "name": "Bijaipur Castle",
+   "district": "Chittorgarh",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 24.85,
+   "lng": 75.05,
+   "why": "16th-century castle hotel near the Bassi sanctuary",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 288,
+   "name": "Matrikundiya",
+   "district": "Chittorgarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.02,
+   "lng": 74.47,
+   "why": "Riverside pilgrimage site called the Haridwar of Mewar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 289,
+   "name": "Harni Mahadev",
+   "district": "Bhilwara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.33,
+   "lng": 74.66,
+   "why": "Hillside Shiva temple and fair site",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 290,
+   "name": "Asind",
+   "district": "Bhilwara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.73,
+   "lng": 74.33,
+   "why": "Seat of the folk deity Devnarayan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 291,
+   "name": "Dabhai Kund",
+   "district": "Bundi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.43,
+   "lng": 75.65,
+   "why": "Bundi's biggest stepped tank, a maze of carved steps",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 292,
+   "name": "Nawal Sagar",
+   "district": "Bundi",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.44,
+   "lng": 75.64,
+   "why": "Square lake below the palace with a half-sunk Varuna temple",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 293,
+   "name": "Rameshwar Mahadev Falls",
+   "district": "Bundi",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.4,
+   "lng": 75.53,
+   "why": "Cave temple and monsoon falls near Bundi",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 294,
+   "name": "Keshoraipatan",
+   "district": "Bundi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.29,
+   "lng": 75.94,
+   "why": "Riverside Vishnu temple on the Chambal",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 295,
+   "name": "Indragarh Fort",
+   "district": "Bundi",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 25.71,
+   "lng": 76.02,
+   "why": "Hill fort with a goddess temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 296,
+   "name": "Kishore Sagar & Jagmandir",
+   "district": "Kota",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.177,
+   "lng": 75.84,
+   "why": "Kota's old lake with a red island palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 297,
+   "name": "Abheda Mahal",
+   "district": "Kota",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 25.12,
+   "lng": 75.84,
+   "why": "Small lake palace with crocodiles in the pond",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 298,
+   "name": "Kansua Temple",
+   "district": "Kota",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.16,
+   "lng": 75.89,
+   "why": "8th-century Shiva temple with a 1,000-linga stone",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 299,
+   "name": "Bhitariya Kund",
+   "district": "Kota",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.21,
+   "lng": 75.83,
+   "why": "Chambal-side garden pond",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 300,
+   "name": "Kakuni Temples",
+   "district": "Baran",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.68,
+   "lng": 76.58,
+   "why": "Ruined 8th–10th-century temples on the Parwan river",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 301,
+   "name": "Kapil Dhara Falls",
+   "district": "Baran",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.2,
+   "lng": 77.12,
+   "why": "Forest falls near Shahabad, with a cow-face spring",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 302,
+   "name": "Sorsan Grasslands",
+   "district": "Baran",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 25.1,
+   "lng": 76.28,
+   "why": "Grasslands for blackbuck and wintering birds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 303,
+   "name": "Jhalrapatan Sun Temple",
+   "district": "Jhalawar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.54,
+   "lng": 76.16,
+   "why": "10th-century Sun temple in the 'city of temple bells'",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 304,
+   "name": "Binnayaga Caves",
+   "district": "Jhalawar",
+   "category": "Caves",
+   "g": "buddhist",
+   "lat": 24.8,
+   "lng": 76.11,
+   "why": "Buddhist rock-cut caves near Kolvi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 305,
+   "name": "Tonk Hathi Bhata",
+   "district": "Tonk",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 26.03,
+   "lng": 75.85,
+   "why": "Life-size elephant carved from a single rock",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 306,
+   "name": "Rajmahal, Tonk",
+   "district": "Tonk",
+   "category": "River",
+   "g": "water",
+   "lat": 25.92,
+   "lng": 75.42,
+   "why": "Banas riverside beaches and a small palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 307,
+   "name": "Timangarh Fort",
+   "district": "Karauli",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.38,
+   "lng": 77.08,
+   "why": "Ruined fort full of carved temple fragments",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 308,
+   "name": "Mandrayal Fort",
+   "district": "Karauli",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.24,
+   "lng": 77.08,
+   "why": "Chambal-edge fort above the ravines",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 309,
+   "name": "Ajabgarh",
+   "district": "Alwar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 27.13,
+   "lng": 76.29,
+   "why": "Ruined fort town near Bhangarh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 310,
+   "name": "Kankwari Fort",
+   "district": "Alwar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 27.29,
+   "lng": 76.4,
+   "why": "Fort inside Sariska where Aurangzeb imprisoned Dara Shikoh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 311,
+   "name": "Garbhaji Falls",
+   "district": "Alwar",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 27.53,
+   "lng": 76.53,
+   "why": "Monsoon falls in the hills near Alwar",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 312,
+   "name": "Vijay Mandir Palace",
+   "district": "Alwar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 27.5,
+   "lng": 76.55,
+   "why": "1918 palace by a lake, shaped like a ship",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 313,
+   "name": "Talvriksh",
+   "district": "Alwar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.4,
+   "lng": 76.3,
+   "why": "Hot and cold springs with a temple inside Sariska's buffer",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 314,
+   "name": "Jaisamand Lake, Alwar",
+   "district": "Alwar",
+   "category": "Lake",
+   "g": "water",
+   "lat": 27.52,
+   "lng": 76.62,
+   "why": "Lake with a 1910 dam and royal pavilions",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 315,
+   "name": "Ganga Mandir, Bharatpur",
+   "district": "Bharatpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.215,
+   "lng": 77.49,
+   "why": "Carved sandstone temple built over 90 years",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 316,
+   "name": "Shergarh Fort",
+   "district": "Dholpur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.67,
+   "lng": 77.88,
+   "why": "Fort of Sher Shah Suri above the Chambal",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 317,
+   "name": "Talab-e-Shahi",
+   "district": "Dholpur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 26.88,
+   "lng": 77.78,
+   "why": "Mughal lake palace of 1617 with winter waterbirds",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 318,
+   "name": "Van Vihar Sanctuary",
+   "district": "Dholpur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 26.63,
+   "lng": 77.74,
+   "why": "Plateau forest of the old Dholpur rulers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 319,
+   "name": "Ajmer Government Museum",
+   "district": "Ajmer",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 26.457,
+   "lng": 74.629,
+   "why": "Museum in Akbar's palace where Jahangir received Sir Thomas Roe",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 320,
+   "name": "Prithviraj Smarak",
+   "district": "Ajmer",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 26.44,
+   "lng": 74.61,
+   "why": "Hill memorial to Prithviraj Chauhan with a city view",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 321,
+   "name": "Foy Sagar",
+   "district": "Ajmer",
+   "category": "Lake",
+   "g": "water",
+   "lat": 26.48,
+   "lng": 74.6,
+   "why": "Lake of 1892 west of Ajmer",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 322,
+   "name": "Nareli Jain Temple",
+   "district": "Ajmer",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.43,
+   "lng": 74.69,
+   "why": "Modern hillside Jain temple complex of white marble",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 323,
+   "name": "Gondolao Lake, Kishangarh",
+   "district": "Ajmer",
+   "category": "Lake",
+   "g": "water",
+   "lat": 26.58,
+   "lng": 74.86,
+   "why": "Lake below Kishangarh fort, the setting of Bani Thani paintings",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 324,
+   "name": "Roopangarh Fort",
+   "district": "Ajmer",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.8,
+   "lng": 74.85,
+   "why": "17th-century fort, the old Kishangarh capital, now a hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Overnight"
+  },
+  {
+   "n": 325,
+   "name": "Rangji Temple, Pushkar",
+   "district": "Ajmer",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.49,
+   "lng": 74.555,
+   "why": "Temple mixing Rajput, Mughal and south Indian styles",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 326,
+   "name": "Didwana Salt Lake",
+   "district": "Didwana-Kuchaman",
+   "category": "Lake",
+   "g": "water",
+   "lat": 27.4,
+   "lng": 74.57,
+   "why": "Salt lake worked since medieval times",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 327,
+   "name": "Gogamedi",
+   "district": "Hanumangarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.05,
+   "lng": 74.62,
+   "why": "Shrine of the snake-god Gogaji, with a big fair in August",
+   "tier": "gem",
+   "months": [
+    8,
+    8
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 328,
+   "name": "Pallu Brahmani Mata",
+   "district": "Hanumangarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.93,
+   "lng": 74.21,
+   "why": "Old goddess temple on a desert mound",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 329,
+   "name": "Mahi Dam",
+   "district": "Banswara",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.6,
+   "lng": 74.53,
+   "why": "Big reservoir that floods into Banswara's 'hundred islands'",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 330,
+   "name": "Arthuna Temples",
+   "district": "Banswara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.5,
+   "lng": 74.1,
+   "why": "11th–12th-century Paramara temple ruins",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 331,
+   "name": "Kagdi Pick-up Weir",
+   "district": "Banswara",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.55,
+   "lng": 74.45,
+   "why": "Waterfront garden on the Mahi canal",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 332,
+   "name": "Deo Somnath",
+   "district": "Dungarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.95,
+   "lng": 73.74,
+   "why": "12th-century Shiva temple of stone held without mortar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 333,
+   "name": "Galiakot Dargah",
+   "district": "Dungarpur",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 23.53,
+   "lng": 74.02,
+   "why": "Shrine of Syedi Fakhruddin, pilgrimage centre of the Dawoodi Bohras",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

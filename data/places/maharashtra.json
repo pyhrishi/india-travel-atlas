@@ -9062,6 +9062,438 @@
     4
    ],
    "time": "Half day"
+  },
+  {
+   "n": 492,
+   "name": "Dronagiri Fort & Peerwadi Beach",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.86,
+   "lng": 72.93,
+   "why": "Ruined Portuguese hill fort and a quiet beach at Uran",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 493,
+   "name": "Navi Mumbai Flamingo Lakes",
+   "district": "Thane",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 19.03,
+   "lng": 73.02,
+   "why": "Lakes and mudflats at Nerul where thousands of flamingos feed",
+   "tier": "top",
+   "months": [
+    1,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 494,
+   "name": "Pandavkada Falls, Kharghar",
+   "district": "Raigad",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 19.04,
+   "lng": 73.08,
+   "why": "Monsoon falls off the Kharghar hills",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 495,
+   "name": "Belapur Fort",
+   "district": "Thane",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.023,
+   "lng": 73.04,
+   "why": "Restored 16th-century fort on a hillock in Navi Mumbai",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 496,
+   "name": "Aksa & Marve Beaches",
+   "district": "Mumbai Suburban",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 19.185,
+   "lng": 72.794,
+   "why": "Quieter beaches of Malad's west coast",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 497,
+   "name": "Shahapur Ashoka Waterfall",
+   "district": "Thane",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 19.43,
+   "lng": 73.36,
+   "why": "Forest falls near Vihigaon in the monsoon",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 498,
+   "name": "Kaldurg",
+   "district": "Palghar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.69,
+   "lng": 72.86,
+   "why": "Hill fort with a short climb above Palghar town",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 499,
+   "name": "Kohoj Fort",
+   "district": "Palghar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.67,
+   "lng": 73.05,
+   "why": "Fort with rock-cut human figures on the summit",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 500,
+   "name": "Daitya Sudan Temple, Lonar",
+   "district": "Buldhana",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.98,
+   "lng": 76.51,
+   "why": "Chalukya-era carved temple in Lonar town by the crater",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 501,
+   "name": "Ramdham, Manesar",
+   "district": "Nagpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.42,
+   "lng": 79.23,
+   "why": "Large Ramayana-themed temple complex near Ramtek",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 502,
+   "name": "Laxmi Vilas Palace, Kolhapur",
+   "district": "Kolhapur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.71,
+   "lng": 74.23,
+   "why": "Birthplace of the reformer-king Shahu Maharaj, now a museum",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 503,
+   "name": "Kasheli Kanakaditya Temple",
+   "district": "Ratnagiri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.8,
+   "lng": 73.37,
+   "why": "Rare old Sun temple of the Konkan in a creek village",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 504,
+   "name": "Sangam Mahuli",
+   "district": "Satara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.67,
+   "lng": 74.04,
+   "why": "Temples and ghats at the Krishna–Venna confluence",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 505,
+   "name": "Empress Garden",
+   "district": "Pune",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 18.505,
+   "lng": 73.895,
+   "why": "Old botanical garden of huge trees in Pune Cantonment",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 506,
+   "name": "Joshi's Museum of Miniature Railways",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.494,
+   "lng": 73.816,
+   "why": "Model railway with a miniature city, running on the hour",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 507,
+   "name": "Mastani's Tomb, Pabal",
+   "district": "Pune",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.82,
+   "lng": 74.06,
+   "why": "Simple grave of Mastani, Bajirao I's companion",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 508,
+   "name": "Kapaleshwar Temple, Nashik",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.007,
+   "lng": 73.793,
+   "why": "Shiva temple above Ramkund, unusual for having no Nandi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 509,
+   "name": "Songir Fort",
+   "district": "Dhule",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 21.03,
+   "lng": 74.8,
+   "why": "Hill fort on the old Mumbai–Agra road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 510,
+   "name": "Rajwade Sanshodhan Mandal",
+   "district": "Dhule",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 20.9,
+   "lng": 74.77,
+   "why": "Historian V K Rajwade's research library and museum",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 511,
+   "name": "Raj Rajeshwar Temple, Akola",
+   "district": "Akola",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.71,
+   "lng": 77.0,
+   "why": "Akola's old Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 512,
+   "name": "Gangakhed",
+   "district": "Parbhani",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.97,
+   "lng": 76.75,
+   "why": "Godavari town of the poet-saint Janabai",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 513,
+   "name": "Nilkantheshwar Temple, Nilanga",
+   "district": "Latur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.12,
+   "lng": 76.75,
+   "why": "Carved Chalukya-era Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 514,
+   "name": "Narayangad",
+   "district": "Beed",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.94,
+   "lng": 75.6,
+   "why": "Hill monastery-temple of the Warkari tradition",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 515,
+   "name": "Kamla Bhavani Temple, Karmala",
+   "district": "Solapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.4,
+   "lng": 75.19,
+   "why": "Goddess temple with a 96-step stepwell",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 516,
+   "name": "Ramdegi",
+   "district": "Chandrapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.28,
+   "lng": 79.27,
+   "why": "Forest temples and spring on the edge of Tadoba",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 517,
+   "name": "Somnoor Sangam",
+   "district": "Gadchiroli",
+   "category": "River",
+   "g": "water",
+   "lat": 18.85,
+   "lng": 79.95,
+   "why": "Remote confluence of the Godavari and Indravati",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 518,
+   "name": "Sagareshwar Beach, Vengurla",
+   "district": "Sindhudurg",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 15.85,
+   "lng": 73.63,
+   "why": "Long empty beach with a temple, north of Vengurla",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [
