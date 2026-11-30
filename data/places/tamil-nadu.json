@@ -4201,6 +4201,2454 @@
     "vibe": "Shore Temple at one end",
     "surf": "Beginner surf schools"
    }
+  },
+  {
+   "n": 209,
+   "name": "Vadapalani Murugan Temple",
+   "district": "Chennai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.052,
+   "lng": 80.212,
+   "why": "Chennai's busiest Murugan temple, the city's favourite wedding venue",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 210,
+   "name": "Parthasarathy Temple, Triplicane",
+   "district": "Chennai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.054,
+   "lng": 80.277,
+   "why": "8th-century Divya Desam of Krishna as Arjuna's charioteer",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "St Thomas Mount",
+   "district": "Chennai",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.994,
+   "lng": 80.198,
+   "why": "Hilltop church where the apostle Thomas is said to have been martyred",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 212,
+   "name": "Valluvar Kottam",
+   "district": "Chennai",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 13.05,
+   "lng": 80.24,
+   "why": "Stone chariot memorial to the poet Thiruvalluvar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 213,
+   "name": "Ashtalakshmi Temple",
+   "district": "Chennai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.999,
+   "lng": 80.272,
+   "why": "Multi-tiered seaside temple of the eight forms of Lakshmi",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 214,
+   "name": "Marundeeswarar Temple, Thiruvanmiyur",
+   "district": "Chennai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.986,
+   "lng": 80.26,
+   "why": "Old Shiva temple sung by the Nayanmar saints",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 215,
+   "name": "Thousand Lights Mosque",
+   "district": "Chennai",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 13.058,
+   "lng": 80.256,
+   "why": "Multi-domed mosque on Anna Salai named for the lamps once lit in its hall",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 216,
+   "name": "Chennai Lighthouse",
+   "district": "Chennai",
+   "category": "Viewpoint",
+   "g": "coast",
+   "lat": 13.039,
+   "lng": 80.279,
+   "why": "Lift to the gallery for a view along Marina Beach",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 217,
+   "name": "Vivekanandar Illam",
+   "district": "Chennai",
+   "category": "Museum",
+   "g": "heritage",
+   "lat": 13.049,
+   "lng": 80.281,
+   "why": "Ice House on the Marina where Vivekananda stayed in 1897",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 218,
+   "name": "Semmozhi Poonga",
+   "district": "Chennai",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 13.051,
+   "lng": 80.251,
+   "why": "Botanical garden in the heart of the city",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 219,
+   "name": "Chepauk Palace",
+   "district": "Chennai",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 13.064,
+   "lng": 80.281,
+   "why": "1768 palace of the Nawabs of Arcot, the first Indo-Saracenic building",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 220,
+   "name": "Adyar Eco Park",
+   "district": "Chennai",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 13.016,
+   "lng": 80.262,
+   "why": "Restored estuary wetland of Tholkappia Poonga",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 221,
+   "name": "Chennai Rail Museum",
+   "district": "Chennai",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 13.098,
+   "lng": 80.215,
+   "why": "Locomotives and carriages beside the Integral Coach Factory",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 222,
+   "name": "Cholamandal Artists' Village",
+   "district": "Chennai",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 12.889,
+   "lng": 80.249,
+   "why": "Artists' commune of 1966 on the East Coast Road with a gallery",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 223,
+   "name": "Muttukadu Boat House",
+   "district": "Chengalpattu",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.815,
+   "lng": 80.241,
+   "why": "Backwater boating and windsurfing on ECR",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 224,
+   "name": "Thiruvidanthai Temple",
+   "district": "Chengalpattu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.762,
+   "lng": 80.242,
+   "why": "Divya Desam of Nithya Kalyana Perumal near Kovalam",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 225,
+   "name": "Thirupporur Murugan Temple",
+   "district": "Chengalpattu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.727,
+   "lng": 80.189,
+   "why": "Murugan temple with a big tank on the OMR road",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 226,
+   "name": "Vandalur Zoo",
+   "district": "Chengalpattu",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 12.879,
+   "lng": 80.082,
+   "why": "Arignar Anna Zoological Park, one of India's largest zoos",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 227,
+   "name": "Alamparai Fort",
+   "district": "Chengalpattu",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 12.27,
+   "lng": 80.006,
+   "why": "Ruined 18th-century sea fort by a backwater",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 228,
+   "name": "Mahishasuramardini Cave & Old Lighthouse",
+   "district": "Chengalpattu",
+   "category": "Caves",
+   "g": "heritage",
+   "lat": 12.618,
+   "lng": 80.1915,
+   "why": "Pallava cave panel of Durga fighting the buffalo demon below the old lighthouse",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 229,
+   "name": "Karikili Bird Sanctuary",
+   "district": "Chengalpattu",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 12.6,
+   "lng": 79.85,
+   "why": "Village tanks of nesting storks and herons",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 230,
+   "name": "Vaikuntha Perumal Temple",
+   "district": "Kanchipuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.837,
+   "lng": 79.709,
+   "why": "8th-century Pallava temple with sculpted cloisters telling the dynasty's history",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Ulagalantha Perumal Temple, Kanchipuram",
+   "district": "Kanchipuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.84,
+   "lng": 79.699,
+   "why": "Giant figure of Vishnu as Trivikrama measuring the worlds",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 232,
+   "name": "Sriperumbudur Ramanuja Temple",
+   "district": "Kanchipuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.968,
+   "lng": 79.947,
+   "why": "Birthplace temple of the philosopher Ramanuja",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 233,
+   "name": "Thiruvalangadu Temple",
+   "district": "Tiruvallur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.13,
+   "lng": 79.77,
+   "why": "Shiva temple where Karaikkal Ammaiyar is said to have watched the cosmic dance",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 234,
+   "name": "Poondi Reservoir",
+   "district": "Tiruvallur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.18,
+   "lng": 79.86,
+   "why": "Reservoir that supplies Chennai, with a small museum",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 235,
+   "name": "Gudiyam Caves",
+   "district": "Tiruvallur",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 13.18,
+   "lng": 79.95,
+   "why": "Rock shelters with Stone Age tools, in forest near Poondi",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 236,
+   "name": "Veeraraghava Perumal Temple, Tiruvallur",
+   "district": "Tiruvallur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.144,
+   "lng": 79.909,
+   "why": "Divya Desam of a reclining Vishnu",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 237,
+   "name": "Virinchipuram Margabandeeswarar",
+   "district": "Vellore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.92,
+   "lng": 79.04,
+   "why": "Vijayanagara temple with fine sculpture on the Palar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 238,
+   "name": "Amirthi Forest",
+   "district": "Vellore",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 12.7,
+   "lng": 79.07,
+   "why": "Forest park with a waterfall in the Javadhu foothills",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 239,
+   "name": "Ratnagiri Murugan Temple",
+   "district": "Vellore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.97,
+   "lng": 79.25,
+   "why": "Hill temple of Murugan near Vellore",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 240,
+   "name": "Sathanur Dam",
+   "district": "Tiruvannamalai",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.18,
+   "lng": 78.85,
+   "why": "Dam with gardens and a crocodile farm on the Pennaiyar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 241,
+   "name": "Padavedu Temples",
+   "district": "Tiruvannamalai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.67,
+   "lng": 79.1,
+   "why": "Renugambal and other old temples in a forest valley",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 242,
+   "name": "Arani Silk Weavers",
+   "district": "Tiruvannamalai",
+   "category": "Craft",
+   "g": "culture",
+   "lat": 12.67,
+   "lng": 79.28,
+   "why": "Silk-weaving town known for Arani sarees",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 243,
+   "name": "Skandashram & Virupaksha Cave",
+   "district": "Tiruvannamalai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.228,
+   "lng": 79.062,
+   "why": "Caves on Arunachala where Ramana Maharshi lived for years",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 244,
+   "name": "Thiruvakkarai",
+   "district": "Viluppuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.008,
+   "lng": 79.64,
+   "why": "Vakrakaliamman temple and a fossil-wood park",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 245,
+   "name": "Melmalayanur Angalamman",
+   "district": "Viluppuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.33,
+   "lng": 79.33,
+   "why": "Folk-goddess temple with huge new-moon gatherings",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 246,
+   "name": "Panamalai Talagirisvara",
+   "district": "Viluppuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.05,
+   "lng": 79.36,
+   "why": "Pallava rock temple with a rare surviving mural",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 247,
+   "name": "Marakkanam Salt Pans",
+   "district": "Viluppuram",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.19,
+   "lng": 79.95,
+   "why": "Coastal salt pans and backwaters with flamingos in winter",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 248,
+   "name": "Tirukkoyilur Ulagalantha Perumal",
+   "district": "Kallakurichi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.97,
+   "lng": 79.2,
+   "why": "Divya Desam of the Trivikrama form of Vishnu",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 249,
+   "name": "Thiruvathigai Veerattaneswarar",
+   "district": "Cuddalore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.75,
+   "lng": 79.67,
+   "why": "Temple where Appar was converted back to Shaivism",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 250,
+   "name": "Vriddhachalam Temple",
+   "district": "Cuddalore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.52,
+   "lng": 79.32,
+   "why": "Vriddhagiriswarar temple, one of the old 'Paadal Petra' shrines",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 251,
+   "name": "Thillai Kali Temple",
+   "district": "Cuddalore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.42,
+   "lng": 79.696,
+   "why": "Kali temple of the Chola king Kopperunchingan in Chidambaram",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 252,
+   "name": "Srimushnam",
+   "district": "Cuddalore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.4,
+   "lng": 79.4,
+   "why": "Bhuvaraha Swamy temple, one of the eight self-manifested Vishnu shrines",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Parangipettai (Porto Novo)",
+   "district": "Cuddalore",
+   "category": "Heritage",
+   "g": "coast",
+   "lat": 11.49,
+   "lng": 79.76,
+   "why": "Old Portuguese and Dutch port with a mangrove estuary",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 254,
+   "name": "Veeranam Lake",
+   "district": "Cuddalore",
+   "category": "Lake",
+   "g": "water",
+   "lat": 11.33,
+   "lng": 79.53,
+   "why": "Chola-era tank that still waters the delta",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 255,
+   "name": "Thirukadaiyur Temple",
+   "district": "Mayiladuthurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.07,
+   "lng": 79.83,
+   "why": "Amritaghateswarar temple where couples celebrate their 60th birthdays",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 256,
+   "name": "Mayuranathaswamy Temple",
+   "district": "Mayiladuthurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.1,
+   "lng": 79.65,
+   "why": "Peacock-goddess temple of Mayiladuthurai",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 257,
+   "name": "Sirkazhi Sattanathar",
+   "district": "Mayiladuthurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.24,
+   "lng": 79.74,
+   "why": "Birthplace temple of the child-saint Thirugnanasambandar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 258,
+   "name": "Thiruvenkadu (Budhan Temple)",
+   "district": "Mayiladuthurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.16,
+   "lng": 79.79,
+   "why": "Navagraha temple of Mercury, with Shiva as Aghoramurthy",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 259,
+   "name": "Keezhaperumpallam (Ketu Temple)",
+   "district": "Mayiladuthurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.13,
+   "lng": 79.85,
+   "why": "Navagraha temple of Ketu near Poompuhar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 260,
+   "name": "Sikkal Singaravelar",
+   "district": "Nagapattinam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.75,
+   "lng": 79.79,
+   "why": "Murugan temple where the god receives his spear",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 261,
+   "name": "Soundararaja Perumal, Nagapattinam",
+   "district": "Nagapattinam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.77,
+   "lng": 79.84,
+   "why": "Divya Desam in the old port town",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 262,
+   "name": "Vedaranyam",
+   "district": "Nagapattinam",
+   "category": "Heritage",
+   "g": "coast",
+   "lat": 10.37,
+   "lng": 79.85,
+   "why": "Site of the 1930 salt march in the south, with a seaside temple",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 263,
+   "name": "Alangudi (Guru Temple)",
+   "district": "Tiruvarur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.94,
+   "lng": 79.37,
+   "why": "Navagraha temple of Jupiter",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 264,
+   "name": "Thirunageswaram (Rahu Temple)",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.96,
+   "lng": 79.43,
+   "why": "Navagraha temple where milk poured on Rahu is said to turn blue",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 265,
+   "name": "Suryanar Kovil",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.01,
+   "lng": 79.48,
+   "why": "Rare Chola temple to the Sun, centre of the Navagraha circuit",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 266,
+   "name": "Kanjanur (Sukran Temple)",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.03,
+   "lng": 79.47,
+   "why": "Navagraha temple of Venus",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 267,
+   "name": "Thingalur (Chandran Temple)",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.88,
+   "lng": 79.13,
+   "why": "Navagraha temple of the Moon near Thiruvaiyaru",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 268,
+   "name": "Thirubuvanam Kampaharesvara",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.005,
+   "lng": 79.472,
+   "why": "Late Chola temple with a chariot-wheel base and fine miniature friezes",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 269,
+   "name": "Thiruvidaimarudur",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.996,
+   "lng": 79.451,
+   "why": "Mahalingeswarar temple with three great corridors",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 270,
+   "name": "Patteeswaram Durga",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.93,
+   "lng": 79.36,
+   "why": "Shrine of a striking Chola-era Durga near Kumbakonam",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 271,
+   "name": "Mahamaham Tank",
+   "district": "Thanjavur",
+   "category": "Heritage",
+   "g": "temple",
+   "lat": 10.958,
+   "lng": 79.379,
+   "why": "Holy tank of Kumbakonam, scene of the 12-yearly Mahamaham festival",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 272,
+   "name": "Uppiliappan Temple",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.95,
+   "lng": 79.42,
+   "why": "Divya Desam where offerings are made without salt",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 273,
+   "name": "Punnainallur Mariamman",
+   "district": "Thanjavur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.79,
+   "lng": 79.17,
+   "why": "Popular goddess temple built by the Maratha king of Thanjavur",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 274,
+   "name": "Manora Fort",
+   "district": "Thanjavur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 10.27,
+   "lng": 79.3,
+   "why": "Eight-storey tower of 1814 by the sea, built to honour Britain's victory over Napoleon",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 275,
+   "name": "Samayapuram Mariamman",
+   "district": "Tiruchirappalli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.92,
+   "lng": 78.74,
+   "why": "One of Tamil Nadu's most visited goddess temples",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 276,
+   "name": "Mukkombu",
+   "district": "Tiruchirappalli",
+   "category": "River",
+   "g": "water",
+   "lat": 10.89,
+   "lng": 78.62,
+   "why": "Upper anicut where the Kaveri splits, with a riverside park",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 277,
+   "name": "Thiruvellarai",
+   "district": "Tiruchirappalli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.93,
+   "lng": 78.67,
+   "why": "Old Divya Desam with a swastika-shaped stepwell",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 278,
+   "name": "Puliancholai Falls",
+   "district": "Tiruchirappalli",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 11.39,
+   "lng": 78.43,
+   "why": "Forest falls at the foot of the Kolli Hills",
+   "tier": "gem",
+   "months": [
+    10,
+    1
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 279,
+   "name": "Erumbeeswarar Temple, Thiruverumbur",
+   "district": "Tiruchirappalli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.78,
+   "lng": 78.77,
+   "why": "Chola hill temple east of Trichy",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 280,
+   "name": "Vayalur Murugan",
+   "district": "Tiruchirappalli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.83,
+   "lng": 78.62,
+   "why": "Murugan temple in paddy fields west of Trichy",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 281,
+   "name": "Butterfly Park, Srirangam",
+   "district": "Tiruchirappalli",
+   "category": "Garden",
+   "g": "wildlife",
+   "lat": 10.87,
+   "lng": 78.66,
+   "why": "Large butterfly conservatory on a Kaveri island",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 282,
+   "name": "Narthamalai",
+   "district": "Pudukkottai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.52,
+   "lng": 78.77,
+   "why": "Hilltop Vijayalaya Choleeswaram, one of the earliest Chola stone temples",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 283,
+   "name": "Avudaiyarkoil",
+   "district": "Pudukkottai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.09,
+   "lng": 79.04,
+   "why": "Temple of astonishing granite carving, with chains and ceilings cut from stone",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 284,
+   "name": "Kodumbalur Moovar Koil",
+   "district": "Pudukkottai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.53,
+   "lng": 78.52,
+   "why": "Two surviving 10th-century shrines of a group of three",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 285,
+   "name": "Viralimalai",
+   "district": "Pudukkottai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.61,
+   "lng": 78.55,
+   "why": "Murugan hill temple ringed by wild peacocks",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 286,
+   "name": "Thanthonrimalai",
+   "district": "Karur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.94,
+   "lng": 78.06,
+   "why": "Rock-cut Venkataramana temple called the Tirupati of the south",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 287,
+   "name": "Ariyalur Fossil Beds",
+   "district": "Ariyalur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 11.17,
+   "lng": 79.02,
+   "why": "Cretaceous fossil beds rich in dinosaur-age shells",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 288,
+   "name": "Kalayarkoil",
+   "district": "Sivaganga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.85,
+   "lng": 78.63,
+   "why": "Temple town of the Marudhu brothers who fought the British",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 289,
+   "name": "Kundrakudi Murugan",
+   "district": "Sivaganga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.08,
+   "lng": 78.7,
+   "why": "Hill temple of Murugan in Chettinad",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 290,
+   "name": "Nattarasankottai",
+   "district": "Sivaganga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.88,
+   "lng": 78.55,
+   "why": "Chettiar temple village famous for its goddess",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 291,
+   "name": "Thirupuvanam Pushpavaneswarar",
+   "district": "Sivaganga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.83,
+   "lng": 78.26,
+   "why": "Riverside Shiva temple near Keezhadi",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 292,
+   "name": "Karaikudi Antique Market",
+   "district": "Sivaganga",
+   "category": "Market",
+   "g": "culture",
+   "lat": 10.07,
+   "lng": 78.78,
+   "why": "Lanes of shops selling contents of old Chettinad mansions",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 293,
+   "name": "Koodal Azhagar Temple",
+   "district": "Madurai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.915,
+   "lng": 78.115,
+   "why": "Divya Desam of three stacked Vishnu shrines",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 294,
+   "name": "Samanar Hills",
+   "district": "Madurai",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 9.91,
+   "lng": 78.05,
+   "why": "Jain beds and rock carvings on a granite hill",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 295,
+   "name": "Yanaimalai",
+   "district": "Madurai",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 9.97,
+   "lng": 78.18,
+   "why": "Elephant-shaped hill with a rock-cut Narasimha temple",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 296,
+   "name": "Arittapatti",
+   "district": "Madurai",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 10.07,
+   "lng": 78.31,
+   "why": "Tamil Nadu's first biodiversity heritage site, with raptors and Jain caves",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 297,
+   "name": "Puthu Mandapam",
+   "district": "Madurai",
+   "category": "Market",
+   "g": "culture",
+   "lat": 9.9195,
+   "lng": 78.121,
+   "why": "17th-century pillared hall turned tailors' market",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 298,
+   "name": "Tiruchuli",
+   "district": "Virudhunagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 9.53,
+   "lng": 78.2,
+   "why": "Birthplace of Ramana Maharshi",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 299,
+   "name": "Cumbum Valley Vineyards",
+   "district": "Theni",
+   "category": "Village",
+   "g": "culture",
+   "lat": 9.74,
+   "lng": 77.3,
+   "why": "Grape country below the Western Ghats with roadside fruit stalls",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 300,
+   "name": "Veerapandi Gowmariamman",
+   "district": "Theni",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.98,
+   "lng": 77.46,
+   "why": "Riverside goddess temple, crowded at its summer festival",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 301,
+   "name": "Sirumalai",
+   "district": "Dindigul",
+   "category": "Hill station",
+   "g": "hills",
+   "lat": 10.2,
+   "lng": 78.05,
+   "why": "Low forest hills famous for small Sirumalai bananas",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 302,
+   "name": "Thadikombu Soundararaja",
+   "district": "Dindigul",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.4,
+   "lng": 77.98,
+   "why": "Vijayanagara-era Vishnu temple of fine sculpture",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 303,
+   "name": "Silver Cascade",
+   "district": "Dindigul",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 10.245,
+   "lng": 77.517,
+   "why": "Roadside falls on the climb up to Kodaikanal",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 304,
+   "name": "Kurinji Andavar Temple",
+   "district": "Dindigul",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.242,
+   "lng": 77.505,
+   "why": "Kodaikanal temple of the 12-yearly Kurinji bloom",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 305,
+   "name": "Kodai Pine Forest",
+   "district": "Dindigul",
+   "category": "Forest",
+   "g": "hills",
+   "lat": 10.218,
+   "lng": 77.473,
+   "why": "Tall pine plantation, a favourite film location",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 306,
+   "name": "Ettayapuram Bharathi House",
+   "district": "Thoothukudi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 9.15,
+   "lng": 77.99,
+   "why": "Birthplace of the poet Subramania Bharathi",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 307,
+   "name": "Navatirupati Temples",
+   "district": "Thoothukudi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.66,
+   "lng": 77.85,
+   "why": "Nine Divya Desam temples along the Tamirabarani, visited in one day",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 308,
+   "name": "Kulasekarapatnam",
+   "district": "Thoothukudi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.4,
+   "lng": 78.05,
+   "why": "Mutharamman temple whose Dasara draws costumed devotees in thousands",
+   "tier": "top",
+   "months": [
+    9,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 309,
+   "name": "Vallanadu Blackbuck Sanctuary",
+   "district": "Thoothukudi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 8.72,
+   "lng": 77.85,
+   "why": "Scrub hills of blackbuck near Tirunelveli",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 310,
+   "name": "Kayalpatnam",
+   "district": "Thoothukudi",
+   "category": "Heritage",
+   "g": "coast",
+   "lat": 8.57,
+   "lng": 78.12,
+   "why": "Ancient port town of old mosques and Arab-Tamil heritage",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 311,
+   "name": "Ottapidaram",
+   "district": "Thoothukudi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 8.91,
+   "lng": 78.02,
+   "why": "Birthplace of the freedom fighter V O Chidambaram Pillai",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 312,
+   "name": "Krishnapuram Venkatachalapathy",
+   "district": "Tirunelveli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.75,
+   "lng": 77.73,
+   "why": "Nayak temple with life-size sculptures of astonishing detail",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 313,
+   "name": "Thirukurungudi",
+   "district": "Tirunelveli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.43,
+   "lng": 77.57,
+   "why": "Divya Desam below the Mahendragiri hills",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 314,
+   "name": "Tirunelveli Halwa (Iruttukadai)",
+   "district": "Tirunelveli",
+   "category": "Food",
+   "g": "culture",
+   "lat": 8.729,
+   "lng": 77.696,
+   "why": "Famous wheat halwa shop opposite the Nellaiappar temple, open only in the evening",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 315,
+   "name": "Sankarankovil",
+   "district": "Tenkasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.17,
+   "lng": 77.54,
+   "why": "Temple of Sankaranarayanar, half Shiva and half Vishnu",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 316,
+   "name": "Thirumalai Kovil, Panpoli",
+   "district": "Tenkasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.95,
+   "lng": 77.27,
+   "why": "Hilltop Murugan temple near Courtallam",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 317,
+   "name": "Bhagavathy Amman Temple, Kanyakumari",
+   "district": "Kanniyakumari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.078,
+   "lng": 77.551,
+   "why": "Seashore temple of the virgin goddess at India's southern tip",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 318,
+   "name": "Udayagiri Fort, Kanniyakumari",
+   "district": "Kanniyakumari",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 8.25,
+   "lng": 77.33,
+   "why": "Travancore fort with the grave of the Dutch captain De Lannoy",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 319,
+   "name": "Muttom Beach",
+   "district": "Kanniyakumari",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 8.126,
+   "lng": 77.333,
+   "why": "Rocky beach and lighthouse on high cliffs",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 320,
+   "name": "Sothavilai Beach",
+   "district": "Kanniyakumari",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 8.09,
+   "lng": 77.5,
+   "why": "Long quiet beach west of Kanyakumari",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 321,
+   "name": "Pechiparai Dam",
+   "district": "Kanniyakumari",
+   "category": "Lake",
+   "g": "water",
+   "lat": 8.43,
+   "lng": 77.33,
+   "why": "Forest reservoir in the Western Ghats with tribal villages",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 322,
+   "name": "Thiruvattar Adikesava Perumal",
+   "district": "Kanniyakumari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.33,
+   "lng": 77.26,
+   "why": "Old Kerala-style Vishnu temple in a river loop",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 323,
+   "name": "Nagaraja Temple, Nagercoil",
+   "district": "Kanniyakumari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 8.18,
+   "lng": 77.43,
+   "why": "Serpent-king temple that gives Nagercoil its name",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 324,
+   "name": "Colachel War Memorial",
+   "district": "Kanniyakumari",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 8.17,
+   "lng": 77.25,
+   "why": "Pillar marking Travancore's 1741 victory over the Dutch",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 325,
+   "name": "Uthirakosamangai",
+   "district": "Ramanathapuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.32,
+   "lng": 78.73,
+   "why": "Temple of an emerald Nataraja kept under sandal paste through the year",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 326,
+   "name": "Ervadi Dargah",
+   "district": "Ramanathapuram",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 9.21,
+   "lng": 78.7,
+   "why": "Shrine of the saint Ibrahim Syed Aulia",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 327,
+   "name": "Devipattinam Navabashanam",
+   "district": "Ramanathapuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.48,
+   "lng": 78.9,
+   "why": "Nine stones in the sea said to be set by Rama for the planets",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 328,
+   "name": "Ramalinga Vilas Palace",
+   "district": "Ramanathapuram",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 9.37,
+   "lng": 78.83,
+   "why": "Sethupathi palace with 17th-century murals",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 329,
+   "name": "Thiruppullani",
+   "district": "Ramanathapuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.27,
+   "lng": 78.82,
+   "why": "Divya Desam where Rama is said to have lain on darbha grass",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 330,
+   "name": "Kothandaramar Temple",
+   "district": "Ramanathapuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.22,
+   "lng": 79.34,
+   "why": "Lone surviving temple on the road to Dhanushkodi",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 331,
+   "name": "Agni Theertham",
+   "district": "Ramanathapuram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 9.288,
+   "lng": 79.319,
+   "why": "Sea ghat east of the Ramanathaswamy temple where pilgrims bathe first",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 332,
+   "name": "Gandhamadhana Parvatham",
+   "district": "Ramanathapuram",
+   "category": "Viewpoint",
+   "g": "temple",
+   "lat": 9.305,
+   "lng": 79.306,
+   "why": "Highest point of Rameswaram with Rama's footprints",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 333,
+   "name": "Kilakarai",
+   "district": "Ramanathapuram",
+   "category": "Heritage",
+   "g": "coast",
+   "lat": 9.23,
+   "lng": 78.78,
+   "why": "Pearl-trading port with old mosques of the Marakkayar community",
+   "tier": "gem",
+   "months": [
+    11,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 334,
+   "name": "Sugavaneswarar Temple",
+   "district": "Salem",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.65,
+   "lng": 78.16,
+   "why": "Salem's old Shiva temple",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 335,
+   "name": "Pagoda Point, Yercaud",
+   "district": "Salem",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 11.78,
+   "lng": 78.24,
+   "why": "Viewpoint with stone cairns over the plains",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 336,
+   "name": "Kiliyur Falls",
+   "district": "Salem",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 11.76,
+   "lng": 78.2,
+   "why": "Yercaud's waterfall, a steep walk down",
+   "tier": "gem",
+   "months": [
+    8,
+    11
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 337,
+   "name": "Arapaleeswarar Temple",
+   "district": "Namakkal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.32,
+   "lng": 78.36,
+   "why": "Old Shiva temple in the Kolli Hills near Agaya Gangai",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 338,
+   "name": "Thiruchengode Ardhanareeswarar",
+   "district": "Namakkal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.38,
+   "lng": 77.89,
+   "why": "Hill temple of Shiva as half-woman, reached by 1,200 steps or road",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 339,
+   "name": "Adhiyamankottai",
+   "district": "Dharmapuri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 12.11,
+   "lng": 78.12,
+   "why": "Remains of the fort of the Sangam-age chief Adhiyaman",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 340,
+   "name": "Rayakottai Fort",
+   "district": "Krishnagiri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 12.52,
+   "lng": 78.03,
+   "why": "Hill fort of the Mysore wars",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 341,
+   "name": "Thally",
+   "district": "Krishnagiri",
+   "category": "Hill station",
+   "g": "hills",
+   "lat": 12.58,
+   "lng": 77.75,
+   "why": "Cool upland called 'Little England' near Hosur",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 342,
+   "name": "Gedee Car Museum",
+   "district": "Coimbatore",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 11.02,
+   "lng": 76.98,
+   "why": "Vintage cars collected by the G D Naidu family",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 343,
+   "name": "Eachanari Vinayagar",
+   "district": "Coimbatore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.92,
+   "lng": 76.98,
+   "why": "Big Ganesh temple on the Pollachi road",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 344,
+   "name": "Upper Sholayar Dam",
+   "district": "Coimbatore",
+   "category": "Lake",
+   "g": "water",
+   "lat": 10.33,
+   "lng": 76.87,
+   "why": "Forest reservoir in the tea hills beyond Valparai",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 345,
+   "name": "Nallamudi Poonjolai",
+   "district": "Coimbatore",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 10.3,
+   "lng": 76.95,
+   "why": "Valparai viewpoint over the Anamalai hills and tribal hamlets",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 346,
+   "name": "Sivanmalai",
+   "district": "Tiruppur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.05,
+   "lng": 77.53,
+   "why": "Murugan hill temple near Kangeyam",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 347,
+   "name": "Bannari Amman",
+   "district": "Erode",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.56,
+   "lng": 77.13,
+   "why": "Forest goddess temple on the Sathyamangalam road",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 348,
+   "name": "Kodumudi Magudeswarar",
+   "district": "Erode",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.07,
+   "lng": 77.89,
+   "why": "Riverside temple of the Trimurti on the Kaveri",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 349,
+   "name": "Bhavani Sangameswarar",
+   "district": "Erode",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.45,
+   "lng": 77.68,
+   "why": "Temple at the Kaveri–Bhavani confluence, the 'Triveni of the south'",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 350,
+   "name": "Chennimalai Murugan",
+   "district": "Erode",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.17,
+   "lng": 77.6,
+   "why": "Hill temple above a handloom-weaving town",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 351,
+   "name": "Gudalur",
+   "district": "The Nilgiris",
+   "category": "Town",
+   "g": "hills",
+   "lat": 11.5,
+   "lng": 76.49,
+   "why": "Tea and forest town on the Kerala–Karnataka tri-junction",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 352,
+   "name": "Needle Rock Viewpoint",
+   "district": "The Nilgiris",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 11.49,
+   "lng": 76.55,
+   "why": "Rock viewpoint over the Mudumalai plains",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 353,
+   "name": "Glenmorgan",
+   "district": "The Nilgiris",
+   "category": "Village",
+   "g": "hills",
+   "lat": 11.43,
+   "lng": 76.63,
+   "why": "Tea estate village above the Pykara valley",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 354,
+   "name": "Kodanad Viewpoint",
+   "district": "The Nilgiris",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 11.48,
+   "lng": 76.92,
+   "why": "Edge of the Nilgiris facing the Moyar and Rangaswamy peak",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 355,
+   "name": "Sim's Park",
+   "district": "The Nilgiris",
+   "category": "Garden",
+   "g": "hills",
+   "lat": 11.36,
+   "lng": 76.81,
+   "why": "1874 botanical garden in a Coonoor ravine",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 356,
+   "name": "St Stephen's Church, Ooty",
+   "district": "The Nilgiris",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 11.414,
+   "lng": 76.705,
+   "why": "1830 church whose timber came from Tipu Sultan's palace",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 357,
+   "name": "Ooty Rose Garden",
+   "district": "The Nilgiris",
+   "category": "Garden",
+   "g": "hills",
+   "lat": 11.405,
+   "lng": 76.711,
+   "why": "Terraced garden of thousands of rose varieties",
+   "tier": "top",
+   "months": [
+    4,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 358,
+   "name": "Ooty Lake",
+   "district": "The Nilgiris",
+   "category": "Lake",
+   "g": "water",
+   "lat": 11.406,
+   "lng": 76.689,
+   "why": "1824 lake with boating at the centre of Ooty",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 359,
+   "name": "Kamaraj Sagar",
+   "district": "The Nilgiris",
+   "category": "Lake",
+   "g": "water",
+   "lat": 11.43,
+   "lng": 76.64,
+   "why": "Forest-ringed reservoir on the Pykara road",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 360,
+   "name": "Wenlock Downs",
+   "district": "The Nilgiris",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 11.43,
+   "lng": 76.66,
+   "why": "Rolling grassland known as the Shooting Spot",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 361,
+   "name": "Masinagudi",
+   "district": "The Nilgiris",
+   "category": "Village",
+   "g": "wildlife",
+   "lat": 11.57,
+   "lng": 76.64,
+   "why": "Forest village on the edge of Mudumalai, base for safaris",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Overnight"
   }
  ],
  "festivals": [
