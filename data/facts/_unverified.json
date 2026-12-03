@@ -9065,20 +9065,6 @@
 "category": "Wildlife"
 },
 {
-"k": "rajasthan:217",
-"name": "Jhalana Leopard Reserve",
-"district": "Jaipur",
-"state": "rajasthan",
-"category": "Wildlife"
-},
-{
-"k": "rajasthan:218",
-"name": "Moti Doongri Ganesh Temple",
-"district": "Jaipur",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
 "k": "rajasthan:220",
 "name": "Isarlat (Swargasuli)",
 "district": "Jaipur",
@@ -9114,20 +9100,6 @@
 "category": "Food"
 },
 {
-"k": "rajasthan:228",
-"name": "Jagat Shiromani Temple",
-"district": "Jaipur",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
-"k": "rajasthan:229",
-"name": "Chomu Palace",
-"district": "Jaipur",
-"state": "rajasthan",
-"category": "Palace"
-},
-{
 "k": "rajasthan:230",
 "name": "Dundlod Fort",
 "district": "Jhunjhunu",
@@ -9137,13 +9109,6 @@
 {
 "k": "rajasthan:231",
 "name": "Mahansar",
-"district": "Jhunjhunu",
-"state": "rajasthan",
-"category": "Heritage"
-},
-{
-"k": "rajasthan:233",
-"name": "Bissau",
 "district": "Jhunjhunu",
 "state": "rajasthan",
 "category": "Heritage"
@@ -9175,20 +9140,6 @@
 "district": "Jhunjhunu",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:240",
-"name": "Ratangarh",
-"district": "Churu",
-"state": "rajasthan",
-"category": "Heritage"
-},
-{
-"k": "rajasthan:241",
-"name": "Sardarshahar Havelis",
-"district": "Churu",
-"state": "rajasthan",
-"category": "Heritage"
 },
 {
 "k": "rajasthan:243",
@@ -9233,13 +9184,6 @@
 "category": "Heritage"
 },
 {
-"k": "rajasthan:249",
-"name": "Desert Culture Centre & Museum",
-"district": "Jaisalmer",
-"state": "rajasthan",
-"category": "Museum"
-},
-{
 "k": "rajasthan:251",
 "name": "Pokaran Fort",
 "district": "Jaisalmer",
@@ -9259,34 +9203,6 @@
 "district": "Jodhpur",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:254",
-"name": "Balsamand Lake Palace",
-"district": "Jodhpur",
-"state": "rajasthan",
-"category": "Palace"
-},
-{
-"k": "rajasthan:255",
-"name": "Umaid Garden & Museum",
-"district": "Jodhpur",
-"state": "rajasthan",
-"category": "Museum"
-},
-{
-"k": "rajasthan:257",
-"name": "Fort Chanwa, Luni",
-"district": "Jodhpur",
-"state": "rajasthan",
-"category": "Fort"
-},
-{
-"k": "rajasthan:258",
-"name": "Salawas Dhurrie Weavers",
-"district": "Jodhpur",
-"state": "rajasthan",
-"category": "Craft"
 },
 {
 "k": "rajasthan:260",
@@ -9338,20 +9254,6 @@
 "category": "Temple"
 },
 {
-"k": "rajasthan:272",
-"name": "Vintage Car Collection",
-"district": "Udaipur",
-"state": "rajasthan",
-"category": "Museum"
-},
-{
-"k": "rajasthan:274",
-"name": "Karni Mata Ropeway & Dudh Talai",
-"district": "Udaipur",
-"state": "rajasthan",
-"category": "Viewpoint"
-},
-{
 "k": "rajasthan:277",
 "name": "Ubeshwarji",
 "district": "Udaipur",
@@ -9364,13 +9266,6 @@
 "district": "Udaipur",
 "state": "rajasthan",
 "category": "Market"
-},
-{
-"k": "rajasthan:280",
-"name": "Jagat Ambika Mata Temple",
-"district": "Udaipur",
-"state": "rajasthan",
-"category": "Temple"
 },
 {
 "k": "rajasthan:281",
@@ -9387,25 +9282,11 @@
 "category": "Wildlife"
 },
 {
-"k": "rajasthan:283",
-"name": "Dwarkadhish Temple, Kankroli",
-"district": "Rajsamand",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
 "k": "rajasthan:284",
 "name": "Charbhuja Temple",
 "district": "Rajsamand",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:285",
-"name": "Deogarh Mahal",
-"district": "Rajsamand",
-"state": "rajasthan",
-"category": "Palace"
 },
 {
 "k": "rajasthan:286",
@@ -9441,13 +9322,6 @@
 "district": "Bundi",
 "state": "rajasthan",
 "category": "Heritage"
-},
-{
-"k": "rajasthan:292",
-"name": "Nawal Sagar",
-"district": "Bundi",
-"state": "rajasthan",
-"category": "Lake"
 },
 {
 "k": "rajasthan:293",
@@ -9511,13 +9385,6 @@
 "district": "Baran",
 "state": "rajasthan",
 "category": "Wildlife"
-},
-{
-"k": "rajasthan:303",
-"name": "Jhalrapatan Sun Temple",
-"district": "Jhalawar",
-"state": "rajasthan",
-"category": "Temple"
 },
 {
 "k": "rajasthan:304",
@@ -9632,27 +9499,6 @@
 "category": "Monument"
 },
 {
-"k": "rajasthan:321",
-"name": "Foy Sagar",
-"district": "Ajmer",
-"state": "rajasthan",
-"category": "Lake"
-},
-{
-"k": "rajasthan:323",
-"name": "Gondolao Lake, Kishangarh",
-"district": "Ajmer",
-"state": "rajasthan",
-"category": "Lake"
-},
-{
-"k": "rajasthan:325",
-"name": "Rangji Temple, Pushkar",
-"district": "Ajmer",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
 "k": "rajasthan:326",
 "name": "Didwana Salt Lake",
 "district": "Didwana-Kuchaman",
@@ -9663,27 +9509,6 @@
 "k": "rajasthan:327",
 "name": "Gogamedi",
 "district": "Hanumangarh",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
-"k": "rajasthan:328",
-"name": "Pallu Brahmani Mata",
-"district": "Hanumangarh",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
-"k": "rajasthan:329",
-"name": "Mahi Dam",
-"district": "Banswara",
-"state": "rajasthan",
-"category": "Lake"
-},
-{
-"k": "rajasthan:330",
-"name": "Arthuna Temples",
-"district": "Banswara",
 "state": "rajasthan",
 "category": "Temple"
 },
@@ -9700,13 +9525,6 @@
 "district": "Dungarpur",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:333",
-"name": "Galiakot Dargah",
-"district": "Dungarpur",
-"state": "rajasthan",
-"category": "Dargah"
 },
 {
 "k": "rajasthan:335",
@@ -9732,13 +9550,6 @@
 {
 "k": "rajasthan:338",
 "name": "Naraina Dadu Dham",
-"district": "Jaipur",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
-"k": "rajasthan:339",
-"name": "Sheel ki Dungri, Chaksu",
 "district": "Jaipur",
 "state": "rajasthan",
 "category": "Temple"
@@ -9814,27 +9625,6 @@
 "category": "Temple"
 },
 {
-"k": "rajasthan:354",
-"name": "Todaraisingh Baoris",
-"district": "Tonk",
-"state": "rajasthan",
-"category": "Heritage"
-},
-{
-"k": "rajasthan:355",
-"name": "Pushkar Rose Gardens",
-"district": "Ajmer",
-"state": "rajasthan",
-"category": "Village"
-},
-{
-"k": "rajasthan:356",
-"name": "Mayo College Museum",
-"district": "Ajmer",
-"state": "rajasthan",
-"category": "Museum"
-},
-{
 "k": "rajasthan:357",
 "name": "Tarkeen Dargah, Nagaur",
 "district": "Nagaur",
@@ -9882,13 +9672,6 @@
 "district": "Bikaner",
 "state": "rajasthan",
 "category": "Dunes"
-},
-{
-"k": "rajasthan:368",
-"name": "Pugal Fort",
-"district": "Bikaner",
-"state": "rajasthan",
-"category": "Fort"
 },
 {
 "k": "rajasthan:369",
@@ -9954,13 +9737,6 @@
 "category": "Temple"
 },
 {
-"k": "rajasthan:379",
-"name": "Pachpadra Salt Pans",
-"district": "Balotra",
-"state": "rajasthan",
-"category": "Lake"
-},
-{
 "k": "rajasthan:380",
 "name": "Aapeshwar Mahadev, Ramseen",
 "district": "Jalore",
@@ -9980,20 +9756,6 @@
 "district": "Sirohi",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:384",
-"name": "Bali Fort",
-"district": "Pali",
-"state": "rajasthan",
-"category": "Fort"
-},
-{
-"k": "rajasthan:385",
-"name": "Ghanerao Castle",
-"district": "Pali",
-"state": "rajasthan",
-"category": "Fort"
 },
 {
 "k": "rajasthan:387",
@@ -10570,13 +10332,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:251",
-"name": "Thillai Kali Temple",
-"district": "Cuddalore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:255",
 "name": "Thirukadaiyur Temple",
 "district": "Mayiladuthurai",
@@ -10591,23 +10346,9 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:257",
-"name": "Sirkazhi Sattanathar",
-"district": "Mayiladuthurai",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:259",
 "name": "Keezhaperumpallam (Ketu Temple)",
 "district": "Mayiladuthurai",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:260",
-"name": "Sikkal Singaravelar",
-"district": "Nagapattinam",
 "state": "tamil-nadu",
 "category": "Temple"
 },
@@ -10619,13 +10360,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:263",
-"name": "Alangudi (Guru Temple)",
-"district": "Tiruvarur",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:268",
 "name": "Thirubuvanam Kampaharesvara",
 "district": "Thanjavur",
@@ -10633,53 +10367,11 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:270",
-"name": "Patteeswaram Durga",
-"district": "Thanjavur",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:271",
-"name": "Mahamaham Tank",
-"district": "Thanjavur",
-"state": "tamil-nadu",
-"category": "Heritage"
-},
-{
-"k": "tamil-nadu:274",
-"name": "Manora Fort",
-"district": "Thanjavur",
-"state": "tamil-nadu",
-"category": "Fort"
-},
-{
 "k": "tamil-nadu:278",
 "name": "Puliancholai Falls",
 "district": "Tiruchirappalli",
 "state": "tamil-nadu",
 "category": "Waterfall"
-},
-{
-"k": "tamil-nadu:280",
-"name": "Vayalur Murugan",
-"district": "Tiruchirappalli",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:281",
-"name": "Butterfly Park, Srirangam",
-"district": "Tiruchirappalli",
-"state": "tamil-nadu",
-"category": "Garden"
-},
-{
-"k": "tamil-nadu:284",
-"name": "Kodumbalur Moovar Koil",
-"district": "Pudukkottai",
-"state": "tamil-nadu",
-"category": "Temple"
 },
 {
 "k": "tamil-nadu:286",
@@ -10703,27 +10395,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:289",
-"name": "Kundrakudi Murugan",
-"district": "Sivaganga",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:291",
-"name": "Thirupuvanam Pushpavaneswarar",
-"district": "Sivaganga",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:292",
-"name": "Karaikudi Antique Market",
-"district": "Sivaganga",
-"state": "tamil-nadu",
-"category": "Market"
-},
-{
 "k": "tamil-nadu:296",
 "name": "Arittapatti",
 "district": "Madurai",
@@ -10736,34 +10407,6 @@
 "district": "Madurai",
 "state": "tamil-nadu",
 "category": "Market"
-},
-{
-"k": "tamil-nadu:299",
-"name": "Cumbum Valley Vineyards",
-"district": "Theni",
-"state": "tamil-nadu",
-"category": "Village"
-},
-{
-"k": "tamil-nadu:300",
-"name": "Veerapandi Gowmariamman",
-"district": "Theni",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:302",
-"name": "Thadikombu Soundararaja",
-"district": "Dindigul",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:303",
-"name": "Silver Cascade",
-"district": "Dindigul",
-"state": "tamil-nadu",
-"category": "Waterfall"
 },
 {
 "k": "tamil-nadu:304",
@@ -10780,30 +10423,9 @@
 "category": "Forest"
 },
 {
-"k": "tamil-nadu:306",
-"name": "Ettayapuram Bharathi House",
-"district": "Thoothukudi",
-"state": "tamil-nadu",
-"category": "Heritage"
-},
-{
 "k": "tamil-nadu:307",
 "name": "Navatirupati Temples",
 "district": "Thoothukudi",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:309",
-"name": "Vallanadu Blackbuck Sanctuary",
-"district": "Thoothukudi",
-"state": "tamil-nadu",
-"category": "Wildlife"
-},
-{
-"k": "tamil-nadu:312",
-"name": "Krishnapuram Venkatachalapathy",
-"district": "Tirunelveli",
 "state": "tamil-nadu",
 "category": "Temple"
 },
@@ -10829,46 +10451,11 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:317",
-"name": "Bhagavathy Amman Temple, Kanyakumari",
-"district": "Kanniyakumari",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:319",
-"name": "Muttom Beach",
-"district": "Kanniyakumari",
-"state": "tamil-nadu",
-"category": "Beach"
-},
-{
-"k": "tamil-nadu:322",
-"name": "Thiruvattar Adikesava Perumal",
-"district": "Kanniyakumari",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:324",
-"name": "Colachel War Memorial",
-"district": "Kanniyakumari",
-"state": "tamil-nadu",
-"category": "Monument"
-},
-{
 "k": "tamil-nadu:326",
 "name": "Ervadi Dargah",
 "district": "Ramanathapuram",
 "state": "tamil-nadu",
 "category": "Dargah"
-},
-{
-"k": "tamil-nadu:327",
-"name": "Devipattinam Navabashanam",
-"district": "Ramanathapuram",
-"state": "tamil-nadu",
-"category": "Temple"
 },
 {
 "k": "tamil-nadu:328",
@@ -10880,13 +10467,6 @@
 {
 "k": "tamil-nadu:330",
 "name": "Kothandaramar Temple",
-"district": "Ramanathapuram",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:331",
-"name": "Agni Theertham",
 "district": "Ramanathapuram",
 "state": "tamil-nadu",
 "category": "Temple"
@@ -10906,20 +10486,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:335",
-"name": "Pagoda Point, Yercaud",
-"district": "Salem",
-"state": "tamil-nadu",
-"category": "Viewpoint"
-},
-{
-"k": "tamil-nadu:337",
-"name": "Arapaleeswarar Temple",
-"district": "Namakkal",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:338",
 "name": "Thiruchengode Ardhanareeswarar",
 "district": "Namakkal",
@@ -10932,20 +10498,6 @@
 "district": "Dharmapuri",
 "state": "tamil-nadu",
 "category": "Fort"
-},
-{
-"k": "tamil-nadu:343",
-"name": "Eachanari Vinayagar",
-"district": "Coimbatore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:344",
-"name": "Upper Sholayar Dam",
-"district": "Coimbatore",
-"state": "tamil-nadu",
-"category": "Lake"
 },
 {
 "k": "tamil-nadu:345",
@@ -10962,81 +10514,11 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:347",
-"name": "Bannari Amman",
-"district": "Erode",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:348",
-"name": "Kodumudi Magudeswarar",
-"district": "Erode",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:349",
-"name": "Bhavani Sangameswarar",
-"district": "Erode",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:350",
-"name": "Chennimalai Murugan",
-"district": "Erode",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:351",
-"name": "Gudalur",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Town"
-},
-{
-"k": "tamil-nadu:352",
-"name": "Needle Rock Viewpoint",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Viewpoint"
-},
-{
-"k": "tamil-nadu:353",
-"name": "Glenmorgan",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Village"
-},
-{
-"k": "tamil-nadu:354",
-"name": "Kodanad Viewpoint",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Viewpoint"
-},
-{
 "k": "tamil-nadu:355",
 "name": "Sim's Park",
 "district": "The Nilgiris",
 "state": "tamil-nadu",
 "category": "Garden"
-},
-{
-"k": "tamil-nadu:356",
-"name": "St Stephen's Church, Ooty",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Church"
-},
-{
-"k": "tamil-nadu:359",
-"name": "Kamaraj Sagar",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Lake"
 },
 {
 "k": "tamil-nadu:360",
@@ -11053,39 +10535,11 @@
 "category": "Heritage"
 },
 {
-"k": "tamil-nadu:366",
-"name": "Thiruvottiyur Thyagaraja Temple",
-"district": "Chennai",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:367",
-"name": "Kasimedu Fishing Harbour",
-"district": "Chennai",
-"state": "tamil-nadu",
-"category": "Market"
-},
-{
 "k": "tamil-nadu:370",
 "name": "Vallam Caves",
 "district": "Chengalpattu",
 "state": "tamil-nadu",
 "category": "Caves"
-},
-{
-"k": "tamil-nadu:372",
-"name": "Madhuranthakam Eri Katha Ramar",
-"district": "Chengalpattu",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:373",
-"name": "Melmaruvathur Adhiparasakthi",
-"district": "Chengalpattu",
-"state": "tamil-nadu",
-"category": "Temple"
 },
 {
 "k": "tamil-nadu:374",
@@ -11102,34 +10556,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:377",
-"name": "Thiruninravur Bhaktavatsala Perumal",
-"district": "Tiruvallur",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:378",
-"name": "Kaveripakkam Lake",
-"district": "Ranipet",
-"state": "tamil-nadu",
-"category": "Lake"
-},
-{
-"k": "tamil-nadu:379",
-"name": "Vallimalai Murugan",
-"district": "Vellore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:381",
-"name": "Kelavarapalli Dam",
-"district": "Krishnagiri",
-"state": "tamil-nadu",
-"category": "Lake"
-},
-{
 "k": "tamil-nadu:382",
 "name": "Vathalmalai",
 "district": "Dharmapuri",
@@ -11137,29 +10563,8 @@
 "category": "Hill station"
 },
 {
-"k": "tamil-nadu:384",
-"name": "Kurumbapatti Zoo",
-"district": "Salem",
-"state": "tamil-nadu",
-"category": "Zoo"
-},
-{
-"k": "tamil-nadu:385",
-"name": "Yercaud Lake",
-"district": "Salem",
-"state": "tamil-nadu",
-"category": "Lake"
-},
-{
 "k": "tamil-nadu:386",
 "name": "Shevaroy Temple",
-"district": "Salem",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:388",
-"name": "Tharamangalam Kailasanathar",
 "district": "Salem",
 "state": "tamil-nadu",
 "category": "Temple"
@@ -11179,39 +10584,11 @@
 "category": "Market"
 },
 {
-"k": "tamil-nadu:393",
-"name": "Pollachi Market",
-"district": "Coimbatore",
-"state": "tamil-nadu",
-"category": "Market"
-},
-{
 "k": "tamil-nadu:395",
 "name": "Anaikatti",
 "district": "Coimbatore",
 "state": "tamil-nadu",
 "category": "Village"
-},
-{
-"k": "tamil-nadu:396",
-"name": "Karamadai Ranganathar",
-"district": "Coimbatore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:397",
-"name": "Elk Falls, Kotagiri",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Waterfall"
-},
-{
-"k": "tamil-nadu:398",
-"name": "Rangaswamy Pillar",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Viewpoint"
 },
 {
 "k": "tamil-nadu:399",
@@ -11242,20 +10619,6 @@
 "category": "Viewpoint"
 },
 {
-"k": "tamil-nadu:404",
-"name": "Ooty Pine Forest",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Forest"
-},
-{
-"k": "tamil-nadu:406",
-"name": "Theppakadu Elephant Camp",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Wildlife"
-},
-{
 "k": "tamil-nadu:408",
 "name": "Shenbaganur Museum",
 "district": "Dindigul",
@@ -11284,25 +10647,11 @@
 "category": "Waterfall"
 },
 {
-"k": "tamil-nadu:412",
-"name": "Kannagi Temple (Mangala Devi)",
-"district": "Theni",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:414",
 "name": "Madurai Jigarthanda",
 "district": "Madurai",
 "state": "tamil-nadu",
 "category": "Food"
-},
-{
-"k": "tamil-nadu:415",
-"name": "Thirumohur Kalamegaperumal",
-"district": "Madurai",
-"state": "tamil-nadu",
-"category": "Temple"
 },
 {
 "k": "tamil-nadu:416",
@@ -11317,13 +10666,6 @@
 "district": "Virudhunagar",
 "state": "tamil-nadu",
 "category": "Lake"
-},
-{
-"k": "tamil-nadu:421",
-"name": "Panchamukha Hanuman Temple, Rameswaram",
-"district": "Ramanathapuram",
-"state": "tamil-nadu",
-"category": "Temple"
 },
 {
 "k": "tamil-nadu:422",
@@ -11343,13 +10685,6 @@
 "k": "tamil-nadu:425",
 "name": "Tirugokarnam",
 "district": "Pudukkottai",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:427",
-"name": "Thirukarugavur Garbharakshambigai",
-"district": "Thanjavur",
 "state": "tamil-nadu",
 "category": "Temple"
 },
@@ -11382,39 +10717,11 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:433",
-"name": "Thiruvanthipuram Devanathaswamy",
-"district": "Cuddalore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:434",
-"name": "Vadalur Sathya Gnana Sabhai",
-"district": "Cuddalore",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
-"k": "tamil-nadu:435",
-"name": "Auroville Beach",
-"district": "Viluppuram",
-"state": "tamil-nadu",
-"category": "Beach"
-},
-{
 "k": "tamil-nadu:436",
 "name": "Beema Falls, Jamunamarathur",
 "district": "Tiruvannamalai",
 "state": "tamil-nadu",
 "category": "Waterfall"
-},
-{
-"k": "tamil-nadu:437",
-"name": "Gandhi Mandapam, Kanyakumari",
-"district": "Kanniyakumari",
-"state": "tamil-nadu",
-"category": "Monument"
 },
 {
 "k": "tamil-nadu:439",
@@ -11436,27 +10743,6 @@
 "district": "Kanniyakumari",
 "state": "tamil-nadu",
 "category": "Waterfall"
-},
-{
-"k": "tamil-nadu:443",
-"name": "Uvari Beach",
-"district": "Tirunelveli",
-"state": "tamil-nadu",
-"category": "Beach"
-},
-{
-"k": "tamil-nadu:444",
-"name": "Five Falls, Courtallam",
-"district": "Tenkasi",
-"state": "tamil-nadu",
-"category": "Waterfall"
-},
-{
-"k": "tamil-nadu:447",
-"name": "Kovilpatti Kadalai Mittai",
-"district": "Thoothukudi",
-"state": "tamil-nadu",
-"category": "Food"
 },
 {
 "k": "telangana:3",
