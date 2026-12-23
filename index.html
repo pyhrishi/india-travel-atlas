@@ -3206,7 +3206,7 @@ const ordN=n=>n+(n%100>10&&n%100<14?"th":["th","st","nd","rd"][n%10]||"th");
 const spanT=(a,b)=>`${yT(a)} to ${b>=NOWY?"now":yT(b)}`;
 /* a date in words, as exact as the source and no more */
 function whenT(r){const{lo,hi,pr}=r;
-  if(pr==="p"||pr==="h"&&lo!==hi)return`Between ${lo} and ${hi}`;
+  if(pr==="p"||pr==="h"&&lo!==hi)return`Between ${lo<0&&hi>=0?bY(-lo)+" BCE":Math.abs(lo)} and ${hi<0?bY(-hi)+" BCE":lo<0?hi+" CE":hi}`;
   if(pr==="d")return hi-lo===9?`${lo}s`:`About ${yT(lo)}`;
   if(lo===hi)return pr==="c"?`About ${yT(lo)}`:yT(lo);
   if(pr==="c"&&hi>0&&lo>=0){const c=Math.floor(lo/100)+1,w=hi-lo,m=lo%100,ce=c<=10?" CE":"";
