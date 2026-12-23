@@ -17,6 +17,7 @@ Live site: https://pyhrishi.github.io/india-travel-atlas/ (GitHub Pages serves t
   To correct a wrong match, edit `facts.py`: add the place to `RIGHT_ARTICLE` (the exact title to use) or `MANUAL_ARTICLE_EXCLUSIONS` (no article).
 - `data/photos.json`, `data/photo-credits.json` — written by the photo Actions. Don't edit.
 - `data/reach.json` — nearest station/airport per place. After adding places run `python3 tools/update_reach.py [stations.json]` (DataMeet railways file). Places without an entry show no "Getting there" card.
+- `data/time.json` — dates for "India through time" (the time map, dynasty pages, the "Through time" card on a place, and the Passport's history). Edited by hand. `p`: state → `n` → `[from, to, code, dynasties]`; `l`: a line and later chapters for iconic places; `dyn`: dynasties; `mom`: moments on the slider (a fourth value of 1 means Play stops there). The first letter of the code is how exact the date is (`e` exact, `c` about or a century, `d` decade, `p` only the dynasty is known, `h` something happened here), the second is the kind (`b` built, `f` founded, `o` opened, `h` event, `p` period). Only add a date a source gives; leave a place out rather than guess. When a place is removed, remove its date or move it to the entry that stays. Run `python3 tools/check_time.py` after editing.
 - `sw.js` — service worker. After changing data or `index.html`, run `python3 tools/bump_sw.py` so installed apps refresh their offline copy.
 
 ## After changing place data
