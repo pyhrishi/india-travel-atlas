@@ -93,6 +93,99 @@ MANUAL_ARTICLE_EXCLUSIONS = {
     'andhra-pradesh:196': 'Hemavathi result is a film, not the Hemavathi temple complex',
     'andhra-pradesh:197': 'Kadiri town article does not verify the Lakshmi Narasimha temple itself',
     'andhra-pradesh:200': 'Rayadurgam town article does not verify the fort itself',
+    'andhra-pradesh:265': 'ISKCON article is not about ISKCON Temple, Visakhapatnam',
+    'arunachal-pradesh:69': 'Gelation article is not about Gelling',
+    'assam:77': 'Auniati Satra article is not about Garamur Satra',
+    'assam:104': 'Nehru Stadium, Guwahati article is not about Guwahati War Cemetery',
+    'assam:167': 'Guwahati Tea Auction Centre article is not about Khorikaa, Guwahati',
+    'assam:216': 'Nehru Stadium, Guwahati article is not about Gandhi Mandap, Guwahati',
+    'assam:240': 'Ugratara Devalaya article is not about Chatrakar Devalaya',
+    'bihar:8': 'Gandhi Maidan Marg article is not about Gandhi Ghat',
+    'bihar:219': 'Tomb of Sher Shah Suri article is not about Tomb of Islam Shah Suri, Sasaram',
+    'chandigarh:23': 'Sector 16 Stadium article is not about International Dolls Museum, Sector 23',
+    'chandigarh:24': 'Sector 16 Stadium article is not about Natural History Museum, Sector 10',
+    'dadra-and-nagar-haveli-and-daman-and-diu:14': 'Jerome article is not about Nani Daman Fort (St Jerome)',
+    'goa:72': 'House of Braganza article is not about Braganza House, Chandor',
+    'goa:145': 'Our Lady of the Immaculate Conception Church, Goa article is not about Our Lady of Grace Church (Chorão Island)',
+    'gujarat:135': 'Silver Jubilee Railway Bridge Bharuch article is not about Golden Bridge, Bharuch',
+    'haryana:102': 'Kalka–Shimla Railway article is not about Kali Mata Temple, Kalka',
+    'himachal-pradesh:287': 'Sun temple article is not about Sun Temple, Nirath',
+    'jharkhand:3': 'Jain temples, Rajgir article is not about Naulakha Mandir',
+    'jharkhand:51': 'Lower Ghaghri Falls article is not about Upper Ghaghri Falls',
+    'jharkhand:130': 'Congregational mosque article is not about Jami Masjid, Rajmahal',
+    'karnataka:45': 'Chandramauleshwara Temple, Unkal article is not about Unkal Lake',
+    'karnataka:352': 'Town hall article is not about Rangacharlu Memorial Hall (Town Hall), Mysuru',
+    'kerala:125': 'Jain temple article is not about Jain Temple, Sulthan Bathery',
+    'madhya-pradesh:46': "Bahadur Shah's conquest of Malwa article is not about Hoshang Shah's Tomb",
+    'madhya-pradesh:112': 'Rani Durgavati article is not about Nauradehi (Veerangana Durgavati) Tiger Reserve',
+    'maharashtra:244': 'Britannia article is not about Britannia & Co, Ballard Estate',
+    'maharashtra:405': 'Tapola article is not about Tapola (Shivsagar Lake)',
+    'manipur:75': 'Unity Park article is not about Unity Park & Menjor Centre',
+    'meghalaya:92': "Mary Help of Christians Cathedral, Shillong article is not about All Saints' Cathedral, Shillong",
+    'meghalaya:114': 'Lok Bhavan, Shillong article is not about Manipur Memorial, Shillong',
+    'odisha:253': 'Narasimha Temple, Bhubaneswar article is not about Bhaskareswar Temple, Bhubaneswar',
+    'odisha:266': 'Visvanatha Shiva Temple, Bhubaneswar article is not about Markandeswar Temple, Bhubaneswar',
+    'puducherry:1': 'White Town article is not about White Town (French Quarter)',
+    'punjab:21': 'Ropar Wetland article is not about Ropar Harappan Museum',
+    'punjab:170': 'Jallianwala Bagh massacre article is not about Ram Bagh Gate, Amritsar',
+    'rajasthan:11': 'Johari article is not about Johari & Bapu Bazaar',
+    'rajasthan:45': 'Sardar Government Museum article is not about Sardar Market & Clock Tower',
+    'rajasthan:160': 'Arabic article is not about Arabic & Persian Research Institute',
+    'rajasthan:249': 'Thar Desert article is not about Desert Culture Centre & Museum',
+    'rajasthan:255': 'Umaid Bhawan Palace article is not about Umaid Garden & Museum',
+    'rajasthan:314': 'Dhebar Lake article is not about Jaisamand Lake, Alwar',
+    'rajasthan:325': 'Pushkar Fair article is not about Rangji Temple, Pushkar',
+    'rajasthan:361': 'Narendra Modi article is not about Modi & Tibrewala Havelis, Jhunjhunu',
+    'rajasthan:382': 'Vasa, Rajasthan article is not about Vasantgarh',
+    'sikkim:27': 'North article is not about Seven Sisters Falls (North)',
+    'sikkim:117': 'Sakya article is not about Ngor (Sakya) Monastery, Gangtok',
+    'sikkim:126': 'Kupup article is not about Bitang Tso',
+    'sikkim:127': 'Narasimha article is not about Narsing',
+    'tamil-nadu:172': 'Krishna Mandapam, Mahabalipuram article is not about Mahabalipuram Sculpture Workshops',
+    'tamil-nadu:230': 'Nilathingal Thundam Perumal temple article is not about Vaikuntha Perumal Temple',
+    'tamil-nadu:317': 'Our Lady of Ransom Church, Kanyakumari article is not about Bhagavathy Amman Temple, Kanyakumari',
+    'tamil-nadu:437': 'Our Lady of Ransom Church, Kanyakumari article is not about Gandhi Mandapam, Kanyakumari',
+    'tamil-nadu:577': 'Dedication of the Basilica of Saint Mary Major article is not about Our Lady of Snows, Kallikulam',
+    'tamil-nadu:591': 'Seeyamangalam Jain cave temple article is not about Avanibhajana Pallaveshwaram Cave, Seeyamangalam',
+    'tamil-nadu:730': 'Yathothkari Perumal Temple article is not about Deepaprakasa Perumal Temple, Thoopul',
+    'tripura:35': 'Krishnanagar, Agartala article is not about Pushpabanta Palace, Agartala',
+    'tripura:53': 'Krishnanagar, Agartala article is not about Malancha Niwas, Agartala',
+    'uttar-pradesh:237': 'Husayniyya article is not about Imambara, Gorakhpur',
+    'uttarakhand:71': 'Naina Devi Himalayan Bird Conservation Reserve article is not about Naina Devi Temple, Nainital',
+    'uttarakhand:181': 'Naina Devi Himalayan Bird Conservation Reserve article is not about Naina Peak (China Peak)',
+    'uttarakhand:212': 'Roopkund article is not about Homkund',
+    'west-bengal:21': 'Chinatown article is not about Chinatown, Tiretta Bazaar',
+    'west-bengal:174': "Peter (Lord's cat) article is not about Peter Cat, Park Street",
+    'west-bengal:178': 'Arsalan article is not about Arsalan, Park Circus',
+    'west-bengal:328': 'British Cemetery, Cossimbazar article is not about Dutch Cemetery, Cossimbazar',
+    'west-bengal:341': 'Salt Lake Stadium article is not about Central Park (Banabitan), Salt Lake',
+}
+
+# Hand-picked articles for places whose name leads the search to something else (Lava the hill town, not molten lava).
+# Titles must be the article's exact current title. They skip the name and distance checks.
+RIGHT_ARTICLE = {
+    'andaman-and-nicobar-islands:9': 'Ross Island, South Andaman district',  # Netaji Subhash Chandra Bose Dweep (Ross Island)
+    'arunachal-pradesh:93': 'Golden Pagoda, Namsai',  # Golden Pagoda (Kongmu Kham)
+    'bihar:199': 'Vikramshila Setu',  # Vikramshila Setu
+    'delhi:135': 'Delhi Gate, Delhi',  # Delhi Gate
+    'goa:149': 'Museum of Christian Art',  # Convent of St Monica
+    'himachal-pradesh:177': 'Himachal Pradesh Cricket Association Stadium',  # HPCA Stadium
+    'himachal-pradesh:338': 'Shilla (mountain)',  # Shilla (mountain)
+    'ladakh:20': 'Magnetic Hill (India)',  # Magnetic Hill
+    'madhya-pradesh:71': 'Satdhara',  # Satdhara Stupas
+    'maharashtra:47': 'Dagadusheth Halwai Ganapati Temple',  # Dagdusheth Ganpati
+    'maharashtra:56': 'Mulshi Dam',  # Mulshi Lake
+    'maharashtra:255': 'The Asiatic Society of Mumbai',  # Asiatic Society Library (Town Hall)
+    'maharashtra:325': 'Kasba Ganapati',  # Kasba Ganpati
+    'odisha:175': 'Baitala Deula',  # Baitala Deula
+    'rajasthan:321': 'Varun Sagar Lake',  # Foy Sagar
+    'uttar-pradesh:206': 'Muir Central College',  # Muir College
+    'uttarakhand:50': 'Mansa Devi Temple, Haridwar',  # Mansa Devi & Chandi Devi
+    'uttarakhand:151': 'Mount Shivling',  # Shivling (Garhwal)
+    'uttarakhand:183': 'Nilkantha (mountain)',  # Neelkanth (Garhwal)
+    'uttarakhand:202': 'Ramman (festival)',  # Saloor-Dungra (Ramman)
+    'west-bengal:96': 'Lava, West Bengal',  # Lava & Neora Valley
+    'west-bengal:110': 'Gauḍa (city)',  # Gaur & Pandua
 }
 def sig(s):
     return {w for w in norm(s).split() if len(w) >= 4 and w not in GENERIC}
@@ -222,6 +315,9 @@ def main():
     for k in MANUAL_ARTICLE_EXCLUSIONS:
         if k in R:
             R.pop(k, None); M[k] = NOW; M2.add(k)
+    for k, w in RIGHT_ARTICLE.items():  # drop an earlier wrong match so the place is checked again
+        if (k in R and R[k].get('w') != w) or k in M:
+            R.pop(k, None); M.pop(k, None); H.pop(k, None); PEND.pop(k, None)
     fp = lambda p: hashlib.md5(f"{p['name']}|{p['ll'][0]:.3f}|{p['ll'][1]:.3f}".encode()).hexdigest()[:10]
     keys = {p['k'] for p in places}
     R = {k: v for k, v in R.items() if k in keys}; M = {k: v for k, v in M.items() if k in keys}
@@ -244,7 +340,7 @@ def main():
     # 1) direct titles (all name variants), 40 titles per request
     reqs = []
     for p in todo:
-        for v in variants(p['name']): reqs.append((v, p))
+        for v in ([RIGHT_ARTICLE[p['k']]] if p['k'] in RIGHT_ARTICLE else variants(p['name'])): reqs.append((v, p))
     for i in range(0, len(reqs), 40):
         chunk = reqs[i:i+40]; titles = sorted({v for v, _ in chunk})
         j = get(API, dict(PROPS, action='query', redirects='1', titles='|'.join(titles)))
@@ -259,13 +355,13 @@ def main():
         for v, p in chunk:
             if p['k'] in hit: continue
             pg = pages.get(alias[v])
-            if good(pg, p, True, broad): hit[p['k']] = pg
+            if (pg and 'missing' not in pg) if p['k'] in RIGHT_ARTICLE else good(pg, p, True, broad): hit[p['k']] = pg
     print(f'titles: {len(hit)} matched', flush=True)
     for p in todo:
         if p['k'] in hit: H[p['k']] = fp(p)
     checkpoint()
     # 2) search with district and state, 3) articles within 2 km that share a distinctive word
-    rest = [p for p in todo if p['k'] not in hit]
+    rest = [p for p in todo if p['k'] not in hit and p['k'] not in RIGHT_ARTICLE]
     for n, p in enumerate(rest):
         if time.time() - START > BUDGET:
             print(f'time budget reached at {n}/{len(rest)}; saving, the next run continues from here', flush=True); break

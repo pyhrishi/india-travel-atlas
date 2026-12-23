@@ -14,6 +14,7 @@ Live site: https://pyhrishi.github.io/india-travel-atlas/ (GitHub Pages serves t
 - `data/facts/<state>.json` and `data/facts/_unverified.json` — **written by the "Verify places" GitHub Action**
   (`.github/scripts/facts.py`). Each entry keyed by place `n`: `w` = matched Wikipedia title, `u` = URL, `x` = extract,
   `ll` = article coordinates. `_unverified.json` lists places with no matching article. Read these; don't edit them.
+  To correct a wrong match, edit `facts.py`: add the place to `RIGHT_ARTICLE` (the exact title to use) or `MANUAL_ARTICLE_EXCLUSIONS` (no article).
 - `data/photos.json`, `data/photo-credits.json` — written by the photo Actions. Don't edit.
 - `data/reach.json` — nearest station/airport per place. After adding places run `python3 tools/update_reach.py [stations.json]` (DataMeet railways file). Places without an entry show no "Getting there" card.
 - `sw.js` — service worker. After changing data or `index.html`, run `python3 tools/bump_sw.py` so installed apps refresh their offline copy.
