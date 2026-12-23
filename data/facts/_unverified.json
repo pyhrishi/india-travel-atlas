@@ -1,12 +1,5 @@
 [
 {
-"k": "andaman-and-nicobar-islands:3",
-"name": "Elephant Beach",
-"district": "South Andaman",
-"state": "andaman-and-nicobar-islands",
-"category": "Beach"
-},
-{
 "k": "andaman-and-nicobar-islands:4",
 "name": "Kalapathar Beach",
 "district": "South Andaman",
@@ -187,13 +180,6 @@
 "district": "Alluri Sitharama Raju",
 "state": "andhra-pradesh",
 "category": "Museum"
-},
-{
-"k": "andhra-pradesh:27",
-"name": "Kothapalli Waterfalls",
-"district": "Alluri Sitharama Raju",
-"state": "andhra-pradesh",
-"category": "Waterfall"
 },
 {
 "k": "andhra-pradesh:28",
@@ -679,6 +665,167 @@
 "category": "Summit trek"
 },
 {
+"k": "andhra-pradesh:272",
+"name": "Gurubhaktulakonda",
+"district": "Vizianagaram",
+"state": "andhra-pradesh",
+"category": "Buddhist site"
+},
+{
+"k": "andhra-pradesh:274",
+"name": "Ganta Stambham, Vizianagaram",
+"district": "Vizianagaram",
+"state": "andhra-pradesh",
+"category": "Monument"
+},
+{
+"k": "andhra-pradesh:278",
+"name": "Kapavaram Caves",
+"district": "East Godavari",
+"state": "andhra-pradesh",
+"category": "Caves"
+},
+{
+"k": "andhra-pradesh:279",
+"name": "Kathanilayam, Srikakulam",
+"district": "Srikakulam",
+"state": "andhra-pradesh",
+"category": "Culture"
+},
+{
+"k": "andhra-pradesh:280",
+"name": "ISKCON Tirupati",
+"district": "Tirupati",
+"state": "andhra-pradesh",
+"category": "Temple"
+},
+{
+"k": "andhra-pradesh:281",
+"name": "Andra Fort",
+"district": "Vizianagaram",
+"state": "andhra-pradesh",
+"category": "Fort"
+},
+{
+"k": "andhra-pradesh:282",
+"name": "Pandavula Metta, Korukonda",
+"district": "East Godavari",
+"state": "andhra-pradesh",
+"category": "Caves"
+},
+{
+"k": "andhra-pradesh:283",
+"name": "Durgakonda, Ramatheertham",
+"district": "Vizianagaram",
+"state": "andhra-pradesh",
+"category": "Buddhist site"
+},
+{
+"k": "andhra-pradesh:285",
+"name": "Christ Lutheran Church, Narsapuram",
+"district": "West Godavari",
+"state": "andhra-pradesh",
+"category": "Church"
+},
+{
+"k": "andhra-pradesh:286",
+"name": "Dutch Cemetery, Machilipatnam",
+"district": "Krishna",
+"state": "andhra-pradesh",
+"category": "Heritage"
+},
+{
+"k": "andhra-pradesh:287",
+"name": "Kalyandurg Dolmens",
+"district": "Ananthapuramu",
+"state": "andhra-pradesh",
+"category": "Heritage"
+},
+{
+"k": "andhra-pradesh:288",
+"name": "Yerragudi Ashokan Edicts",
+"district": "Kurnool",
+"state": "andhra-pradesh",
+"category": "Heritage"
+},
+{
+"k": "andhra-pradesh:289",
+"name": "Anupu",
+"district": "Palnadu",
+"state": "andhra-pradesh",
+"category": "Buddhist site"
+},
+{
+"k": "andhra-pradesh:290",
+"name": "Rayadurg Palace",
+"district": "Ananthapuramu",
+"state": "andhra-pradesh",
+"category": "Palace"
+},
+{
+"k": "andhra-pradesh:291",
+"name": "Annamayya Statue, Tallapaka",
+"district": "Annamayya",
+"state": "andhra-pradesh",
+"category": "Monument"
+},
+{
+"k": "andhra-pradesh:294",
+"name": "Mallikarjuna Temple, Kambaduru",
+"district": "Ananthapuramu",
+"state": "andhra-pradesh",
+"category": "Temple"
+},
+{
+"k": "andhra-pradesh:295",
+"name": "Madhavaraya Temple, Gorantla",
+"district": "Sri Sathya Sai",
+"state": "andhra-pradesh",
+"category": "Temple"
+},
+{
+"k": "andhra-pradesh:296",
+"name": "Rajula Mandagiri Edict",
+"district": "Kurnool",
+"state": "andhra-pradesh",
+"category": "Heritage"
+},
+{
+"k": "andhra-pradesh:297",
+"name": "Hamilton Masonic Lodge",
+"district": "Visakhapatnam",
+"state": "andhra-pradesh",
+"category": "Heritage"
+},
+{
+"k": "andhra-pradesh:299",
+"name": "Pitikesvara Temples",
+"district": "Markapuram",
+"state": "andhra-pradesh",
+"category": "Temple"
+},
+{
+"k": "andhra-pradesh:300",
+"name": "Ralph Smith Baptist Church",
+"district": "Alluri Sitharama Raju",
+"state": "andhra-pradesh",
+"category": "Church"
+},
+{
+"k": "andhra-pradesh:304",
+"name": "Hanuman Statue, Abbirajupalem",
+"district": "West Godavari",
+"state": "andhra-pradesh",
+"category": "Monument"
+},
+{
+"k": "andhra-pradesh:305",
+"name": "Agastheswara Temple",
+"district": "YSR Kadapa",
+"state": "andhra-pradesh",
+"category": "Temple"
+},
+{
 "k": "arunachal-pradesh:5",
 "name": "PT Tso Lake",
 "district": "Tawang",
@@ -861,13 +1008,6 @@
 "category": "Caves"
 },
 {
-"k": "arunachal-pradesh:55",
-"name": "Kane Wildlife Sanctuary",
-"district": "West Siang",
-"state": "arunachal-pradesh",
-"category": "Wildlife"
-},
-{
 "k": "arunachal-pradesh:57",
 "name": "Samten Yongcha Monastery",
 "district": "Shi Yomi",
@@ -938,20 +1078,6 @@
 "category": "Heritage"
 },
 {
-"k": "arunachal-pradesh:77",
-"name": "Dambuk",
-"district": "Lower Dibang Valley",
-"state": "arunachal-pradesh",
-"category": "Village"
-},
-{
-"k": "arunachal-pradesh:79",
-"name": "Dibang Wildlife Sanctuary",
-"district": "Dibang Valley",
-"state": "arunachal-pradesh",
-"category": "Wildlife"
-},
-{
 "k": "arunachal-pradesh:80",
 "name": "Seven Lakes Trek",
 "district": "Dibang Valley",
@@ -992,13 +1118,6 @@
 "district": "Longding",
 "state": "arunachal-pradesh",
 "category": "Village"
-},
-{
-"k": "arunachal-pradesh:104",
-"name": "Chumi Gyatse Falls",
-"district": "Tawang",
-"state": "arunachal-pradesh",
-"category": "Waterfall"
 },
 {
 "k": "arunachal-pradesh:105",
@@ -1087,20 +1206,6 @@
 {
 "k": "arunachal-pradesh:128",
 "name": "Ligu Village",
-"district": "Upper Subansiri",
-"state": "arunachal-pradesh",
-"category": "Village"
-},
-{
-"k": "arunachal-pradesh:129",
-"name": "Taliha",
-"district": "Upper Subansiri",
-"state": "arunachal-pradesh",
-"category": "Village"
-},
-{
-"k": "arunachal-pradesh:130",
-"name": "Nacho",
 "district": "Upper Subansiri",
 "state": "arunachal-pradesh",
 "category": "Village"
@@ -1209,6 +1314,20 @@
 "district": "Lower Dibang Valley",
 "state": "arunachal-pradesh",
 "category": "Hill"
+},
+{
+"k": "arunachal-pradesh:163",
+"name": "RIWATCH Museum, Roing",
+"district": "Lower Dibang Valley",
+"state": "arunachal-pradesh",
+"category": "Museum"
+},
+{
+"k": "arunachal-pradesh:167",
+"name": "Monigong",
+"district": "Shi Yomi",
+"state": "arunachal-pradesh",
+"category": "Village"
 },
 {
 "k": "assam:2",
@@ -1351,13 +1470,6 @@
 "category": "Temple"
 },
 {
-"k": "assam:71",
-"name": "Borail Wildlife Sanctuary",
-"district": "Cachar",
-"state": "assam",
-"category": "Wildlife"
-},
-{
 "k": "assam:74",
 "name": "Kamalabari Satra",
 "district": "Majuli",
@@ -1384,13 +1496,6 @@
 "district": "Jorhat",
 "state": "assam",
 "category": "Heritage"
-},
-{
-"k": "assam:82",
-"name": "Dhekiakhowa Bornamghar",
-"district": "Jorhat",
-"state": "assam",
-"category": "Satra"
 },
 {
 "k": "assam:89",
@@ -1489,13 +1594,6 @@
 "district": "Dibrugarh",
 "state": "assam",
 "category": "Garden"
-},
-{
-"k": "assam:119",
-"name": "Sonbeel",
-"district": "Sribhumi",
-"state": "assam",
-"category": "Wetland"
 },
 {
 "k": "assam:121",
@@ -1694,13 +1792,6 @@
 "category": "Wildlife"
 },
 {
-"k": "assam:163",
-"name": "Ai River at Bengtol",
-"district": "Chirang",
-"state": "assam",
-"category": "River"
-},
-{
 "k": "assam:165",
 "name": "Panchpeer Mokam, Hailakandi",
 "district": "Hailakandi",
@@ -1713,6 +1804,216 @@
 "district": "Dima Hasao",
 "state": "assam",
 "category": "Heritage"
+},
+{
+"k": "assam:205",
+"name": "Biswanath Shivalinga",
+"district": "Biswanath",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:206",
+"name": "Ghuguha Dol",
+"district": "Dhemaji",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:207",
+"name": "Kanai Barasi Bowa Inscription",
+"district": "Kamrup",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:209",
+"name": "Ultapani Reserve Forest",
+"district": "Kokrajhar",
+"state": "assam",
+"category": "Forest"
+},
+{
+"k": "assam:210",
+"name": "Champawati Falls, Chapanala",
+"district": "Nagaon",
+"state": "assam",
+"category": "Waterfall"
+},
+{
+"k": "assam:212",
+"name": "Vishnu Dol, Sivasagar",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:214",
+"name": "Maghnowa Dol",
+"district": "Lakhimpur",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:215",
+"name": "Ek Patthar Ghar, Maibong",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:217",
+"name": "Swahid Smarak Kshetra",
+"district": "Kamrup Metropolitan",
+"state": "assam",
+"category": "Memorial"
+},
+{
+"k": "assam:218",
+"name": "Khaspur Kachari Ruins",
+"district": "Cachar",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:219",
+"name": "Bordol Temple, Biswanath",
+"district": "Biswanath",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:220",
+"name": "Devi Dol, Gaurisagar",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:221",
+"name": "Devi Dol, Sivasagar",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:223",
+"name": "Sasoni Merbeel",
+"district": "Dibrugarh",
+"state": "assam",
+"category": "Lake"
+},
+{
+"k": "assam:224",
+"name": "Chandra Bharati Hills, North Guwahati",
+"district": "Kamrup Metropolitan",
+"state": "assam",
+"category": "Hill"
+},
+{
+"k": "assam:228",
+"name": "Sacred Heart Cathedral, Dibrugarh",
+"district": "Dibrugarh",
+"state": "assam",
+"category": "Church"
+},
+{
+"k": "assam:229",
+"name": "Bolosan Monoliths",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:230",
+"name": "Derebara Monoliths",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:231",
+"name": "Khartong Monoliths",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:232",
+"name": "Kobak Monoliths",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:234",
+"name": "Piyali Phukanar Doul",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:235",
+"name": "Gorokhiya Doul",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:236",
+"name": "Hara Gauri Doul, Joysagar",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:237",
+"name": "Podumoni Than",
+"district": "Lakhimpur",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:239",
+"name": "Moinaporia Namghar",
+"district": "Jorhat",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:241",
+"name": "Duargarila Rock Inscription",
+"district": "Kamrup Metropolitan",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:248",
+"name": "Borpatra Tank",
+"district": "Sivasagar",
+"state": "assam",
+"category": "Sacred tank"
+},
+{
+"k": "assam:250",
+"name": "Dhandi Temple",
+"district": "Biswanath",
+"state": "assam",
+"category": "Temple"
+},
+{
+"k": "assam:251",
+"name": "Rangamati Idgah",
+"district": "Kokrajhar",
+"state": "assam",
+"category": "Heritage"
+},
+{
+"k": "assam:252",
+"name": "Vasudeva Doul",
+"district": "Biswanath",
+"state": "assam",
+"category": "Temple"
 },
 {
 "k": "bihar:17",
@@ -1869,13 +2170,6 @@
 "category": "Wildlife"
 },
 {
-"k": "bihar:74",
-"name": "Lachhuar Jain Temple",
-"district": "Jamui",
-"state": "bihar",
-"category": "Temple"
-},
-{
 "k": "bihar:75",
 "name": "Kakolat Waterfall",
 "district": "Nawada",
@@ -2021,13 +2315,6 @@
 "district": "Bhagalpur",
 "state": "bihar",
 "category": "Ashram"
-},
-{
-"k": "bihar:122",
-"name": "Batteshwar Sthan",
-"district": "Bhagalpur",
-"state": "bihar",
-"category": "Temple"
 },
 {
 "k": "bihar:125",
@@ -2191,6 +2478,97 @@
 "category": "Farms"
 },
 {
+"k": "bihar:180",
+"name": "Eco Park, Patna",
+"district": "Patna",
+"state": "bihar",
+"category": "Park"
+},
+{
+"k": "bihar:210",
+"name": "Maharajadhiraj Lakshmishwar Singh Museum",
+"district": "Darbhanga",
+"state": "bihar",
+"category": "Museum"
+},
+{
+"k": "bihar:215",
+"name": "Kauwadol Hill Sculptures",
+"district": "Gaya",
+"state": "bihar",
+"category": "Heritage"
+},
+{
+"k": "bihar:216",
+"name": "Tomb of Malik Ibrahim Baya",
+"district": "Nalanda",
+"state": "bihar",
+"category": "Monument"
+},
+{
+"k": "bihar:217",
+"name": "Ashokan Edict, Chandan Shahid Hill",
+"district": "Rohtas",
+"state": "bihar",
+"category": "Heritage"
+},
+{
+"k": "bihar:223",
+"name": "Sagardih Stupa",
+"district": "East Champaran",
+"state": "bihar",
+"category": "Buddhist site"
+},
+{
+"k": "bihar:227",
+"name": "Jagdishpur Buddha",
+"district": "Nalanda",
+"state": "bihar",
+"category": "Buddhist site"
+},
+{
+"k": "bihar:236",
+"name": "Kurisarai Ruins",
+"district": "Gaya",
+"state": "bihar",
+"category": "Buddhist site"
+},
+{
+"k": "bihar:237",
+"name": "Ghejan",
+"district": "Jehanabad",
+"state": "bihar",
+"category": "Buddhist site"
+},
+{
+"k": "bihar:238",
+"name": "Manjhi Fort Mound",
+"district": "Saran",
+"state": "bihar",
+"category": "Fort"
+},
+{
+"k": "bihar:239",
+"name": "Marhia Burial Mounds",
+"district": "West Champaran",
+"state": "bihar",
+"category": "Heritage"
+},
+{
+"k": "bihar:241",
+"name": "Chhoti Pahari Stupa",
+"district": "Patna",
+"state": "bihar",
+"category": "Buddhist site"
+},
+{
+"k": "bihar:242",
+"name": "Mir Ashraf Mosque, Patna",
+"district": "Patna",
+"state": "bihar",
+"category": "Mosque"
+},
+{
 "k": "chandigarh:7",
 "name": "Le Corbusier Centre",
 "district": "Chandigarh",
@@ -2217,6 +2595,20 @@
 "district": "Chandigarh",
 "state": "chandigarh",
 "category": "Food"
+},
+{
+"k": "chandigarh:20",
+"name": "Bougainvillea Garden, Sector 3",
+"district": "Chandigarh",
+"state": "chandigarh",
+"category": "Garden"
+},
+{
+"k": "chandigarh:21",
+"name": "Butterfly Park, Sector 26",
+"district": "Chandigarh",
+"state": "chandigarh",
+"category": "Park"
 },
 {
 "k": "chhattisgarh:4",
@@ -2324,13 +2716,6 @@
 "category": "National park"
 },
 {
-"k": "chhattisgarh:27",
-"name": "Purkhauti Muktangan",
-"district": "Raipur",
-"state": "chhattisgarh",
-"category": "Museum"
-},
-{
 "k": "chhattisgarh:28",
 "name": "Nandanvan Jungle Safari",
 "district": "Raipur",
@@ -2343,13 +2728,6 @@
 "district": "Kabirdham",
 "state": "chhattisgarh",
 "category": "Heritage"
-},
-{
-"k": "chhattisgarh:41",
-"name": "Kanan Pendari Zoo",
-"district": "Bilaspur",
-"state": "chhattisgarh",
-"category": "Wildlife"
 },
 {
 "k": "chhattisgarh:44",
@@ -2758,6 +3136,244 @@
 "category": "Summit trek"
 },
 {
+"k": "chhattisgarh:138",
+"name": "Damakheda (Kabir Dharm Nagar)",
+"district": "Balodabazar-Bhatapara",
+"state": "chhattisgarh",
+"category": "Ashram"
+},
+{
+"k": "chhattisgarh:140",
+"name": "Narayanpur Mahadev Temple",
+"district": "Balodabazar-Bhatapara",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:141",
+"name": "Deokirari Shiva Temple",
+"district": "Bilaspur",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:142",
+"name": "Twin Ganesha, Barsur",
+"district": "Dantewada",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:143",
+"name": "Sita Devi Temple, Deorbija",
+"district": "Bemetara",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:144",
+"name": "Phanikeshwar Mahadev Temple, Fingeshwar",
+"district": "Gariaband",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:145",
+"name": "Jagannath Temple, Khallari",
+"district": "Mahasamund",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:149",
+"name": "Pujaripali Temple",
+"district": "Sarangarh-Bilaigarh",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:150",
+"name": "Samat Sarna, Dipadih",
+"district": "Balrampur",
+"state": "chhattisgarh",
+"category": "Heritage"
+},
+{
+"k": "chhattisgarh:151",
+"name": "Chitavari Devi Temple, Dhobni",
+"district": "Balodabazar-Bhatapara",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:153",
+"name": "Gamawada Memorial Pillars",
+"district": "Dantewada",
+"state": "chhattisgarh",
+"category": "Heritage"
+},
+{
+"k": "chhattisgarh:155",
+"name": "Mahadev Temple, Tuman",
+"district": "Korba",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:157",
+"name": "Garh Dhanora",
+"district": "Kondagaon",
+"state": "chhattisgarh",
+"category": "Heritage"
+},
+{
+"k": "chhattisgarh:161",
+"name": "Kapileshwar Temples & Baori, Balod",
+"district": "Balod",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:162",
+"name": "Shiva Temple, Bastar Village",
+"district": "Bastar",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:163",
+"name": "Satmahala Temples, Kalcha",
+"district": "Surguja",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:164",
+"name": "Karneshwar Temples, Sihawa",
+"district": "Dhamtari",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:166",
+"name": "Shiva Temple, Gandai",
+"district": "Khairagarh-Chhuikhadan-Gandai",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:167",
+"name": "Battisa Temple, Barsur",
+"district": "Dantewada",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:168",
+"name": "Ganga Maiya Temple, Jhalmala",
+"district": "Balod",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:170",
+"name": "Sarvamangla Temple, Korba",
+"district": "Korba",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:171",
+"name": "Dodrepal Temple",
+"district": "Bastar",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:172",
+"name": "Cherka Deur, Deogarh",
+"district": "Surguja",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:173",
+"name": "Brick Temple, Nawagaon",
+"district": "Raipur",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:174",
+"name": "Shiva Temple, Gumadpal",
+"district": "Bastar",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:175",
+"name": "Shiva Temples, Harratoli",
+"district": "Balrampur",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:176",
+"name": "Rani Talab Temple, Dipadih",
+"district": "Balrampur",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:185",
+"name": "Gudhiyari Temple, Kesharpal",
+"district": "Bastar",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:186",
+"name": "Ghatiyari Temple Ruins",
+"district": "Khairagarh-Chhuikhadan-Gandai",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:187",
+"name": "Gadiya Shiva Temple",
+"district": "Bastar",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
+"k": "chhattisgarh:188",
+"name": "Kasigarh Fort",
+"district": "Sakti",
+"state": "chhattisgarh",
+"category": "Fort"
+},
+{
+"k": "chhattisgarh:189",
+"name": "Kotgarh Fort, Akaltara",
+"district": "Janjgir-Champa",
+"state": "chhattisgarh",
+"category": "Fort"
+},
+{
+"k": "chhattisgarh:190",
+"name": "Kotmi Fort",
+"district": "Janjgir-Champa",
+"state": "chhattisgarh",
+"category": "Fort"
+},
+{
+"k": "chhattisgarh:193",
+"name": "Ghughusraja Temple",
+"district": "Bemetara",
+"state": "chhattisgarh",
+"category": "Temple"
+},
+{
 "k": "dadra-and-nagar-haveli-and-daman-and-diu:2",
 "name": "Naida Caves",
 "district": "Diu",
@@ -2856,6 +3472,83 @@
 "category": "Village"
 },
 {
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:26",
+"name": "Gomtimata Beach",
+"district": "Diu",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Beach"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:27",
+"name": "Mirasol Lake Garden, Kadaiya",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Garden"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:28",
+"name": "Vanakbara",
+"district": "Diu",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Village"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:29",
+"name": "Zampa Gateway, Diu",
+"district": "Diu",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Heritage"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:30",
+"name": "Our Lady of Rosary Chapel, Daman",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Church"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:31",
+"name": "Church of Our Lady of the Sea, Daman",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Church"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:32",
+"name": "Church of Our Lady of Remedies, Fudam",
+"district": "Diu",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Church"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:33",
+"name": "Dominican Monastery Ruins, Daman",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Heritage"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:35",
+"name": "Church of Our Lady of Remedies, Daman",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Church"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:36",
+"name": "Jama Masjid, Diu",
+"district": "Diu",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Mosque"
+},
+{
+"k": "dadra-and-nagar-haveli-and-daman-and-diu:37",
+"name": "Ruined Church, Moti Daman",
+"district": "Daman",
+"state": "dadra-and-nagar-haveli-and-daman-and-diu",
+"category": "Heritage"
+},
+{
 "k": "delhi:4",
 "name": "Old Delhi Food Walk",
 "district": "Old Delhi",
@@ -2903,13 +3596,6 @@
 "district": "North Goa",
 "state": "goa",
 "category": "Waterfall"
-},
-{
-"k": "goa:25",
-"name": "Brahma Temple, Carambolim",
-"district": "North Goa",
-"state": "goa",
-"category": "Temple"
 },
 {
 "k": "goa:36",
@@ -3122,6 +3808,111 @@
 "category": "Hike"
 },
 {
+"k": "goa:151",
+"name": "Kazur Rock Carvings",
+"district": "Kushavati",
+"state": "goa",
+"category": "Heritage"
+},
+{
+"k": "goa:153",
+"name": "Marmagoa Fort",
+"district": "North Goa",
+"state": "goa",
+"category": "Fort"
+},
+{
+"k": "goa:162",
+"name": "Church of St Francis, Colvale",
+"district": "North Goa",
+"state": "goa",
+"category": "Church"
+},
+{
+"k": "goa:166",
+"name": "Brahmapuri (Gomanteshwar), Old Goa",
+"district": "North Goa",
+"state": "goa",
+"category": "Temple"
+},
+{
+"k": "goa:171",
+"name": "Jain Basti Ruins, Bandivade",
+"district": "North Goa",
+"state": "goa",
+"category": "Heritage"
+},
+{
+"k": "goa:173",
+"name": "Namazgah, Bicholim",
+"district": "North Goa",
+"state": "goa",
+"category": "Monument"
+},
+{
+"k": "goa:174",
+"name": "Narayandev Temple, Vichundre",
+"district": "Kushavati",
+"state": "goa",
+"category": "Temple"
+},
+{
+"k": "goa:177",
+"name": "Rudreshwar Temple, Harvalem",
+"district": "North Goa",
+"state": "goa",
+"category": "Temple"
+},
+{
+"k": "goa:178",
+"name": "Shigao Cave",
+"district": "Kushavati",
+"state": "goa",
+"category": "Caves"
+},
+{
+"k": "goa:179",
+"name": "Sidhanath Cave, Surla",
+"district": "North Goa",
+"state": "goa",
+"category": "Caves"
+},
+{
+"k": "goa:182",
+"name": "Surla Mosque & Tank",
+"district": "North Goa",
+"state": "goa",
+"category": "Mosque"
+},
+{
+"k": "goa:189",
+"name": "Gate of Adil Shah's Palace, Old Goa",
+"district": "North Goa",
+"state": "goa",
+"category": "Heritage"
+},
+{
+"k": "goa:198",
+"name": "House of Bull, Old Goa",
+"district": "North Goa",
+"state": "goa",
+"category": "Heritage"
+},
+{
+"k": "goa:200",
+"name": "São Tomé Fort, Tivim",
+"district": "North Goa",
+"state": "goa",
+"category": "Fort"
+},
+{
+"k": "goa:201",
+"name": "Church of St Peter, Bainguinim",
+"district": "North Goa",
+"state": "goa",
+"category": "Church"
+},
+{
 "k": "gujarat:1",
 "name": "White Rann of Kutch",
 "district": "Kutch",
@@ -3218,13 +4009,6 @@
 "district": "Dang",
 "state": "gujarat",
 "category": "Waterfall"
-},
-{
-"k": "gujarat:86",
-"name": "Dandi",
-"district": "Navsari",
-"state": "gujarat",
-"category": "Heritage"
 },
 {
 "k": "gujarat:90",
@@ -3346,13 +4130,6 @@
 "category": "Campsite"
 },
 {
-"k": "gujarat:142",
-"name": "Wilson Hills",
-"district": "Valsad",
-"state": "gujarat",
-"category": "Hill station"
-},
-{
 "k": "gujarat:143",
 "name": "Don Hill",
 "district": "Dang",
@@ -3386,13 +4163,6 @@
 "district": "Bhavnagar",
 "state": "gujarat",
 "category": "Temple"
-},
-{
-"k": "gujarat:148",
-"name": "Gaurishankar Lake",
-"district": "Bhavnagar",
-"state": "gujarat",
-"category": "Lake"
 },
 {
 "k": "gujarat:152",
@@ -3598,13 +4368,6 @@
 "category": "Heritage"
 },
 {
-"k": "haryana:59",
-"name": "Madhogarh Fort",
-"district": "Mahendragarh",
-"state": "haryana",
-"category": "Fort"
-},
-{
 "k": "haryana:60",
 "name": "Rewari Steam Loco Shed",
 "district": "Rewari",
@@ -3638,13 +4401,6 @@
 "district": "Palwal",
 "state": "haryana",
 "category": "Heritage"
-},
-{
-"k": "haryana:69",
-"name": "Kotla Fort & Lake",
-"district": "Nuh",
-"state": "haryana",
-"category": "Fort"
 },
 {
 "k": "haryana:70",
@@ -3771,6 +4527,62 @@
 "district": "Ambala",
 "state": "haryana",
 "category": "Memorial"
+},
+{
+"k": "haryana:141",
+"name": "Lat of Firoz Shah, Fatehabad",
+"district": "Fatehabad",
+"state": "haryana",
+"category": "Monument"
+},
+{
+"k": "haryana:144",
+"name": "Amin Mound (Abhimanyu Khera)",
+"district": "Kurukshetra",
+"state": "haryana",
+"category": "Heritage"
+},
+{
+"k": "haryana:145",
+"name": "Raja Karna ka Qila, Thanesar",
+"district": "Kurukshetra",
+"state": "haryana",
+"category": "Heritage"
+},
+{
+"k": "haryana:148",
+"name": "Khokhra Kot Mound, Rohtak",
+"district": "Rohtak",
+"state": "haryana",
+"category": "Heritage"
+},
+{
+"k": "haryana:150",
+"name": "Humayun's Mosque, Fatehabad",
+"district": "Fatehabad",
+"state": "haryana",
+"category": "Mosque"
+},
+{
+"k": "haryana:151",
+"name": "Gurdwara Manji Sahib, Karnal",
+"district": "Karnal",
+"state": "haryana",
+"category": "Gurdwara"
+},
+{
+"k": "haryana:158",
+"name": "Theh Polar Mound",
+"district": "Kaithal",
+"state": "haryana",
+"category": "Heritage"
+},
+{
+"k": "haryana:165",
+"name": "Bab-e-Faiz Gate, Panipat",
+"district": "Panipat",
+"state": "haryana",
+"category": "Heritage"
 },
 {
 "k": "himachal-pradesh:3",
@@ -4179,13 +4991,6 @@
 "category": "Waterfall"
 },
 {
-"k": "himachal-pradesh:190",
-"name": "Kugti Sanctuary",
-"district": "Chamba",
-"state": "himachal-pradesh",
-"category": "Wildlife"
-},
-{
 "k": "himachal-pradesh:192",
 "name": "Trilokpur Bala Sundari Temple",
 "district": "Sirmaur",
@@ -4466,6 +5271,202 @@
 "category": "Great drive"
 },
 {
+"k": "himachal-pradesh:284",
+"name": "Manleshwar Temple, Balag",
+"district": "Shimla",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:285",
+"name": "Champavati Temple, Chamba",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:286",
+"name": "Hari Rai Temple, Chamba",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:288",
+"name": "Barsela Memorial Stones, Mandi",
+"district": "Mandi",
+"state": "himachal-pradesh",
+"category": "Heritage"
+},
+{
+"k": "himachal-pradesh:289",
+"name": "Ashapuri Temple",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:291",
+"name": "Khaniara Rock Inscription",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Heritage"
+},
+{
+"k": "himachal-pradesh:295",
+"name": "Shiva Temple, Mangarh",
+"district": "Sirmaur",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:297",
+"name": "Gauri Shankar Temple, Dasal",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:299",
+"name": "Chandra–Bhaga Confluence, Tandi",
+"district": "Lahaul and Spiti",
+"state": "himachal-pradesh",
+"category": "River"
+},
+{
+"k": "himachal-pradesh:300",
+"name": "Gurdwara Paddal Sahib, Mandi",
+"district": "Mandi",
+"state": "himachal-pradesh",
+"category": "Gurdwara"
+},
+{
+"k": "himachal-pradesh:303",
+"name": "Lord Elgin's Tomb",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Memorial"
+},
+{
+"k": "himachal-pradesh:304",
+"name": "Sherab Ling Monastery",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Monastery"
+},
+{
+"k": "himachal-pradesh:311",
+"name": "Bijat Maharaj Temple, Sarahan",
+"district": "Shimla",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:314",
+"name": "Submerged Temples of Old Bilaspur",
+"district": "Bilaspur",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:319",
+"name": "Ardhanarishvara Temple, Mandi",
+"district": "Mandi",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:320",
+"name": "Bajreshwari Temple, Chamba",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:321",
+"name": "Jibhi Waterfall",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Waterfall"
+},
+{
+"k": "himachal-pradesh:322",
+"name": "Shangchul Mahadev Temple",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:324",
+"name": "Bansi Gopal Temple, Chamba",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:325",
+"name": "Sita Ram Temple, Chamba",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:326",
+"name": "Pathiyar Rock Inscription",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Heritage"
+},
+{
+"k": "himachal-pradesh:328",
+"name": "Shiva Temple, Jagatsukh",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
+"k": "himachal-pradesh:334",
+"name": "Sarotha Nala Rock Reliefs",
+"district": "Chamba",
+"state": "himachal-pradesh",
+"category": "Heritage"
+},
+{
+"k": "himachal-pradesh:335",
+"name": "Kanawar Wildlife Sanctuary",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Wildlife"
+},
+{
+"k": "himachal-pradesh:341",
+"name": "Machhial Lake",
+"district": "Mandi",
+"state": "himachal-pradesh",
+"category": "Lake"
+},
+{
+"k": "himachal-pradesh:344",
+"name": "Pangan Nyingmapa Monastery",
+"district": "Kullu",
+"state": "himachal-pradesh",
+"category": "Monastery"
+},
+{
+"k": "himachal-pradesh:346",
+"name": "Chaitru Stupa",
+"district": "Kangra",
+"state": "himachal-pradesh",
+"category": "Buddhist site"
+},
+{
+"k": "himachal-pradesh:347",
+"name": "Lankra Veer Temple, Summerkot",
+"district": "Shimla",
+"state": "himachal-pradesh",
+"category": "Temple"
+},
+{
 "k": "jammu-and-kashmir:3",
 "name": "Floating Vegetable Market",
 "district": "Srinagar",
@@ -4529,13 +5530,6 @@
 "category": "Adventure"
 },
 {
-"k": "jammu-and-kashmir:46",
-"name": "Mattan & Bumzu Caves",
-"district": "Anantnag",
-"state": "jammu-and-kashmir",
-"category": "Temple"
-},
-{
 "k": "jammu-and-kashmir:47",
 "name": "Yusmarg",
 "district": "Budgam",
@@ -4578,13 +5572,6 @@
 "category": "Temple"
 },
 {
-"k": "jammu-and-kashmir:76",
-"name": "Krimchi Temples",
-"district": "Udhampur",
-"state": "jammu-and-kashmir",
-"category": "Temple"
-},
-{
 "k": "jammu-and-kashmir:78",
 "name": "Guldanda",
 "district": "Doda",
@@ -4597,6 +5584,13 @@
 "district": "Kathua",
 "state": "jammu-and-kashmir",
 "category": "Hill"
+},
+{
+"k": "jammu-and-kashmir:83",
+"name": "Sarthal",
+"district": "Kishtwar",
+"state": "jammu-and-kashmir",
+"category": "Meadow"
 },
 {
 "k": "jammu-and-kashmir:85",
@@ -4704,6 +5698,55 @@
 "category": "Heritage"
 },
 {
+"k": "jammu-and-kashmir:185",
+"name": "Narastan Temple",
+"district": "Pulwama",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:187",
+"name": "Payar Temple",
+"district": "Pulwama",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:188",
+"name": "Buniyar Temple",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:190",
+"name": "Datta Temple, Bandi",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:208",
+"name": "Pratapaswami Temple, Tapar",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:209",
+"name": "Shiva Temple, Fatehgarh",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Temple"
+},
+{
+"k": "jammu-and-kashmir:212",
+"name": "Parihaspora Stupa & Monastery",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Buddhist site"
+},
+{
 "k": "jharkhand:4",
 "name": "Tapovan",
 "district": "Deoghar",
@@ -4786,13 +5829,6 @@
 "district": "Latehar",
 "state": "jharkhand",
 "category": "River"
-},
-{
-"k": "jharkhand:60",
-"name": "Sadni Falls",
-"district": "Gumla",
-"state": "jharkhand",
-"category": "Waterfall"
 },
 {
 "k": "jharkhand:61",
@@ -4956,6 +5992,69 @@
 "category": "Rock site"
 },
 {
+"k": "jharkhand:129",
+"name": "Christ Church (GEL), Ranchi",
+"district": "Ranchi",
+"state": "jharkhand",
+"category": "Church"
+},
+{
+"k": "jharkhand:134",
+"name": "Khakhparta Temple",
+"district": "Lohardaga",
+"state": "jharkhand",
+"category": "Temple"
+},
+{
+"k": "jharkhand:135",
+"name": "Khunti Tola Asura Site",
+"district": "Khunti",
+"state": "jharkhand",
+"category": "Heritage"
+},
+{
+"k": "jharkhand:138",
+"name": "St Ignatius Church, Soso",
+"district": "Gumla",
+"state": "jharkhand",
+"category": "Church"
+},
+{
+"k": "jharkhand:139",
+"name": "St Paul's Church, Tongo",
+"district": "Gumla",
+"state": "jharkhand",
+"category": "Church"
+},
+{
+"k": "jharkhand:142",
+"name": "Kunjla Asura Site",
+"district": "Khunti",
+"state": "jharkhand",
+"category": "Heritage"
+},
+{
+"k": "jharkhand:148",
+"name": "St Anne's Cathedral, Simdega",
+"district": "Simdega",
+"state": "jharkhand",
+"category": "Church"
+},
+{
+"k": "jharkhand:149",
+"name": "Ruam Fort",
+"district": "East Singhbhum",
+"state": "jharkhand",
+"category": "Fort"
+},
+{
+"k": "jharkhand:150",
+"name": "St Patrick's Cathedral, Gumla",
+"district": "Gumla",
+"state": "jharkhand",
+"category": "Church"
+},
+{
 "k": "karnataka:3",
 "name": "Vittala Temple & Stone Chariot",
 "district": "Vijayanagara",
@@ -5003,13 +6102,6 @@
 "district": "Haveri",
 "state": "karnataka",
 "category": "Temple"
-},
-{
-"k": "karnataka:56",
-"name": "Kondajji Lake",
-"district": "Davanagere",
-"state": "karnataka",
-"category": "Lake"
 },
 {
 "k": "karnataka:62",
@@ -5082,13 +6174,6 @@
 "category": "Trek"
 },
 {
-"k": "karnataka:162",
-"name": "Siddaganga Math",
-"district": "Tumakuru",
-"state": "karnataka",
-"category": "Ashram"
-},
-{
 "k": "karnataka:165",
 "name": "Om Beach",
 "district": "Uttara Kannada",
@@ -5150,13 +6235,6 @@
 "district": "Haveri",
 "state": "karnataka",
 "category": "Museum"
-},
-{
-"k": "karnataka:216",
-"name": "Jaladurga Fort",
-"district": "Raichur",
-"state": "karnataka",
-"category": "Fort"
 },
 {
 "k": "karnataka:218",
@@ -5290,13 +6368,6 @@
 "district": "Kodagu",
 "state": "karnataka",
 "category": "Hike"
-},
-{
-"k": "karnataka:246",
-"name": "Magadi Kere",
-"district": "Gadag",
-"state": "karnataka",
-"category": "Ramsar wetland"
 },
 {
 "k": "karnataka:247",
@@ -5663,51 +6734,44 @@
 "category": "Summit trek"
 },
 {
-"k": "ladakh:66",
-"name": "Mentok Kangri",
-"district": "Leh",
-"state": "ladakh",
-"category": "Summit trek"
-},
-{
 "k": "ladakh:67",
 "name": "Lamayuru to Chilling",
-"district": "Leh",
+"district": "Sham",
 "state": "ladakh",
 "category": "Trek"
 },
 {
 "k": "ladakh:68",
 "name": "Padum to Darcha",
-"district": "Kargil",
+"district": "Zanskar",
 "state": "ladakh",
 "category": "Trek"
 },
 {
 "k": "ladakh:70",
 "name": "Rumtse to Tso Moriri",
-"district": "Leh",
+"district": "Changthang",
 "state": "ladakh",
 "category": "Trek"
 },
 {
 "k": "ladakh:72",
 "name": "Nubra Valley Trek",
-"district": "Leh",
+"district": "Nubra",
 "state": "ladakh",
 "category": "Trek"
 },
 {
 "k": "ladakh:73",
 "name": "Zanskar Sumdo",
-"district": "Kargil",
+"district": "Zanskar",
 "state": "ladakh",
 "category": "Trek"
 },
 {
 "k": "ladakh:75",
 "name": "Wari La",
-"district": "Leh",
+"district": "Nubra",
 "state": "ladakh",
 "category": "Pass"
 },
@@ -5719,25 +6783,11 @@
 "category": "Pass"
 },
 {
-"k": "ladakh:82",
-"name": "Lungser Kangri",
-"district": "Leh",
-"state": "ladakh",
-"category": "Summit trek"
-},
-{
 "k": "ladakh:83",
 "name": "Chamser Kangri",
-"district": "Leh",
+"district": "Changthang",
 "state": "ladakh",
 "category": "Summit trek"
-},
-{
-"k": "ladakh:86",
-"name": "Ganda La",
-"district": "Leh",
-"state": "ladakh",
-"category": "Pass"
 },
 {
 "k": "ladakh:88",
@@ -5752,6 +6802,34 @@
 "district": "Changthang",
 "state": "ladakh",
 "category": "Lake"
+},
+{
+"k": "ladakh:117",
+"name": "Jama Masjid, Leh",
+"district": "Leh",
+"state": "ladakh",
+"category": "Mosque"
+},
+{
+"k": "ladakh:122",
+"name": "Tisseru Stupa",
+"district": "Leh",
+"state": "ladakh",
+"category": "Buddhist site"
+},
+{
+"k": "ladakh:123",
+"name": "Stakrimo Monastery",
+"district": "Zanskar",
+"state": "ladakh",
+"category": "Monastery"
+},
+{
+"k": "ladakh:128",
+"name": "Shila Waterfall",
+"district": "Zanskar",
+"state": "ladakh",
+"category": "Waterfall"
 },
 {
 "k": "lakshadweep:3",
@@ -5775,11 +6853,11 @@
 "category": "Marine"
 },
 {
-"k": "madhya-pradesh:3",
-"name": "Raneh Falls",
-"district": "Chhatarpur",
-"state": "madhya-pradesh",
-"category": "Waterfall"
+"k": "lakshadweep:22",
+"name": "Parali Islets",
+"district": "Lakshadweep",
+"state": "lakshadweep",
+"category": "Island"
 },
 {
 "k": "madhya-pradesh:6",
@@ -5985,20 +7063,6 @@
 "category": "Fort"
 },
 {
-"k": "madhya-pradesh:104",
-"name": "Chachai Falls",
-"district": "Rewa",
-"state": "madhya-pradesh",
-"category": "Waterfall"
-},
-{
-"k": "madhya-pradesh:108",
-"name": "Bhimkund",
-"district": "Chhatarpur",
-"state": "madhya-pradesh",
-"category": "Water"
-},
-{
 "k": "madhya-pradesh:109",
 "name": "Jatashankar, Chhatarpur",
 "district": "Chhatarpur",
@@ -6009,13 +7073,6 @@
 "k": "madhya-pradesh:110",
 "name": "Bageshwar Dham",
 "district": "Chhatarpur",
-"state": "madhya-pradesh",
-"category": "Temple"
-},
-{
-"k": "madhya-pradesh:111",
-"name": "Kundalpur Jain Temple",
-"district": "Damoh",
 "state": "madhya-pradesh",
 "category": "Temple"
 },
@@ -6069,25 +7126,11 @@
 "category": "Fort"
 },
 {
-"k": "madhya-pradesh:126",
-"name": "Dharmrajeshwar",
-"district": "Mandsaur",
-"state": "madhya-pradesh",
-"category": "Temple"
-},
-{
 "k": "madhya-pradesh:128",
 "name": "Kadwaha Temples",
 "district": "Ashoknagar",
 "state": "madhya-pradesh",
 "category": "Temple"
-},
-{
-"k": "madhya-pradesh:131",
-"name": "Ghughua Fossil Park",
-"district": "Dindori",
-"state": "madhya-pradesh",
-"category": "Museum"
 },
 {
 "k": "madhya-pradesh:132",
@@ -6123,13 +7166,6 @@
 "district": "Indore",
 "state": "madhya-pradesh",
 "category": "Wetland"
-},
-{
-"k": "madhya-pradesh:145",
-"name": "Salkanpur",
-"district": "Sehore",
-"state": "madhya-pradesh",
-"category": "Temple"
 },
 {
 "k": "madhya-pradesh:149",
@@ -6270,6 +7306,13 @@
 "district": "Bhopal",
 "state": "madhya-pradesh",
 "category": "Food street"
+},
+{
+"k": "madhya-pradesh:218",
+"name": "Dumna Nature Reserve, Jabalpur",
+"district": "Jabalpur",
+"state": "madhya-pradesh",
+"category": "Nature"
 },
 {
 "k": "madhya-pradesh:222",
@@ -6461,22 +7504,8 @@
 "category": "Dam"
 },
 {
-"k": "maharashtra:180",
-"name": "Ambagad Fort",
-"district": "Bhandara",
-"state": "maharashtra",
-"category": "Fort"
-},
-{
 "k": "maharashtra:181",
 "name": "Antariksha Parshvanath, Shirpur",
-"district": "Washim",
-"state": "maharashtra",
-"category": "Temple"
-},
-{
-"k": "maharashtra:182",
-"name": "Pohara Devi",
 "district": "Washim",
 "state": "maharashtra",
 "category": "Temple"
@@ -6494,13 +7523,6 @@
 "district": "Kolhapur",
 "state": "maharashtra",
 "category": "Trek"
-},
-{
-"k": "maharashtra:212",
-"name": "Andharban",
-"district": "Pune",
-"state": "maharashtra",
-"category": "Hike"
 },
 {
 "k": "maharashtra:215",
@@ -6727,13 +7749,6 @@
 "category": "Temple"
 },
 {
-"k": "maharashtra:368",
-"name": "Chaprala Wildlife Sanctuary",
-"district": "Gadchiroli",
-"state": "maharashtra",
-"category": "Wildlife"
-},
-{
 "k": "maharashtra:369",
 "name": "Ambadevi Temple",
 "district": "Amravati",
@@ -6760,13 +7775,6 @@
 "district": "Wardha",
 "state": "maharashtra",
 "category": "Museum"
-},
-{
-"k": "maharashtra:375",
-"name": "Painganga Wildlife Sanctuary",
-"district": "Yavatmal",
-"state": "maharashtra",
-"category": "Wildlife"
 },
 {
 "k": "maharashtra:378",
@@ -7007,13 +8015,6 @@
 "category": "Fort"
 },
 {
-"k": "maharashtra:459",
-"name": "Amriteshwar Temple, Ratanwadi",
-"district": "Ahilyanagar",
-"state": "maharashtra",
-"category": "Temple"
-},
-{
 "k": "maharashtra:461",
 "name": "Devgad Datta Mandir",
 "district": "Ahilyanagar",
@@ -7021,25 +8022,11 @@
 "category": "Temple"
 },
 {
-"k": "maharashtra:462",
-"name": "Pemgiri Banyan",
-"district": "Ahilyanagar",
-"state": "maharashtra",
-"category": "Village"
-},
-{
 "k": "maharashtra:463",
 "name": "Rehekuri Blackbuck Sanctuary",
 "district": "Ahilyanagar",
 "state": "maharashtra",
 "category": "Wildlife"
-},
-{
-"k": "maharashtra:466",
-"name": "Antur Fort",
-"district": "Chhatrapati Sambhajinagar",
-"state": "maharashtra",
-"category": "Fort"
 },
 {
 "k": "maharashtra:468",
@@ -7378,6 +8365,41 @@
 "category": "Heritage"
 },
 {
+"k": "manipur:67",
+"name": "Loukoi Pat, Bishnupur",
+"district": "Bishnupur",
+"state": "manipur",
+"category": "Lake"
+},
+{
+"k": "manipur:68",
+"name": "Santhei Natural Park, Andro",
+"district": "Imphal East",
+"state": "manipur",
+"category": "Park"
+},
+{
+"k": "manipur:71",
+"name": "Bihu Loukon (Maklang)",
+"district": "Imphal West",
+"state": "manipur",
+"category": "Heritage"
+},
+{
+"k": "manipur:74",
+"name": "Tengbanba Mapu Salailen Sidaba Hung Sidaba Temple",
+"district": "Imphal West",
+"state": "manipur",
+"category": "Temple"
+},
+{
+"k": "manipur:76",
+"name": "Houleima Shrine, Kakching",
+"district": "Kakching",
+"state": "manipur",
+"category": "Temple"
+},
+{
 "k": "meghalaya:2",
 "name": "Rainbow Falls",
 "district": "East Khasi Hills",
@@ -7460,6 +8482,13 @@
 "district": "East Khasi Hills",
 "state": "meghalaya",
 "category": "Trek"
+},
+{
+"k": "meghalaya:25",
+"name": "Kongthong (Whistling Village)",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Village"
 },
 {
 "k": "meghalaya:26",
@@ -7579,13 +8608,6 @@
 "district": "East Khasi Hills",
 "state": "meghalaya",
 "category": "Rock"
-},
-{
-"k": "meghalaya:60",
-"name": "Mawphanlur",
-"district": "West Khasi Hills",
-"state": "meghalaya",
-"category": "Village"
 },
 {
 "k": "meghalaya:61",
@@ -7728,6 +8750,90 @@
 "category": "Hike"
 },
 {
+"k": "meghalaya:94",
+"name": "Butterfly Museum, Riatsamthiah",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Museum"
+},
+{
+"k": "meghalaya:96",
+"name": "Lukha River & Bridge, Sonapur",
+"district": "East Jaintia Hills",
+"state": "meghalaya",
+"category": "River"
+},
+{
+"k": "meghalaya:98",
+"name": "Nongsawlia Church, Sohra",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Church"
+},
+{
+"k": "meghalaya:99",
+"name": "Ramakrishna Mission, Sohra",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Museum"
+},
+{
+"k": "meghalaya:100",
+"name": "Rangthylliang Root Bridge",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Trek"
+},
+{
+"k": "meghalaya:102",
+"name": "Thlu Umwi Stone Bridge",
+"district": "West Jaintia Hills",
+"state": "meghalaya",
+"category": "Heritage"
+},
+{
+"k": "meghalaya:104",
+"name": "David Scott Memorial, Sohra",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Memorial"
+},
+{
+"k": "meghalaya:105",
+"name": "Royal Tank, Syndai",
+"district": "West Jaintia Hills",
+"state": "meghalaya",
+"category": "Sacred tank"
+},
+{
+"k": "meghalaya:110",
+"name": "Umkrem Falls",
+"district": "East Khasi Hills",
+"state": "meghalaya",
+"category": "Waterfall"
+},
+{
+"k": "meghalaya:111",
+"name": "Goera Ronggat",
+"district": "South Garo Hills",
+"state": "meghalaya",
+"category": "Nature"
+},
+{
+"k": "meghalaya:112",
+"name": "Gandrak Dare Falls",
+"district": "West Garo Hills",
+"state": "meghalaya",
+"category": "Waterfall"
+},
+{
+"k": "meghalaya:113",
+"name": "Um Kumbeh Stone Bridge",
+"district": "West Jaintia Hills",
+"state": "meghalaya",
+"category": "Heritage"
+},
+{
 "k": "mizoram:1",
 "name": "Aizawl Ridge City",
 "district": "Aizawl",
@@ -7798,13 +8904,6 @@
 "category": "Viewpoint"
 },
 {
-"k": "mizoram:31",
-"name": "Kawlkulh",
-"district": "Champhai",
-"state": "mizoram",
-"category": "Village"
-},
-{
 "k": "mizoram:32",
 "name": "Chhingpui Thlan",
 "district": "Serchhip",
@@ -7812,18 +8911,67 @@
 "category": "Heritage"
 },
 {
-"k": "mizoram:33",
-"name": "Pukzing Cave",
-"district": "Mamit",
-"state": "mizoram",
-"category": "Cave"
-},
-{
 "k": "mizoram:36",
 "name": "Rengdil Lake",
 "district": "Mamit",
 "state": "mizoram",
 "category": "Lake"
+},
+{
+"k": "mizoram:44",
+"name": "Aizawl Zoological Park, Lungverh",
+"district": "Aizawl",
+"state": "mizoram",
+"category": "Zoo"
+},
+{
+"k": "mizoram:45",
+"name": "KV Paradise, Durtlang",
+"district": "Aizawl",
+"state": "mizoram",
+"category": "Memorial"
+},
+{
+"k": "mizoram:46",
+"name": "Khuangchera Puk, Ailawng",
+"district": "Mamit",
+"state": "mizoram",
+"category": "Caves"
+},
+{
+"k": "mizoram:47",
+"name": "Mangkhaia Lung, Champhai",
+"district": "Champhai",
+"state": "mizoram",
+"category": "Monument"
+},
+{
+"k": "mizoram:48",
+"name": "Sibuta Lung, Tachhip",
+"district": "Aizawl",
+"state": "mizoram",
+"category": "Monument"
+},
+{
+"k": "mizoram:49",
+"name": "Zokhua Cultural Village, Falkawn",
+"district": "Aizawl",
+"state": "mizoram",
+"category": "Culture"
+},
+{
+"k": "mizoram:54",
+"name": "Lung Milem, Suangpuilawn",
+"district": "Saitual",
+"state": "mizoram",
+"category": "Monument"
+},
+{
+"k": "mizoram:60",
+"name": "Dilpui Park, Thenzawl",
+"district": "Serchhip",
+"state": "mizoram",
+"category": "Park"
 },
 {
 "k": "nagaland:8",
@@ -7843,13 +8991,6 @@
 "k": "nagaland:11",
 "name": "Dzulekie",
 "district": "Kohima",
-"state": "nagaland",
-"category": "Village"
-},
-{
-"k": "nagaland:19",
-"name": "Chuchuyimlang",
-"district": "Mokokchung",
 "state": "nagaland",
 "category": "Village"
 },
@@ -7938,13 +9079,6 @@
 "category": "Museum"
 },
 {
-"k": "nagaland:47",
-"name": "Peren & Benreu",
-"district": "Peren",
-"state": "nagaland",
-"category": "Village"
-},
-{
 "k": "nagaland:48",
 "name": "Mount Pauna",
 "district": "Peren",
@@ -7964,6 +9098,27 @@
 "district": "Longleng",
 "state": "nagaland",
 "category": "River"
+},
+{
+"k": "nagaland:57",
+"name": "Kikruma",
+"district": "Phek",
+"state": "nagaland",
+"category": "Village"
+},
+{
+"k": "nagaland:64",
+"name": "Hong Kong Market, Dimapur",
+"district": "Dimapur",
+"state": "nagaland",
+"category": "Market"
+},
+{
+"k": "nagaland:75",
+"name": "Grave of Lt H. Forbes, Sechuma",
+"district": "Kohima",
+"state": "nagaland",
+"category": "Memorial"
 },
 {
 "k": "odisha:8",
@@ -8090,13 +9245,6 @@
 "district": "Malkangiri",
 "state": "odisha",
 "category": "Market"
-},
-{
-"k": "odisha:56",
-"name": "Minajhola",
-"district": "Rayagada",
-"state": "odisha",
-"category": "Temple"
 },
 {
 "k": "odisha:57",
@@ -8351,6 +9499,174 @@
 "category": "Temple"
 },
 {
+"k": "odisha:168",
+"name": "Chhatia Bata",
+"district": "Jajpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:235",
+"name": "Swargadwar, Puri",
+"district": "Puri",
+"state": "odisha",
+"category": "Beach"
+},
+{
+"k": "odisha:236",
+"name": "Bhringesvara Mahadeva Temple, Bajrakot",
+"district": "Angul",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:238",
+"name": "Pancha Pandava Temple, Ganeswarpur",
+"district": "Cuttack",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:239",
+"name": "Bhima Temple, Mahendragiri",
+"district": "Gajapati",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:240",
+"name": "Shikhar Chandi Hill",
+"district": "Khordha",
+"state": "odisha",
+"category": "Hill"
+},
+{
+"k": "odisha:243",
+"name": "Maa Mangala Temple, Rayagada",
+"district": "Rayagada",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:244",
+"name": "Bali Bhuasuni Peeth",
+"district": "Cuttack",
+"state": "odisha",
+"category": "Island"
+},
+{
+"k": "odisha:245",
+"name": "Chitrakarini Temple, Bhubaneswar",
+"district": "Khordha",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:246",
+"name": "Gangeswari Temple, Bayalisbati",
+"district": "Puri",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:247",
+"name": "Sisiresvara Temple, Bhubaneswar",
+"district": "Khordha",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:248",
+"name": "Barmul Pass",
+"district": "Nayagarh",
+"state": "odisha",
+"category": "Viewpoint"
+},
+{
+"k": "odisha:249",
+"name": "Bhandara Gharani Temple, Nabarangpur",
+"district": "Nabarangpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:250",
+"name": "Jagannath Temple, Jajpur",
+"district": "Jajpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:251",
+"name": "Kuruma",
+"district": "Puri",
+"state": "odisha",
+"category": "Buddhist site"
+},
+{
+"k": "odisha:252",
+"name": "Potagarh (Ganjam Fort)",
+"district": "Ganjam",
+"state": "odisha",
+"category": "Fort"
+},
+{
+"k": "odisha:258",
+"name": "Chudangagarh Fort",
+"district": "Cuttack",
+"state": "odisha",
+"category": "Fort"
+},
+{
+"k": "odisha:259",
+"name": "Mahimamani Temple, Ragadi",
+"district": "Cuttack",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:263",
+"name": "Gorakhnath Temple, Jagatsinghpur",
+"district": "Jagatsinghpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:264",
+"name": "Dharma Mahakala Temple",
+"district": "Jajpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:265",
+"name": "Trilochaneswar Temple, Jajpur",
+"district": "Jajpur",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:267",
+"name": "Sari Deul, Bhubaneswar",
+"district": "Khordha",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:268",
+"name": "Jagannath Temple, Balgopalpur",
+"district": "Balasore",
+"state": "odisha",
+"category": "Temple"
+},
+{
+"k": "odisha:269",
+"name": "Papanasini Tank, Bhubaneswar",
+"district": "Khordha",
+"state": "odisha",
+"category": "Sacred tank"
+},
+{
 "k": "puducherry:6",
 "name": "Notre Dame des Anges",
 "district": "Puducherry",
@@ -8402,6 +9718,34 @@
 {
 "k": "puducherry:27",
 "name": "Parvatheeswarar Temple, Thiruthelicheri",
+"district": "Karaikal",
+"state": "puducherry",
+"category": "Temple"
+},
+{
+"k": "puducherry:41",
+"name": "Rajacholeeswarar Temple",
+"district": "Karaikal",
+"state": "puducherry",
+"category": "Temple"
+},
+{
+"k": "puducherry:46",
+"name": "Uppalam Harbour Beach",
+"district": "Puducherry",
+"state": "puducherry",
+"category": "Beach"
+},
+{
+"k": "puducherry:47",
+"name": "Ekambareswarar Temple, Karaikal",
+"district": "Karaikal",
+"state": "puducherry",
+"category": "Temple"
+},
+{
+"k": "puducherry:48",
+"name": "Swayambunathaswamy Temple",
 "district": "Karaikal",
 "state": "puducherry",
 "category": "Temple"
@@ -8477,13 +9821,6 @@
 "category": "Museum"
 },
 {
-"k": "punjab:43",
-"name": "Kanji Wetland",
-"district": "Kapurthala",
-"state": "punjab",
-"category": "Wetland"
-},
-{
 "k": "punjab:45",
 "name": "Panch Mandir, Kapurthala",
 "district": "Kapurthala",
@@ -8524,20 +9861,6 @@
 "district": "Faridkot",
 "state": "punjab",
 "category": "Dargah"
-},
-{
-"k": "punjab:57",
-"name": "Saragarhi Memorial Gurdwara",
-"district": "Firozpur",
-"state": "punjab",
-"category": "Memorial"
-},
-{
-"k": "punjab:59",
-"name": "Kila Raipur Sports Ground",
-"district": "Ludhiana",
-"state": "punjab",
-"category": "Culture"
 },
 {
 "k": "punjab:61",
@@ -8701,6 +10024,90 @@
 "category": "Temple"
 },
 {
+"k": "punjab:138",
+"name": "Maisar Khana Temple",
+"district": "Bathinda",
+"state": "punjab",
+"category": "Temple"
+},
+{
+"k": "punjab:140",
+"name": "Gurdwara Sann Sahib, Basarke",
+"district": "Amritsar",
+"state": "punjab",
+"category": "Gurdwara"
+},
+{
+"k": "punjab:141",
+"name": "Mata Lal Devi Mandir, Amritsar",
+"district": "Amritsar",
+"state": "punjab",
+"category": "Temple"
+},
+{
+"k": "punjab:142",
+"name": "Clock Tower, Ludhiana",
+"district": "Ludhiana",
+"state": "punjab",
+"category": "Monument"
+},
+{
+"k": "punjab:148",
+"name": "Bhai Vir Singh Memorial House",
+"district": "Amritsar",
+"state": "punjab",
+"category": "Museum"
+},
+{
+"k": "punjab:151",
+"name": "Namdhari Shaheedi Smarak, Malerkotla",
+"district": "Malerkotla",
+"state": "punjab",
+"category": "Memorial"
+},
+{
+"k": "punjab:152",
+"name": "Lachhman Jhula, Patiala",
+"district": "Patiala",
+"state": "punjab",
+"category": "Heritage"
+},
+{
+"k": "punjab:155",
+"name": "Sunet Mound, Ludhiana",
+"district": "Ludhiana",
+"state": "punjab",
+"category": "Heritage"
+},
+{
+"k": "punjab:156",
+"name": "Gagan Ji Ka Tilla",
+"district": "Hoshiarpur",
+"state": "punjab",
+"category": "Temple"
+},
+{
+"k": "punjab:157",
+"name": "Tomb of Bahadur Khan, Behlolpur",
+"district": "Ludhiana",
+"state": "punjab",
+"category": "Heritage"
+},
+{
+"k": "punjab:171",
+"name": "Sirhindi Gate, Patiala",
+"district": "Patiala",
+"state": "punjab",
+"category": "Heritage"
+},
+{
+"k": "punjab:173",
+"name": "Raj Rajeshwari Temple, Sangrur",
+"district": "Sangrur",
+"state": "punjab",
+"category": "Temple"
+},
+{
 "k": "rajasthan:7",
 "name": "Panna Meena ka Kund",
 "district": "Jaipur",
@@ -8776,13 +10183,6 @@
 "district": "Karauli",
 "state": "rajasthan",
 "category": "Heritage"
-},
-{
-"k": "rajasthan:39",
-"name": "Kaila Devi Temple",
-"district": "Karauli",
-"state": "rajasthan",
-"category": "Temple"
 },
 {
 "k": "rajasthan:49",
@@ -8939,13 +10339,6 @@
 "category": "Viewpoint"
 },
 {
-"k": "rajasthan:128",
-"name": "Mukundra Hills Tiger Reserve",
-"district": "Kota",
-"state": "rajasthan",
-"category": "Wildlife"
-},
-{
 "k": "rajasthan:130",
 "name": "Kota Doria Weavers",
 "district": "Kota",
@@ -8965,13 +10358,6 @@
 "district": "Jhalawar",
 "state": "rajasthan",
 "category": "Temple"
-},
-{
-"k": "rajasthan:135",
-"name": "Kolvi Caves",
-"district": "Jhalawar",
-"state": "rajasthan",
-"category": "Caves"
 },
 {
 "k": "rajasthan:137",
@@ -9056,13 +10442,6 @@
 "district": "Sirohi",
 "state": "rajasthan",
 "category": "Viewpoint"
-},
-{
-"k": "rajasthan:177",
-"name": "Mahabar Dunes",
-"district": "Barmer",
-"state": "rajasthan",
-"category": "Desert"
 },
 {
 "k": "rajasthan:179",
@@ -9252,13 +10631,6 @@
 "district": "Jhunjhunu",
 "state": "rajasthan",
 "category": "Fort"
-},
-{
-"k": "rajasthan:231",
-"name": "Mahansar",
-"district": "Jhunjhunu",
-"state": "rajasthan",
-"category": "Heritage"
 },
 {
 "k": "rajasthan:234",
@@ -9562,13 +10934,6 @@
 "category": "Fort"
 },
 {
-"k": "rajasthan:308",
-"name": "Mandrayal Fort",
-"district": "Karauli",
-"state": "rajasthan",
-"category": "Fort"
-},
-{
 "k": "rajasthan:309",
 "name": "Ajabgarh",
 "district": "Alwar",
@@ -9651,13 +11016,6 @@
 "district": "Didwana-Kuchaman",
 "state": "rajasthan",
 "category": "Lake"
-},
-{
-"k": "rajasthan:327",
-"name": "Gogamedi",
-"district": "Hanumangarh",
-"state": "rajasthan",
-"category": "Temple"
 },
 {
 "k": "rajasthan:331",
@@ -9749,13 +11107,6 @@
 "district": "Karauli",
 "state": "rajasthan",
 "category": "Fort"
-},
-{
-"k": "rajasthan:350",
-"name": "Shivar (Ghushmeshwar)",
-"district": "Sawai Madhopur",
-"state": "rajasthan",
-"category": "Temple"
 },
 {
 "k": "rajasthan:351",
@@ -9880,13 +11231,6 @@
 "k": "rajasthan:378",
 "name": "Viratra Mata",
 "district": "Barmer",
-"state": "rajasthan",
-"category": "Temple"
-},
-{
-"k": "rajasthan:380",
-"name": "Aapeshwar Mahadev, Ramseen",
-"district": "Jalore",
 "state": "rajasthan",
 "category": "Temple"
 },
@@ -10094,13 +11438,6 @@
 "category": "Waterfall"
 },
 {
-"k": "sikkim:42",
-"name": "Dubdi Monastery",
-"district": "Gyalshing",
-"state": "sikkim",
-"category": "Monastery"
-},
-{
 "k": "sikkim:44",
 "name": "Dzongri",
 "district": "Gyalshing",
@@ -10192,13 +11529,6 @@
 "category": "Summit trek"
 },
 {
-"k": "sikkim:88",
-"name": "Kangchengyao",
-"district": "Mangan",
-"state": "sikkim",
-"category": "Peak"
-},
-{
 "k": "sikkim:89",
 "name": "Thangshing & Samiti Lake",
 "district": "Gyalshing",
@@ -10218,6 +11548,41 @@
 "district": "Mangan",
 "state": "sikkim",
 "category": "Waterfall"
+},
+{
+"k": "sikkim:113",
+"name": "Himalayan Zoological Park, Gangtok",
+"district": "Gangtok",
+"state": "sikkim",
+"category": "Zoo"
+},
+{
+"k": "sikkim:115",
+"name": "Lal Bazaar, Gangtok",
+"district": "Gangtok",
+"state": "sikkim",
+"category": "Market"
+},
+{
+"k": "sikkim:123",
+"name": "Shirdi Sai Temple, Assangthang",
+"district": "Namchi",
+"state": "sikkim",
+"category": "Temple"
+},
+{
+"k": "sikkim:124",
+"name": "Tingvong",
+"district": "Mangan",
+"state": "sikkim",
+"category": "Village"
+},
+{
+"k": "sikkim:132",
+"name": "Agamlok Monastery",
+"district": "Pakyong",
+"state": "sikkim",
+"category": "Monastery"
 },
 {
 "k": "tamil-nadu:9",
@@ -10528,13 +11893,6 @@
 "category": "Temple"
 },
 {
-"k": "tamil-nadu:278",
-"name": "Puliancholai Falls",
-"district": "Tiruchirappalli",
-"state": "tamil-nadu",
-"category": "Waterfall"
-},
-{
 "k": "tamil-nadu:286",
 "name": "Thanthonrimalai",
 "district": "Karur",
@@ -10836,13 +12194,6 @@
 "category": "Wetland"
 },
 {
-"k": "tamil-nadu:424",
-"name": "Kunnandarkoil",
-"district": "Pudukkottai",
-"state": "tamil-nadu",
-"category": "Temple"
-},
-{
 "k": "tamil-nadu:425",
 "name": "Tirugokarnam",
 "district": "Pudukkottai",
@@ -10976,20 +12327,6 @@
 "category": "Wildlife"
 },
 {
-"k": "telangana:30",
-"name": "Bogatha Waterfalls",
-"district": "Mulugu",
-"state": "telangana",
-"category": "Waterfall"
-},
-{
-"k": "telangana:39",
-"name": "Ghanpur Temples",
-"district": "Jayashankar Bhupalpally",
-"state": "telangana",
-"category": "Temple"
-},
-{
 "k": "telangana:41",
 "name": "Kinnerasani Sanctuary",
 "district": "Bhadradri Kothagudem",
@@ -11095,13 +12432,6 @@
 "category": "Temple"
 },
 {
-"k": "telangana:83",
-"name": "Pembarthi Brassware",
-"district": "Jangaon",
-"state": "telangana",
-"category": "Craft village"
-},
-{
 "k": "telangana:84",
 "name": "Jodeghat Kumuram Bheem Museum",
 "district": "Kumuram Bheem Asifabad",
@@ -11119,13 +12449,6 @@
 "k": "telangana:91",
 "name": "Dhulikatta Buddhist Stupa",
 "district": "Peddapalli",
-"state": "telangana",
-"category": "Buddhist site"
-},
-{
-"k": "telangana:94",
-"name": "Phanigiri Buddhist Site",
-"district": "Suryapet",
 "state": "telangana",
 "category": "Buddhist site"
 },
@@ -11172,11 +12495,109 @@
 "category": "Irani café"
 },
 {
+"k": "telangana:165",
+"name": "Yogananda Lakshmi Narasimha Temple, Arvapally",
+"district": "Suryapet",
+"state": "telangana",
+"category": "Temple"
+},
+{
 "k": "telangana:198",
 "name": "Hyderabad Kalibari",
 "district": "Medchal-Malkajgiri",
 "state": "telangana",
 "category": "Temple"
+},
+{
+"k": "telangana:210",
+"name": "Trikuta Temples, Katakshapur",
+"district": "Hanumakonda",
+"state": "telangana",
+"category": "Temple"
+},
+{
+"k": "telangana:213",
+"name": "Khilashapur Fort",
+"district": "Jangaon",
+"state": "telangana",
+"category": "Fort"
+},
+{
+"k": "telangana:215",
+"name": "Pratapagiri Fort",
+"district": "Jayashankar Bhupalpally",
+"state": "telangana",
+"category": "Fort"
+},
+{
+"k": "telangana:217",
+"name": "Papahareshwar Temple, Kadile",
+"district": "Nirmal",
+"state": "telangana",
+"category": "Temple"
+},
+{
+"k": "telangana:218",
+"name": "Tomb of Mah Laqa Bai Chanda",
+"district": "Medchal-Malkajgiri",
+"state": "telangana",
+"category": "Monument"
+},
+{
+"k": "telangana:219",
+"name": "Wonderla Hyderabad",
+"district": "Rangareddy",
+"state": "telangana",
+"category": "Park"
+},
+{
+"k": "telangana:225",
+"name": "Mahadev Temple, Sadarpur",
+"district": "Adilabad",
+"state": "telangana",
+"category": "Temple"
+},
+{
+"k": "telangana:226",
+"name": "Fateh Maidan Clock Tower",
+"district": "Hyderabad",
+"state": "telangana",
+"category": "Monument"
+},
+{
+"k": "telangana:227",
+"name": "Central Gurdwara, Hyderabad",
+"district": "Hyderabad",
+"state": "telangana",
+"category": "Gurdwara"
+},
+{
+"k": "telangana:230",
+"name": "Reddy Gudi",
+"district": "Jayashankar Bhupalpally",
+"state": "telangana",
+"category": "Temple"
+},
+{
+"k": "telangana:231",
+"name": "Pyramid Dhyana Ashram, Gottimukkala",
+"district": "Medak",
+"state": "telangana",
+"category": "Ashram"
+},
+{
+"k": "telangana:234",
+"name": "Ursu Gutta Inscriptions",
+"district": "Warangal",
+"state": "telangana",
+"category": "Heritage"
+},
+{
+"k": "telangana:235",
+"name": "Karimnagar Archaeological Museum",
+"district": "Karimnagar",
+"state": "telangana",
+"category": "Museum"
 },
 {
 "k": "tripura:7",
@@ -11268,6 +12689,20 @@
 "district": "Gomati",
 "state": "tripura",
 "category": "National park"
+},
+{
+"k": "tripura:42",
+"name": "Gumti Wildlife Sanctuary",
+"district": "Gomati",
+"state": "tripura",
+"category": "Wildlife"
+},
+{
+"k": "tripura:44",
+"name": "Tepania Eco Park",
+"district": "Gomati",
+"state": "tripura",
+"category": "Park"
 },
 {
 "k": "uttar-pradesh:26",
@@ -11550,13 +12985,6 @@
 "category": "Temple"
 },
 {
-"k": "uttar-pradesh:150",
-"name": "Swaminarayan Chhapaiya",
-"district": "Gonda",
-"state": "uttar-pradesh",
-"category": "Temple"
-},
-{
 "k": "uttar-pradesh:151",
 "name": "Bhakti Dham, Mangarh",
 "district": "Pratapgarh",
@@ -11609,13 +13037,6 @@
 "k": "uttar-pradesh:162",
 "name": "Dugdheshwar Nath, Rudrapur",
 "district": "Deoria",
-"state": "uttar-pradesh",
-"category": "Temple"
-},
-{
-"k": "uttar-pradesh:163",
-"name": "Bijethua Mahavira",
-"district": "Sultanpur",
 "state": "uttar-pradesh",
 "category": "Temple"
 },
@@ -12299,13 +13720,6 @@
 "category": "Waterfall"
 },
 {
-"k": "uttarakhand:90",
-"name": "Majkhali",
-"district": "Almora",
-"state": "uttarakhand",
-"category": "Village"
-},
-{
 "k": "uttarakhand:92",
 "name": "Chitai Golu Devta",
 "district": "Almora",
@@ -12558,15 +13972,15 @@
 "category": "Trek"
 },
 {
-"k": "uttarakhand:178",
-"name": "Ralam Glacier",
+"k": "uttarakhand:179",
+"name": "Panchachuli Base Camp",
 "district": "Pithoragarh",
 "state": "uttarakhand",
 "category": "Trek"
 },
 {
-"k": "uttarakhand:179",
-"name": "Panchachuli Base Camp",
+"k": "uttarakhand:180",
+"name": "Namik Glacier",
 "district": "Pithoragarh",
 "state": "uttarakhand",
 "category": "Trek"
@@ -12619,6 +14033,146 @@
 "district": "Uttarkashi",
 "state": "uttarakhand",
 "category": "Peak"
+},
+{
+"k": "uttarakhand:249",
+"name": "Gujjar Deval, Dwarahat",
+"district": "Almora",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:250",
+"name": "Jagatgram Ashvamedha Site",
+"district": "Dehradun",
+"state": "uttarakhand",
+"category": "Heritage"
+},
+{
+"k": "uttarakhand:252",
+"name": "Narayankoti Temples",
+"district": "Rudraprayag",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:257",
+"name": "Anasuya Devi Temple",
+"district": "Chamoli",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:259",
+"name": "Basukedar Temples",
+"district": "Rudraprayag",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:263",
+"name": "Tallihat Temples",
+"district": "Bageshwar",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:264",
+"name": "Deval Temples, Pauri",
+"district": "Pauri Garhwal",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:268",
+"name": "Raj Rajeshwari Temples, Ranihat",
+"district": "Tehri Garhwal",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:270",
+"name": "Devalgarh Temples",
+"district": "Pauri Garhwal",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:271",
+"name": "Simli Temples",
+"district": "Chamoli",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:272",
+"name": "Kalinga (Khalanga) War Memorial",
+"district": "Dehradun",
+"state": "uttarakhand",
+"category": "Memorial"
+},
+{
+"k": "uttarakhand:274",
+"name": "Chandpur Garhi",
+"district": "Chamoli",
+"state": "uttarakhand",
+"category": "Fort"
+},
+{
+"k": "uttarakhand:275",
+"name": "Chalda Mahasu Temple, Mohna",
+"district": "Dehradun",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:276",
+"name": "Lakshmi Narayan Temples, Sumari",
+"district": "Pauri Garhwal",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:277",
+"name": "Kacheri Temples, Dwarahat",
+"district": "Almora",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:284",
+"name": "Damyanti Temple, Hyun",
+"district": "Rudraprayag",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:285",
+"name": "Pines Cemetery, Nainital",
+"district": "Nainital",
+"state": "uttarakhand",
+"category": "Heritage"
+},
+{
+"k": "uttarakhand:288",
+"name": "Maniyan Temples, Dwarahat",
+"district": "Almora",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:289",
+"name": "Jamadagni Temple, Than",
+"district": "Uttarkashi",
+"state": "uttarakhand",
+"category": "Temple"
+},
+{
+"k": "uttarakhand:290",
+"name": "Mahasu Temple, Pujeli",
+"district": "Uttarkashi",
+"state": "uttarakhand",
+"category": "Temple"
 },
 {
 "k": "west-bengal:10",
@@ -12815,13 +14369,6 @@
 "district": "Howrah",
 "state": "west-bengal",
 "category": "Bird lake"
-},
-{
-"k": "west-bengal:156",
-"name": "Shibnibas Temples",
-"district": "Nadia",
-"state": "west-bengal",
-"category": "Temple"
 },
 {
 "k": "west-bengal:161",
