@@ -1204,6 +1204,13 @@
 "category": "Ramsar wetland"
 },
 {
+"k": "arunachal-pradesh:156",
+"name": "Mishmi Hills",
+"district": "Lower Dibang Valley",
+"state": "arunachal-pradesh",
+"category": "Hill"
+},
+{
 "k": "assam:2",
 "name": "Bhubaneswari Temple",
 "district": "Kamrup Metropolitan",
@@ -1699,6 +1706,13 @@
 "district": "Hailakandi",
 "state": "assam",
 "category": "Dargah"
+},
+{
+"k": "assam:170",
+"name": "Dima Hasao Stone Jars (Hojai Dobongling area)",
+"district": "Dima Hasao",
+"state": "assam",
+"category": "Heritage"
 },
 {
 "k": "bihar:17",
@@ -3486,6 +3500,20 @@
 "category": "Stepwell"
 },
 {
+"k": "gujarat:273",
+"name": "Firangi Deval",
+"district": "Bhavnagar",
+"state": "gujarat",
+"category": "Heritage"
+},
+{
+"k": "gujarat:290",
+"name": "Khirsara Harappan Site",
+"district": "Kutch",
+"state": "gujarat",
+"category": "Heritage"
+},
+{
 "k": "haryana:4",
 "name": "Sri Krishna Museum",
 "district": "Kurukshetra",
@@ -3736,6 +3764,13 @@
 "district": "Charkhi Dadri",
 "state": "haryana",
 "category": "Temple"
+},
+{
+"k": "haryana:108",
+"name": "1857 War Memorial (Azadi ki Pehli Ladai), Ambala",
+"district": "Ambala",
+"state": "haryana",
+"category": "Memorial"
 },
 {
 "k": "himachal-pradesh:3",
@@ -4662,6 +4697,13 @@
 "category": "Ramsar wetland"
 },
 {
+"k": "jammu-and-kashmir:123",
+"name": "Parihaspora Ruins",
+"district": "Baramulla",
+"state": "jammu-and-kashmir",
+"category": "Heritage"
+},
+{
 "k": "jharkhand:4",
 "name": "Tapovan",
 "district": "Deoghar",
@@ -5278,6 +5320,20 @@
 "category": "Festival"
 },
 {
+"k": "karnataka:386",
+"name": "Mahakuta Pillar, Vijayapura",
+"district": "Vijayapura",
+"state": "karnataka",
+"category": "Heritage"
+},
+{
+"k": "karnataka:513",
+"name": "Bhimeshvara Temple, Nilagunda",
+"district": "Vijayanagara",
+"state": "karnataka",
+"category": "Temple"
+},
+{
 "k": "kerala:12",
 "name": "Anjengo Fort",
 "district": "Thiruvananthapuram",
@@ -5451,6 +5507,27 @@
 "district": "Kozhikode",
 "state": "kerala",
 "category": "Restaurant"
+},
+{
+"k": "kerala:291",
+"name": "Manappullikavu Temple, Palakkad",
+"district": "Palakkad",
+"state": "kerala",
+"category": "Temple"
+},
+{
+"k": "kerala:294",
+"name": "Nellikulangara Bhagavathi Temple, Nenmara",
+"district": "Palakkad",
+"state": "kerala",
+"category": "Temple"
+},
+{
+"k": "kerala:305",
+"name": "JNTBGRI Botanic Garden, Palode",
+"district": "Thiruvananthapuram",
+"state": "kerala",
+"category": "Garden"
 },
 {
 "k": "ladakh:3",
@@ -5661,6 +5738,20 @@
 "district": "Leh",
 "state": "ladakh",
 "category": "Pass"
+},
+{
+"k": "ladakh:88",
+"name": "Rezang La War Memorial, Chushul",
+"district": "Changthang",
+"state": "ladakh",
+"category": "Pass"
+},
+{
+"k": "ladakh:106",
+"name": "Kyago Tso (Kiagar Tso)",
+"district": "Changthang",
+"state": "ladakh",
+"category": "Lake"
 },
 {
 "k": "lakshadweep:3",
@@ -6179,6 +6270,13 @@
 "district": "Bhopal",
 "state": "madhya-pradesh",
 "category": "Food street"
+},
+{
+"k": "madhya-pradesh:222",
+"name": "Phen Wildlife Sanctuary",
+"district": "Mandla",
+"state": "madhya-pradesh",
+"category": "Wildlife"
 },
 {
 "k": "maharashtra:5",
@@ -7105,6 +7203,20 @@
 "category": "River"
 },
 {
+"k": "maharashtra:563",
+"name": "Coin Museum (IIRNS), Anjaneri",
+"district": "Nashik",
+"state": "maharashtra",
+"category": "Museum"
+},
+{
+"k": "maharashtra:617",
+"name": "Baramotichi Vihir, Limb",
+"district": "Satara",
+"state": "maharashtra",
+"category": "Stepwell"
+},
+{
 "k": "manipur:7",
 "name": "1891 Anglo-Manipur War Memorial",
 "district": "Imphal West",
@@ -7257,6 +7369,13 @@
 "district": "Imphal West",
 "state": "manipur",
 "category": "Performance"
+},
+{
+"k": "manipur:57",
+"name": "Willong Khullen Stones",
+"district": "Senapati",
+"state": "manipur",
+"category": "Heritage"
 },
 {
 "k": "meghalaya:2",
@@ -8225,6 +8344,13 @@
 "category": "Street food"
 },
 {
+"k": "odisha:157",
+"name": "Baba Bhusandeswar Temple",
+"district": "Balasore",
+"state": "odisha",
+"category": "Temple"
+},
+{
 "k": "puducherry:6",
 "name": "Notre Dame des Anges",
 "district": "Puducherry",
@@ -8272,6 +8398,13 @@
 "district": "Yanam",
 "state": "puducherry",
 "category": "River"
+},
+{
+"k": "puducherry:27",
+"name": "Parvatheeswarar Temple, Thiruthelicheri",
+"district": "Karaikal",
+"state": "puducherry",
+"category": "Temple"
 },
 {
 "k": "punjab:7",
@@ -8552,6 +8685,20 @@
 "district": "Amritsar",
 "state": "punjab",
 "category": "Dhaba"
+},
+{
+"k": "punjab:105",
+"name": "Gurdwara Jyoti Sarup, Fatehgarh Sahib",
+"district": "Fatehgarh Sahib",
+"state": "punjab",
+"category": "Gurdwara"
+},
+{
+"k": "punjab:118",
+"name": "Nalas Shiva Temple",
+"district": "Patiala",
+"state": "punjab",
+"category": "Temple"
 },
 {
 "k": "rajasthan:7",
@@ -9849,6 +9996,13 @@
 "category": "Fort"
 },
 {
+"k": "rajasthan:467",
+"name": "Raj Mahal Palace, Jaipur",
+"district": "Jaipur",
+"state": "rajasthan",
+"category": "Palace"
+},
+{
 "k": "sikkim:1",
 "name": "MG Marg",
 "district": "Gangtok",
@@ -10057,6 +10211,13 @@
 "district": "Mangan",
 "state": "sikkim",
 "category": "Pass"
+},
+{
+"k": "sikkim:97",
+"name": "Bhim Nala Falls (Amitabh Bachchan Falls)",
+"district": "Mangan",
+"state": "sikkim",
+"category": "Waterfall"
 },
 {
 "k": "tamil-nadu:9",
@@ -10745,6 +10906,62 @@
 "category": "Waterfall"
 },
 {
+"k": "tamil-nadu:487",
+"name": "Gurunathaswamy Temple, Anthiyur",
+"district": "Erode",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:506",
+"name": "Thirunandikkara Cave Temple",
+"district": "Kanniyakumari",
+"state": "tamil-nadu",
+"category": "Caves"
+},
+{
+"k": "tamil-nadu:517",
+"name": "Punjai Naltunai Iswaram Temple",
+"district": "Mayiladuthurai",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:524",
+"name": "Uthirapathiswarar Temple, Thiruchenkattankudi",
+"district": "Nagapattinam",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:596",
+"name": "Agneeswarar Temple, Thirukkollikkadu",
+"district": "Tiruvarur",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:679",
+"name": "Kediliyappar Temple, Keezhvelur",
+"district": "Nagapattinam",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:683",
+"name": "Panchavarnaswamy Temple",
+"district": "Tiruchirappalli",
+"state": "tamil-nadu",
+"category": "Temple"
+},
+{
+"k": "tamil-nadu:698",
+"name": "Bodhendra Saraswathi Adhishtanam, Govindapuram",
+"district": "Thanjavur",
+"state": "tamil-nadu",
+"category": "Ashram"
+},
+{
 "k": "telangana:3",
 "name": "Mecca Masjid",
 "district": "Hyderabad",
@@ -10953,6 +11170,13 @@
 "district": "Hyderabad",
 "state": "telangana",
 "category": "Irani café"
+},
+{
+"k": "telangana:198",
+"name": "Hyderabad Kalibari",
+"district": "Medchal-Malkajgiri",
+"state": "telangana",
+"category": "Temple"
 },
 {
 "k": "tripura:7",
@@ -11914,6 +12138,20 @@
 "category": "Temple"
 },
 {
+"k": "uttar-pradesh:319",
+"name": "Shauripur Jain Tirth",
+"district": "Agra",
+"state": "uttar-pradesh",
+"category": "Temple"
+},
+{
+"k": "uttar-pradesh:380",
+"name": "Tarawali Kothi, Lucknow",
+"district": "Lucknow",
+"state": "uttar-pradesh",
+"category": "Heritage"
+},
+{
 "k": "uttarakhand:5",
 "name": "Gaumukh Trek",
 "district": "Uttarkashi",
@@ -12369,6 +12607,20 @@
 "category": "Hike"
 },
 {
+"k": "uttarakhand:225",
+"name": "Sonanadi Wildlife Sanctuary",
+"district": "Pauri Garhwal",
+"state": "uttarakhand",
+"category": "Wildlife"
+},
+{
+"k": "uttarakhand:231",
+"name": "Kalanag (Black Peak)",
+"district": "Uttarkashi",
+"state": "uttarakhand",
+"category": "Peak"
+},
+{
 "k": "west-bengal:10",
 "name": "Mullick Ghat Flower Market",
 "district": "Kolkata",
@@ -12598,5 +12850,19 @@
 "district": "Kalimpong",
 "state": "west-bengal",
 "category": "Hike"
+},
+{
+"k": "west-bengal:305",
+"name": "Dhakeshwari Mata Temple, Kumartuli",
+"district": "Kolkata",
+"state": "west-bengal",
+"category": "Temple"
+},
+{
+"k": "west-bengal:318",
+"name": "Sabarna Sangrahashala",
+"district": "Kolkata",
+"state": "west-bengal",
+"category": "Museum"
 }
 ]
