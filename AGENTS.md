@@ -22,7 +22,7 @@ Live site: https://pyhrishi.github.io/india-travel-atlas/ (GitHub Pages serves t
 - `data/local.json` — place and district names in the local script and in Hindi, **generated** from Wikidata by `python3 tools/build_local.py`. Fix a wrong name in that file's `DROP` or `HDROP` list, not in the data.
 - `data/phrases.json` — the driver phrases in 13 languages with a romanised line. Edited by hand; checked by translating back, not by native speakers.
 - `data/rare.json` — events for "Once in 12 years". Edited by hand; every one needs a source. Say `expected` when the date isn't announced yet, and leave a passed event in place (the app hides it).
-- `data/extra.json` — heights for peaks, forts and passes, and which waterfalls run all year or sit below a dam, **generated** by `tools/build_extra.py`.
+- `data/extra.json` — heights for peaks, forts and passes, and which waterfalls run all year, go nearly dry in winter or sit below a dam, **generated** by `tools/build_extra.py`.
 - `sw.js` — service worker. After changing data, `index.html` or `more.js`, run `python3 tools/bump_sw.py` so installed apps refresh their offline copy.
 
 ## After changing place data

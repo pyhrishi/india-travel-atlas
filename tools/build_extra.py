@@ -1,5 +1,5 @@
 """Small lookup the newer tools use: heights of peaks, passes and forts (for "What am I looking at?") and which waterfalls
-run all year or sit below a dam (for "Is the waterfall flowing?"). Run after adding places. Writes data/extra.json."""
+run all year, go nearly dry in winter or sit below a dam (for "Is the waterfall flowing?"). Run after adding places. Writes data/extra.json."""
 import json, glob, os, re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 el, fall = {}, {}
@@ -14,6 +14,7 @@ for f in sorted(glob.glob('data/places/*.json')):
         if w:
             o = {}
             if re.search('year', w.get('flow', ''), re.I): o['y'] = 1
+            if re.search('dry in winter', w.get('flow', ''), re.I): o['n'] = 1
             if re.search(r'\bdam\b|power house|powerhouse|hydro', w.get('note', '') + w.get('warn', ''), re.I): o['d'] = 1
             if o: fall[k] = o
 json.dump({'el': el, 'fall': fall}, open('data/extra.json', 'w'), separators=(',', ':'))

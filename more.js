@@ -149,32 +149,40 @@ const SNOWS=new Set(["himachal-pradesh","uttarakhand","sikkim","jammu-and-kashmi
 const wetM=p=>p.slug==="kerala"?[6,11]:p.slug==="tamil-nadu"||p.slug==="puducherry"?(p.lng<77.8&&p.lat<11.8?[6,12]:[9,12]):["meghalaya","assam","manipur","mizoram","nagaland","tripura"].includes(p.slug)?[5,10]:p.slug==="andaman-and-nicobar-islands"?[5,12]:p.slug==="karnataka"||p.slug==="goa"?[6,10]:[7,9];
 let EX=null;const loadEX=()=>lazyJSON("data/extra.json").then(x=>EX=x);
 /* what the ground still holds after the rains: full while it's the wet season, fading over the months after */
-function baseFlow(p,m=NOWM){const x=EX&&EX.fall[id(p)];if(x&&x.y)return.42;const[a,b]=wetM(p);let s=0;if(!(m>=a&&m<=b))s=mod(m-b,12);const w=[.35,.27,.18,.1][s]??.04;return SNOWS.has(p.slug)?Math.max(.24,w):w}
-const RN={t:0,r:{}};{const c=store("ita-rain");if(c&&Date.now()-c.t<216e5){RN.t=c.t;RN.r=c.r}}
+function baseFlow(p,m=NOWM){const x=EX&&EX.fall[id(p)];if(x&&x.y)return.46;const[a,b]=wetM(p);let s=0;if(!(m>=a&&m<=b))s=mod(m-b,12);
+  /* its own months count too: Dudhsagar still runs in January, Chitrakote in December */
+  const[c,d]=p.months||[a,b],k=(c<=d?m>=c&&m<=d:m>=c||m<=d)?0:mod(m-d,12),w=Math.max([.35,.27,.18,.1][s]??.04,x&&x.n?0:[.36,.24,.2][k]??0);return SNOWS.has(p.slug)?Math.max(.24,w):w}
+/* rain figures: each spot keeps its own time, is asked for again after 12 hours, and old ones stay until new ones arrive */
+const RN={r:{},lim:false},H12=432e5;{const c=store("ita-rain");if(c&&c.v===2)RN.r=c.r}
 const rk=p=>(+p.lat).toFixed(2)+","+(+p.lng).toFixed(2);
-async function rainGet(ps){if(Date.now()-RN.t>216e5){RN.r={};RN.t=Date.now()}const need=[...new Set(ps.map(rk))].filter(k=>!RN.r[k]);let ok=true;
-  for(let i=0;i<need.length;i+=90){const ch=need.slice(i,i+90);try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),12e3);
-    let j=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${ch.map(k=>k.split(",")[0]).join(",")}&longitude=${ch.map(k=>k.split(",")[1]).join(",")}&daily=precipitation_sum&past_days=14&forecast_days=3&timezone=Asia%2FKolkata`,{signal:ctl.signal}).then(r=>{if(!r.ok)throw 0;return r.json()});clearTimeout(t);if(!Array.isArray(j))j=[j];
-    j.forEach((o,n)=>{if(o&&o.daily)RN.r[ch[n]]=o.daily.precipitation_sum.map(v=>Math.round((v||0)*10)/10)})}catch(e){ok=false}}
-  store("ita-rain",{t:RN.t,r:RN.r});return ok}
+async function rainGet(ps){const now=Date.now(),need=[...new Set(ps.map(rk))].filter(k=>!(RN.r[k]&&now-RN.r[k].t<H12));if(!need.length)return true;let ok=true;RN.lim=false;
+  for(let i=0;i<need.length&&!RN.lim;i+=90){const ch=need.slice(i,i+90),ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),12e3);try{
+    let j=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${ch.map(k=>k.split(",")[0]).join(",")}&longitude=${ch.map(k=>k.split(",")[1]).join(",")}&daily=precipitation_sum&past_days=14&forecast_days=3&timezone=Asia%2FKolkata`,{signal:ctl.signal}).then(r=>{if(r.status===429)RN.lim=true;if(!r.ok)throw 0;return r.json()});if(!Array.isArray(j))j=[j];
+    j.forEach((o,n)=>{if(o&&o.daily)RN.r[ch[n]]={t:now,v:o.daily.precipitation_sum.map(v=>Math.round((v||0)*10)/10)}})}catch(e){ok=false}clearTimeout(t)}
+  for(const k in RN.r)if(now-RN.r[k].t>864e5)delete RN.r[k];
+  store("ita-rain",{v:2,r:RN.r});return ok}
 /* rain in the last 14 days, recent days counting most, on top of the season */
-function flowOf(p){const r=RN.r[rk(p)];if(!r)return null;const past=r.slice(0,14);let w=0;past.forEach((v,i)=>{w+=v*Math.pow(.86,13-i)});w+=(r[14]||0)*.5;const s=baseFlow(p)+Math.min(1,w/115),l=s>=.85?0:s>=.45?1:s>=.2?2:3;return{l,s,w,sum:Math.round(past.reduce((a,b)=>a+b,0)),next:Math.round((r[14]||0)+(r[15]||0)+(r[16]||0)),r}}
+const lvl=s=>s>=.85?0:s>=.45?1:s>=.2?2:3;
+function flowOf(p){const c=RN.r[rk(p)];if(!c||Date.now()-c.t>864e5)return usualOf(p);const r=c.v,past=r.slice(0,14);let w=0;past.forEach((v,i)=>{w+=v*Math.pow(.86,13-i)});w+=(r[14]||0)*.5;const s=baseFlow(p)+Math.min(1,w/115);return{l:lvl(s),s,w,sum:Math.round(past.reduce((a,b)=>a+b,0)),next:Math.round((r[14]||0)+(r[15]||0)+(r[16]||0)),r}}
+/* with no rain figures, what's usual for the month */
+function usualOf(p){const[a,b]=wetM(p),s=baseFlow(p)+(NOWM>=a&&NOWM<b?.55:NOWM===b?.35:mod(NOWM-b,12)===1?.2:0);return{l:lvl(s),s,us:1}}
+const noRain=()=>RN.lim?"The weather service has reached its daily limit for the network you're on. Try on Wi-Fi, or tomorrow.":"The rain figures need a connection.";
 const FV={f:"",st:"",ok:true,busy:0};
-function vFalls(){const all=allPlaces().filter(isFall),h=home();if(!FV.go||Date.now()-RN.t>216e5){FV.go=1;FV.busy=1;Promise.all([loadEX().catch(()=>{}),rainGet(all)]).then(x=>{FV.busy=0;FV.ok=x[1];if(onView("falls"))re()})}
-  const L=all.map(p=>({p,f:flowOf(p),d:h?km(h,p):0})),got=L.filter(x=>x.f),cnt=i=>got.filter(x=>x.f.l===i).length,sts=[...new Set(all.map(p=>p.slug))].sort();
+function vFalls(){const all=allPlaces().filter(isFall),h=home();if(!FV.go||Date.now()-FV.go>H12){FV.go=Date.now();FV.busy=1;Promise.all([loadEX().catch(()=>{}),rainGet(all)]).then(x=>{FV.busy=0;FV.ok=x[1];if(onView("falls"))re()})}
+  const L=all.map(p=>({p,f:flowOf(p),d:h?km(h,p):0})),got=FV.busy&&L.every(x=>x.f.us)?[]:L,us=got.some(x=>x.f.us),cnt=i=>got.filter(x=>x.f.l===i).length,sts=[...new Set(all.map(p=>p.slug))].sort();
   const vis=got.filter(x=>(FV.f===""||x.f.l===+FV.f)&&(!FV.st||x.p.slug===FV.st)).sort((a,b)=>a.f.l-b.f.l||(h?a.d-b.d:tierW[b.p.tier]-tierW[a.p.tier]||b.f.s-a.f.s));
-  const li=x=>row(x.p,{state:1,mb:0}).replace('<span class="r">',`<span class="r"><span class="xfl" style="--fc:${FL[x.f.l][1]}">${FL[x.f.l][0]}</span><span>${x.f.sum} mm in 2 weeks</span>${h?`<span>~${road(x.d).toLocaleString("en-IN")} km</span>`:""}`);
-  V.innerHTML=`<div class="pad">${head("Is the waterfall flowing?",got.length?`${all.length} waterfalls, rated from the rain they've had in the last two weeks and the time of year.`:FV.ok?"Checking the rain at every waterfall…":"Rated from the rain they've had in the last two weeks and the time of year.")}${FV.busy?`<div class="xbar" role="status" aria-label="Checking the rain"><i style="width:60%"></i></div>`:""}${!FV.ok?`<p class="note">${got.length?"Some of the rain figures didn't load.":"The rain figures need a connection."} <button class="lnk2" id="flre">Try again</button></p>`:""}</div>
+  const li=x=>row(x.p,{state:1,mb:0}).replace('<span class="r">',`<span class="r"><span class="xfl" style="--fc:${FL[x.f.l][1]}">${FL[x.f.l][0]}</span><span>${x.f.us?`usual for ${MONL[NOWM-1]}`:`${x.f.sum} mm in 2 weeks`}</span>${h?`<span>~${road(x.d).toLocaleString("en-IN")} km</span>`:""}`);
+  V.innerHTML=`<div class="pad">${head("Is the waterfall flowing?",!got.length?"Checking the rain at every waterfall…":got.every(x=>x.f.us)?`${all.length} waterfalls, and how each usually is in ${MONL[NOWM-1]}.`:`${all.length} waterfalls, rated from the rain they've had in the last two weeks and the time of year.`)}${FV.busy?`<div class="xbar" role="status" aria-label="Checking the rain"><i style="width:60%"></i></div>`:""}${!FV.busy&&us?`<p class="note">${got.every(x=>x.f.us)?noRain():"Some of the rain figures didn't load, so those show what's usual for the month."} <button class="lnk2" id="flre">Try again</button></p>`:""}</div>
    ${got.length?`<div class="chips" role="group" aria-label="How much water"><button class="chip${FV.f===""?" on":""}" data-ff="" aria-pressed="${FV.f===""}">All</button>${FL.map(([l,c],i)=>cnt(i)?`<button class="chip${FV.f===String(i)?" on":""}" data-ff="${i}" aria-pressed="${FV.f===String(i)}"><span class="dot" style="background:${c};width:10px;height:10px;border-radius:50%"></span>${l} <span>${cnt(i)}</span></button>`:"").join("")}</div>
    <div class="pad"><select id="flst" aria-label="State" style="width:100%;height:46px"><option value="">All states</option>${sts.map(s=>`<option value="${s}"${FV.st===s?" selected":""}>${esc(stOf(s).name)}</option>`).join("")}</select></div>
    ${vis.length?`<ul>${vis.slice(0,60).map(li).join("")}</ul>${vis.length>60?`<p class="pad note">${vis.length-60} more. Pick a state to see them.</p>`:""}<div class="pad"><button class="act" id="flmap" style="width:100%;margin-top:10px">${bi("map")}Show these on the map</button></div>`:`<p class="empty">None like that right now.</p>`}`:""}
    <div class="pad"><p class="note">An estimate, not a sighting. It uses rain at the waterfall (Open-Meteo) and the season, and can't see dam releases or rain far upstream. Ask locally before a long drive.</p></div>`;
   V.querySelectorAll("[data-ff]").forEach(b=>b.onclick=()=>{FV.f=b.dataset.ff;re()});const s=$("#flst");if(s)s.onchange=()=>{FV.st=s.value;re()};const r=$("#flre");if(r)r.onclick=()=>{FV.go=0;re()};const mp=$("#flmap");if(mp)mp.onclick=()=>showOnMap(vis.map(x=>x.p))}
-function fallCard(p){const f=flowOf(p);if(!f)return"";const mx=Math.max(20,...f.r),x=EX&&EX.fall[id(p)];
+function fallCard(p){const f=flowOf(p),x=EX&&EX.fall[id(p)],mx=f.us?0:Math.max(20,...f.r);
   return`<div class="tkh"><h3 style="margin:0">Is it flowing?</h3><span class="xfl" style="--fc:${FL[f.l][1]}">${FL[f.l][0]}</span></div><div class="xlv" style="--fc:${FL[f.l][1]}" aria-hidden="true">${[3,2,1,0].map(i=>`<i class="${f.l<=i?"on":""}"></i>`).join("")}</div>
-   <div class="xrn" role="img" aria-label="${f.sum} millimetres of rain in the last 14 days, about ${f.next} expected in the next three">${f.r.map((v,i)=>`<i class="${i>13?"f":""}" style="height:${Math.max(4,v/mx*100)}%"></i>`).join("")}</div><div class="xrl"><span>14 days ago</span><span>${f.sum} mm of rain so far</span><span>Next 3 days</span></div>
+   ${f.us?`<p style="margin:10px 0 0">That's usual for ${MONL[NOWM-1]}. ${noRain()}</p>`:`<div class="xrn" role="img" aria-label="${f.sum} millimetres of rain in the last 14 days, about ${f.next} expected in the next three">${f.r.map((v,i)=>`<i class="${i>13?"f":""}" style="height:${Math.max(4,v/mx*100)}%"></i>`).join("")}</div><div class="xrl"><span>14 days ago</span><span>${f.sum} mm of rain so far</span><span>Next 3 days</span></div>`}
    ${f.next>=50?`<p class="warns" style="margin:8px 0 0"><span class="warn"><svg aria-hidden="true"><use href="#i-warn"/></svg>About ${f.next} mm of rain is forecast. Stay well back from the water: levels can rise in minutes.</span></p>`:""}
-   <p class="note" style="margin:8px 0 0">${x&&x.d?"A dam upstream controls the water here, so it can differ from this. ":""}Estimated from rain at the spot and the season. <button class="lnk2" data-go="falls" style="padding:0">Compare all waterfalls</button></p>`}
+   <p class="note" style="margin:8px 0 0">${x&&x.d?"A dam upstream controls the water here, so it can differ from this. ":""}Estimated from ${f.us?"":"rain at the spot and "}the season. <button class="lnk2" data-go="falls" style="padding:0">Compare all waterfalls</button></p>`}
 
 /* ================= 3. Road trip narrator ================= */
 const D={on:false,w:0,pos:null,hd:null,trk:[],heard:new Set(),log:[],cur:null,said:0,busy:false,demo:null,lock:null,err:""};
