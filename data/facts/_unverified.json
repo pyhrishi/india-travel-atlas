@@ -2534,13 +2534,6 @@
 "category": "Farms"
 },
 {
-"k": "bihar:180",
-"name": "Eco Park, Patna",
-"district": "Patna",
-"state": "bihar",
-"category": "Park"
-},
-{
 "k": "bihar:210",
 "name": "Maharajadhiraj Lakshmishwar Singh Museum",
 "district": "Darbhanga",
@@ -4205,13 +4198,6 @@
 "district": "Ahmedabad",
 "state": "gujarat",
 "category": "Market"
-},
-{
-"k": "gujarat:124",
-"name": "Amul Dairy & Museum",
-"district": "Anand",
-"state": "gujarat",
-"category": "Factory"
 },
 {
 "k": "gujarat:131",
@@ -7740,13 +7726,6 @@
 "district": "Nashik",
 "state": "maharashtra",
 "category": "Trek"
-},
-{
-"k": "maharashtra:232",
-"name": "Hatgad",
-"district": "Nashik",
-"state": "maharashtra",
-"category": "Hike"
 },
 {
 "k": "maharashtra:238",
@@ -12481,13 +12460,6 @@
 "category": "Food"
 },
 {
-"k": "tamil-nadu:401",
-"name": "Kattery Falls",
-"district": "The Nilgiris",
-"state": "tamil-nadu",
-"category": "Waterfall"
-},
-{
 "k": "tamil-nadu:402",
 "name": "Lady Canning's Seat",
 "district": "The Nilgiris",
@@ -14345,13 +14317,6 @@
 {
 "k": "uttarakhand:170",
 "name": "Vasuki Tal",
-"district": "Rudraprayag",
-"state": "uttarakhand",
-"category": "Trek"
-},
-{
-"k": "uttarakhand:171",
-"name": "Madmaheshwar",
 "district": "Rudraprayag",
 "state": "uttarakhand",
 "category": "Trek"
