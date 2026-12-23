@@ -97,8 +97,8 @@
    "district": "Imphal East",
    "category": "Temple",
    "g": "temple",
-   "lat": 24.806,
-   "lng": 93.95,
+   "lat": 24.7978,
+   "lng": 93.9485,
    "why": "Royal Vaishnav temple with golden domes",
    "tier": "top",
    "months": [
@@ -137,8 +137,8 @@
    "district": "Imphal West",
    "category": "Museum",
    "g": "culture",
-   "lat": 24.807,
-   "lng": 93.935,
+   "lat": 24.8049,
+   "lng": 93.9371,
    "why": "Royal boats, costumes and tribal culture",
    "tier": "gem",
    "months": [
@@ -153,8 +153,8 @@
    "district": "Imphal West",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 24.823,
-   "lng": 93.94,
+   "lat": 24.8225,
+   "lng": 93.9462,
    "why": "Graves of the 1944 Battle of Imphal",
    "tier": "gem",
    "months": [
@@ -201,8 +201,8 @@
    "district": "Imphal East",
    "category": "Monument",
    "g": "culture",
-   "lat": 24.86,
-   "lng": 94.0,
+   "lat": 24.8794,
+   "lng": 93.954,
    "why": "122-ft statue of a polo player on a Manipuri pony",
    "tier": "top",
    "months": [
@@ -217,8 +217,8 @@
    "district": "Imphal East",
    "category": "Village",
    "g": "culture",
-   "lat": 24.74,
-   "lng": 94.06,
+   "lat": 24.7773,
+   "lng": 94.0632,
    "why": "Village museum, black pottery and the eternal flame",
    "tier": "top",
    "months": [
@@ -281,8 +281,8 @@
    "district": "Imphal West",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 24.8,
-   "lng": 93.9,
+   "lat": 24.8169,
+   "lng": 93.8911,
    "why": "Zoo with captive-bred Sangai deer",
    "tier": "gem",
    "months": [
@@ -298,7 +298,7 @@
    "category": "Lake",
    "g": "water",
    "lat": 24.55,
-   "lng": 93.8,
+   "lng": 93.7833,
    "why": "Largest freshwater lake in the northeast, with floating phumdis",
    "tier": "icon",
    "months": [
@@ -328,7 +328,7 @@
    "category": "National park",
    "g": "wildlife",
    "lat": 24.5,
-   "lng": 93.82,
+   "lng": 93.7667,
    "why": "World's only floating national park, home of the Sangai deer",
    "tier": "icon",
    "months": [
@@ -552,8 +552,8 @@
    "district": "Thoubal",
    "category": "Lake",
    "g": "water",
-   "lat": 24.6,
-   "lng": 94.0,
+   "lat": 24.5932,
+   "lng": 93.9421,
    "why": "Lake with phumdis and birds",
    "tier": "gem",
    "months": [
@@ -568,8 +568,8 @@
    "district": "Thoubal",
    "category": "Temple",
    "g": "temple",
-   "lat": 24.6551,
-   "lng": 94.0555,
+   "lat": 24.673,
+   "lng": 94.015,
    "why": "Hill shrine linked to a dream of Govindaji",
    "tier": "gem",
    "months": [
@@ -616,8 +616,8 @@
    "district": "Imphal East",
    "category": "Hill",
    "g": "hills",
-   "lat": 24.8,
-   "lng": 94.03,
+   "lat": 24.804,
+   "lng": 94.035,
    "why": "Sacred hill east of Imphal",
    "tier": "gem",
    "months": [
@@ -638,8 +638,8 @@
    "district": "Ukhrul",
    "category": "Hill",
    "g": "hills",
-   "lat": 25.11,
-   "lng": 94.45,
+   "lat": 25.1289,
+   "lng": 94.4192,
    "why": "Peak where the rare Shirui lily blooms. Check current travel advisories before going",
    "tier": "top",
    "months": [
@@ -654,8 +654,8 @@
    "district": "Ukhrul",
    "category": "Caves",
    "g": "caves",
-   "lat": 25.07,
-   "lng": 94.38,
+   "lat": 25.0614,
+   "lng": 94.4139,
    "why": "Large limestone cave used in the Second World War. Check current travel advisories before going",
    "tier": "top",
    "months": [
@@ -676,8 +676,8 @@
    "district": "Ukhrul",
    "category": "Town",
    "g": "culture",
-   "lat": 25.05,
-   "lng": 94.36,
+   "lat": 25.12,
+   "lng": 94.37,
    "why": "Tangkhul Naga hill town with homestays. Check current travel advisories before going",
    "tier": "gem",
    "months": [
@@ -724,8 +724,8 @@
    "district": "Senapati",
    "category": "Valley",
    "g": "hills",
-   "lat": 25.5358,
-   "lng": 94.0635,
+   "lat": 25.5533,
+   "lng": 94.0671,
    "why": "Approach to the famous flower valley from Mao. Check current travel advisories before going",
    "tier": "top",
    "months": [
@@ -756,8 +756,8 @@
    "district": "Tengnoupal",
    "category": "Town",
    "g": "culture",
-   "lat": 24.25,
-   "lng": 94.3,
+   "lat": 24.2477,
+   "lng": 94.3031,
    "why": "Border trade town facing Myanmar. Check current travel advisories before going",
    "tier": "gem",
    "months": [
@@ -826,8 +826,8 @@
    "district": "Noney",
    "category": "Engineering",
    "g": "water",
-   "lat": 24.8171,
-   "lng": 93.606,
+   "lat": 24.769,
+   "lng": 93.558,
    "why": "World's tallest railway pier bridge on the Jiribam–Imphal line. Check current travel advisories before going",
    "tier": "top",
    "months": [
@@ -912,8 +912,8 @@
    "district": "Bishnupur",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 24.52,
-   "lng": 93.7,
+   "lat": 24.4682,
+   "lng": 93.6624,
    "why": "Sacred hill of the deity Thangjing, climbed in an April pilgrimage",
    "tier": "gem",
    "months": [
@@ -1180,6 +1180,198 @@
     4
    ],
    "time": "2 hrs"
+  },
+  {
+   "n": 65,
+   "name": "Karang Island, Loktak",
+   "district": "Bishnupur",
+   "category": "Island",
+   "g": "water",
+   "lat": 24.54,
+   "lng": 93.824,
+   "why": "Fishing island inside Loktak Lake, reached by boat",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 66,
+   "name": "Longpi Pottery Village",
+   "district": "Ukhrul",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.206,
+   "lng": 94.458,
+   "why": "Tangkhul village that shapes black stoneware by hand, without a potter's wheel",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 67,
+   "name": "Loukoi Pat, Bishnupur",
+   "district": "Bishnupur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 24.64,
+   "lng": 93.768,
+   "why": "Small lake beside the Tiddim Road near Bishnupur, with boating",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 68,
+   "name": "Santhei Natural Park, Andro",
+   "district": "Imphal East",
+   "category": "Park",
+   "g": "culture",
+   "lat": 24.757,
+   "lng": 94.048,
+   "why": "Park and lake below Andro village, with picnic huts and hill views",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 69,
+   "name": "Thangjing Temple, Moirang",
+   "district": "Bishnupur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.497,
+   "lng": 93.77,
+   "why": "Temple of the Meitei god Thangjing, centre of the Moirang Lai Haraoba festival",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 70,
+   "name": "Gopinath Temple, Ningthoukhong",
+   "district": "Bishnupur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.5725,
+   "lng": 93.7671,
+   "why": "Vaishnavite temple with a Krishna image of king Bhagyachandra's time",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 71,
+   "name": "Bihu Loukon (Maklang)",
+   "district": "Imphal West",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8052,
+   "lng": 93.8195,
+   "why": "Star-shaped mud fort in the paddy fields of Maklang, recognised in recent years",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 72,
+   "name": "Sirarakhong",
+   "district": "Ukhrul",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.079,
+   "lng": 94.235,
+   "why": "Tangkhul village of the GI-tagged Hathei chilli, with a yearly chilli festival",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 73,
+   "name": "Tipaimukh",
+   "district": "Pherzawl",
+   "category": "River",
+   "g": "water",
+   "lat": 24.235,
+   "lng": 93.021,
+   "why": "Confluence of the Barak and Tuivai rivers on the Mizoram border",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 74,
+   "name": "Tengbanba Mapu Salailen Sidaba Hung Sidaba Temple",
+   "district": "Imphal West",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.803,
+   "lng": 93.925,
+   "why": "Meitei temple to the sky god Salailen Sidaba",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 75,
+   "name": "Unity Park & Menjor Centre",
+   "district": "Thoubal",
+   "category": "Park",
+   "g": "culture",
+   "lat": 24.619,
+   "lng": 94.0179,
+   "why": "Garden, museum and research centre on the state's many communities",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 76,
+   "name": "Houleima Shrine, Kakching",
+   "district": "Kakching",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.485,
+   "lng": 93.98,
+   "why": "Shrine to the Meitei goddess Haoreima",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

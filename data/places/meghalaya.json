@@ -177,8 +177,8 @@
    "district": "East Khasi Hills",
    "category": "Town",
    "g": "hills",
-   "lat": 25.27,
-   "lng": 91.73,
+   "lat": 25.284,
+   "lng": 91.721,
    "why": "One of the wettest places on earth, ringed by gorges",
    "tier": "icon",
    "months": [
@@ -320,8 +320,8 @@
    "district": "East Khasi Hills",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.22,
-   "lng": 91.72,
+   "lat": 25.2912,
+   "lng": 91.6783,
    "why": "Three-tier falls into a blue pool",
    "tier": "top",
    "months": [
@@ -374,8 +374,8 @@
    "district": "East Khasi Hills",
    "category": "Village",
    "g": "culture",
-   "lat": 25.202,
-   "lng": 91.918,
+   "lat": 25.1997,
+   "lng": 91.9317,
    "why": "Asia's cleanest village, with a sky-view tower",
    "tier": "icon",
    "months": [
@@ -435,8 +435,8 @@
    "district": "East Khasi Hills",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.54,
-   "lng": 91.82,
+   "lat": 25.5379,
+   "lng": 91.8221,
    "why": "Three-step falls on Shillong's edge",
    "tier": "top",
    "months": [
@@ -458,8 +458,8 @@
    "district": "East Khasi Hills",
    "category": "Lake",
    "g": "water",
-   "lat": 25.576,
-   "lng": 91.884,
+   "lat": 25.575,
+   "lng": 91.887,
    "why": "Colonial lake in central Shillong",
    "tier": "gem",
    "months": [
@@ -554,8 +554,8 @@
    "district": "East Khasi Hills",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.57,
-   "lng": 91.84,
+   "lat": 25.561,
+   "lng": 91.9587,
    "why": "Tall falls near Happy Valley",
    "tier": "gem",
    "months": [
@@ -608,8 +608,8 @@
    "district": "East Khasi Hills",
    "category": "Village",
    "g": "culture",
-   "lat": 25.31,
-   "lng": 91.63,
+   "lat": 25.3,
+   "lng": 91.8,
    "why": "Village where each person has a melody for a name",
    "tier": "top",
    "months": [
@@ -656,8 +656,8 @@
    "district": "West Jaintia Hills",
    "category": "River",
    "g": "water",
-   "lat": 25.1929,
-   "lng": 92.0175,
+   "lat": 25.1833,
+   "lng": 92.0167,
    "why": "Boats that seem to float on crystal water",
    "tier": "icon",
    "months": [
@@ -710,8 +710,8 @@
    "district": "West Jaintia Hills",
    "category": "Lake",
    "g": "water",
-   "lat": 25.48,
-   "lng": 92.16,
+   "lat": 25.497,
+   "lng": 92.173,
    "why": "Lake dug with bows in a legend",
    "tier": "gem",
    "months": [
@@ -742,8 +742,8 @@
    "district": "West Jaintia Hills",
    "category": "Town",
    "g": "culture",
-   "lat": 25.45,
-   "lng": 92.2,
+   "lat": 25.4422,
+   "lng": 92.1947,
    "why": "Jaintia hill town",
    "tier": "gem",
    "months": [
@@ -910,8 +910,8 @@
    "district": "West Khasi Hills",
    "category": "Island",
    "g": "water",
-   "lat": 25.52,
-   "lng": 91.26,
+   "lat": 25.444,
+   "lng": 91.253,
    "why": "Meghalaya's largest river island with Langshiang Falls",
    "tier": "top",
    "months": [
@@ -926,8 +926,8 @@
    "district": "West Khasi Hills",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.53,
-   "lng": 91.24,
+   "lat": 25.4452,
+   "lng": 91.2287,
    "why": "One of India's tallest falls",
    "tier": "top",
    "months": [
@@ -1005,8 +1005,8 @@
    "district": "Ri-Bhoi",
    "category": "Lake",
    "g": "water",
-   "lat": 25.65,
-   "lng": 91.89,
+   "lat": 25.6532,
+   "lng": 91.8843,
    "why": "Barapani reservoir with water sports",
    "tier": "icon",
    "months": [
@@ -1220,8 +1220,8 @@
    "district": "East Jaintia Hills",
    "category": "Cave",
    "g": "caves",
-   "lat": 25.4,
-   "lng": 92.45,
+   "lat": 25.3743,
+   "lng": 92.5381,
    "why": "India's longest known cave system",
    "tier": "top",
    "months": [
@@ -1245,11 +1245,11 @@
   {
    "n": 60,
    "name": "Mawphanlur",
-   "district": "West Khasi Hills",
+   "district": "Eastern West Khasi Hills",
    "category": "Village",
    "g": "water",
-   "lat": 25.4581,
-   "lng": 91.2026,
+   "lat": 25.5461,
+   "lng": 91.4532,
    "why": "Village of lakes and grassy hills",
    "tier": "gem",
    "months": [
@@ -1446,8 +1446,8 @@
    "district": "East Khasi Hills",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.23,
-   "lng": 91.67,
+   "lat": 25.227,
+   "lng": 91.716,
    "why": "Three-step falls seen from Thangkharang",
    "tier": "top",
    "months": [
@@ -1774,6 +1774,390 @@
     4
    ],
    "time": "Half day"
+  },
+  {
+   "n": 91,
+   "name": "Air Force Museum, Shillong",
+   "district": "East Khasi Hills",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.54,
+   "lng": 91.85,
+   "why": "Museum at Eastern Air Command in Upper Shillong with aircraft and uniforms",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 92,
+   "name": "All Saints' Cathedral, Shillong",
+   "district": "East Khasi Hills",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 25.5716,
+   "lng": 91.888,
+   "why": "Anglican cathedral rebuilt in 1902 after the earthquake of 1897",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 93,
+   "name": "Borhill Falls",
+   "district": "East Khasi Hills",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.187,
+   "lng": 91.942,
+   "why": "Wide falls near the Bangladesh border, seen from the Riwai–Dawki road bridge",
+   "tier": "top",
+   "months": [
+    6,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 94,
+   "name": "Butterfly Museum, Riatsamthiah",
+   "district": "East Khasi Hills",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.5826,
+   "lng": 91.881,
+   "why": "Wankhar family's private collection of butterflies and insects, begun in the 1930s",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 95,
+   "name": "Laitkynsew",
+   "district": "East Khasi Hills",
+   "category": "Village",
+   "g": "hills",
+   "lat": 25.22,
+   "lng": 91.667,
+   "why": "Khasi village on the scarp below Sohra with views over the Bangladesh plains",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 96,
+   "name": "Lukha River & Bridge, Sonapur",
+   "district": "East Jaintia Hills",
+   "category": "River",
+   "g": "water",
+   "lat": 25.108,
+   "lng": 92.36,
+   "why": "Jaintia Hills river known for turning blue in winter, by the Silchar highway",
+   "tier": "top",
+   "months": [
+    6,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 97,
+   "name": "Nartiang Durga Temple",
+   "district": "West Jaintia Hills",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.579,
+   "lng": 92.22,
+   "why": "Old Durga temple of the Jaintia kings in their summer capital",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 98,
+   "name": "Nongsawlia Church, Sohra",
+   "district": "East Khasi Hills",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 25.2846,
+   "lng": 91.7336,
+   "why": "Welsh mission church of 1846, counted as the first church in the Khasi Hills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 99,
+   "name": "Ramakrishna Mission, Sohra",
+   "district": "East Khasi Hills",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.268,
+   "lng": 91.731,
+   "why": "Ashram and school with a small museum on the peoples of the north-east",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 100,
+   "name": "Rangthylliang Root Bridge",
+   "district": "East Khasi Hills",
+   "category": "Trek",
+   "g": "hills",
+   "lat": 25.275,
+   "lng": 91.888,
+   "why": "Living root bridge over 50 m long and about 30 m above the stream, near Pynursla",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 101,
+   "name": "Narpuh Wildlife Sanctuary",
+   "district": "East Jaintia Hills",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 25.1187,
+   "lng": 92.4494,
+   "why": "Evergreen forest notified in 2014, in the south of the Jaintia Hills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 102,
+   "name": "Thlu Umwi Stone Bridge",
+   "district": "West Jaintia Hills",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.3469,
+   "lng": 92.1446,
+   "why": "Megalithic stone bridge between Jowai and Jarain, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 103,
+   "name": "Church of the Epiphany, Mawlynnong",
+   "district": "East Khasi Hills",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 25.203,
+   "lng": 91.9149,
+   "why": "Stone church of 1902 in Mawlynnong's village garden",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 104,
+   "name": "David Scott Memorial, Sohra",
+   "district": "East Khasi Hills",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.273,
+   "lng": 91.7341,
+   "why": "Stone column at Sohra to David Scott, the first British agent in these hills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 105,
+   "name": "Royal Tank, Syndai",
+   "district": "West Jaintia Hills",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 25.178,
+   "lng": 92.1342,
+   "why": "Small rock-cut bathing tank of the Jaintia kings, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 106,
+   "name": "Brookside Bungalow, Rilbong",
+   "district": "East Khasi Hills",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.5649,
+   "lng": 91.8745,
+   "why": "House where Rabindranath Tagore stayed in 1919, now kept as a memorial",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 107,
+   "name": "Chisobibra Memorial, Williamnagar",
+   "district": "East Garo Hills",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.505,
+   "lng": 90.595,
+   "why": "Memorial where the Garo leader Pa Togan Sangma fell fighting the British in 1872",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 108,
+   "name": "Daribokgre",
+   "district": "West Garo Hills",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.492,
+   "lng": 90.324,
+   "why": "Garo village at the edge of Nokrek National Park, used for forest walks",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 109,
+   "name": "Mir Jumla's Tomb, near Mankachar",
+   "district": "South West Garo Hills",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.53,
+   "lng": 89.88,
+   "why": "Hilltop grave of the Mughal governor who invaded Assam and died in 1663",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 110,
+   "name": "Umkrem Falls",
+   "district": "East Khasi Hills",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.189,
+   "lng": 91.983,
+   "why": "Roadside falls between Pynursla and Dawki, fullest in the rains",
+   "tier": "gem",
+   "months": [
+    6,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 111,
+   "name": "Goera Ronggat",
+   "district": "South Garo Hills",
+   "category": "Nature",
+   "g": "wildlife",
+   "lat": 25.3469,
+   "lng": 90.6863,
+   "why": "Limestone formations in the Siju sanctuary",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 112,
+   "name": "Gandrak Dare Falls",
+   "district": "West Garo Hills",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.521,
+   "lng": 90.2281,
+   "why": "Waterfall in the forest west of Tura",
+   "tier": "gem",
+   "months": [
+    6,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 113,
+   "name": "Um Kumbeh Stone Bridge",
+   "district": "West Jaintia Hills",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.2154,
+   "lng": 92.1832,
+   "why": "Bridge of giant stone slabs over the Um Kumbeh, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 114,
+   "name": "Manipur Memorial, Shillong",
+   "district": "East Khasi Hills",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.5699,
+   "lng": 91.8845,
+   "why": "ASI-protected memorial in Shillong linked to the Manipur events of 1891",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
   }
  ],
  "festivals": [

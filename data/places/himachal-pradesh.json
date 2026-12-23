@@ -281,8 +281,8 @@
    "district": "Shimla",
    "category": "Museum",
    "g": "culture",
-   "lat": 31.1,
-   "lng": 77.155,
+   "lat": 31.1033,
+   "lng": 77.1508,
    "why": "Pahari miniatures and temple art",
    "tier": "gem",
    "months": [
@@ -409,8 +409,8 @@
    "district": "Shimla",
    "category": "Viewpoint",
    "g": "hills",
-   "lat": 31.242,
-   "lng": 77.487,
+   "lat": 31.244,
+   "lng": 77.501,
    "why": "Peak temple in deodar forest above Narkanda",
    "tier": "top",
    "months": [
@@ -479,8 +479,8 @@
    "district": "Shimla",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.1,
-   "lng": 77.75,
+   "lat": 31.131,
+   "lng": 77.744,
    "why": "Ancient Durga and Shiva temples on the Pabbar",
    "tier": "gem",
    "months": [
@@ -495,8 +495,8 @@
    "district": "Shimla",
    "category": "Pass",
    "g": "hills",
-   "lat": 31.16,
-   "lng": 77.93,
+   "lat": 31.1971,
+   "lng": 77.9887,
    "why": "High pass above the Dodra Kwar valleys",
    "tier": "gem",
    "months": [
@@ -533,8 +533,8 @@
    "district": "Solan",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.967,
-   "lng": 77.2,
+   "lat": 30.9697,
+   "lng": 77.1975,
    "why": "Maharaja's palace and one of the world's highest cricket grounds",
    "tier": "top",
    "months": [
@@ -549,8 +549,8 @@
    "district": "Solan",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.899,
-   "lng": 76.965,
+   "lat": 30.9,
+   "lng": 76.96,
    "why": "Quiet cantonment of pine walks and colonial churches",
    "tier": "top",
    "months": [
@@ -565,8 +565,8 @@
    "district": "Solan",
    "category": "Village",
    "g": "hills",
-   "lat": 30.893,
-   "lng": 77.06,
+   "lat": 30.89,
+   "lng": 77.082,
    "why": "Railway village with the line's longest tunnel",
    "tier": "gem",
    "months": [
@@ -581,8 +581,8 @@
    "district": "Solan",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.884,
-   "lng": 77.054,
+   "lat": 30.88,
+   "lng": 77.05,
    "why": "Cantonment with a 19th-century jail museum",
    "tier": "gem",
    "months": [
@@ -597,8 +597,8 @@
    "district": "Solan",
    "category": "Fort",
    "g": "heritage",
-   "lat": 31.15,
-   "lng": 76.97,
+   "lat": 31.1525,
+   "lng": 76.9664,
    "why": "Fort with fine Pahari wall paintings",
    "tier": "gem",
    "months": [
@@ -613,8 +613,8 @@
    "district": "Solan",
    "category": "Heritage",
    "g": "culture",
-   "lat": 30.87,
-   "lng": 77.1,
+   "lat": 30.9355,
+   "lng": 77.1494,
    "why": "Park of temple replicas and gardens near Solan",
    "tier": "gem",
    "months": [
@@ -629,8 +629,8 @@
    "district": "Sirmaur",
    "category": "Lake",
    "g": "water",
-   "lat": 30.605,
-   "lng": 77.455,
+   "lat": 30.61,
+   "lng": 77.4583,
    "why": "Himachal's largest natural lake, with a wildlife park",
    "tier": "top",
    "months": [
@@ -659,8 +659,8 @@
    "district": "Sirmaur",
    "category": "Town",
    "g": "heritage",
-   "lat": 30.56,
-   "lng": 77.295,
+   "lat": 30.55,
+   "lng": 77.3,
    "why": "Planned hill town of the Sirmaur rulers",
    "tier": "gem",
    "months": [
@@ -713,8 +713,8 @@
    "district": "Sirmaur",
    "category": "Hill",
    "g": "hills",
-   "lat": 30.75,
-   "lng": 77.48,
+   "lat": 30.77,
+   "lng": 77.531,
    "why": "Hilltop goddess temple and Churdhar views",
    "tier": "gem",
    "months": [
@@ -729,8 +729,8 @@
    "district": "Sirmaur",
    "category": "Museum",
    "g": "culture",
-   "lat": 30.53,
-   "lng": 77.2,
+   "lat": 30.506,
+   "lng": 77.241,
    "why": "Life-size models at a famous Shivalik fossil site",
    "tier": "gem",
    "months": [
@@ -813,8 +813,8 @@
    "district": "Kullu",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 32.115,
-   "lng": 77.168,
+   "lat": 32.112,
+   "lng": 77.165,
    "why": "Wood-and-stone castle over the Kullu valley",
    "tier": "top",
    "months": [
@@ -877,8 +877,8 @@
    "district": "Kullu",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.248,
-   "lng": 77.181,
+   "lat": 32.2423,
+   "lng": 77.1874,
    "why": "Pagoda temple in a cedar grove",
    "tier": "icon",
    "months": [
@@ -941,8 +941,8 @@
    "district": "Kullu",
    "category": "Engineering",
    "g": "hills",
-   "lat": 32.36,
-   "lng": 77.155,
+   "lat": 32.4013,
+   "lng": 77.1483,
    "why": "World's longest highway tunnel above 10,000 ft",
    "tier": "top",
    "months": [
@@ -957,8 +957,8 @@
    "district": "Kullu",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.3587,
-   "lng": 77.2387,
+   "lat": 32.3714,
+   "lng": 77.2464,
    "why": "Snowy pass between Kullu and Lahaul (permit needed)",
    "tier": "top",
    "months": [
@@ -1439,8 +1439,8 @@
    "district": "Mandi",
    "category": "Lake",
    "g": "temple",
-   "lat": 31.56,
-   "lng": 77.03,
+   "lat": 31.4731,
+   "lng": 77.05,
    "why": "Sacred lake filled with offerings of coins and jewels",
    "tier": "gem",
    "months": [
@@ -1493,8 +1493,8 @@
    "district": "Kangra",
    "category": "Town",
    "g": "buddhist",
-   "lat": 32.242,
-   "lng": 76.321,
+   "lat": 32.2386,
+   "lng": 76.3236,
    "why": "Home of the Dalai Lama and the Tibetan exile community",
    "tier": "icon",
    "months": [
@@ -1601,8 +1601,8 @@
    "district": "Kangra",
    "category": "Culture",
    "g": "buddhist",
-   "lat": 32.18,
-   "lng": 76.32,
+   "lat": 32.1982,
+   "lng": 76.3586,
    "why": "Tibetan arts centre with Japanese-style gardens",
    "tier": "top",
    "months": [
@@ -1633,8 +1633,8 @@
    "district": "Kangra",
    "category": "Fort",
    "g": "heritage",
-   "lat": 32.08,
-   "lng": 76.27,
+   "lat": 32.0881,
+   "lng": 76.2578,
    "why": "One of India's oldest forts",
    "tier": "icon",
    "months": [
@@ -1681,8 +1681,8 @@
    "district": "Kangra",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.1,
-   "lng": 76.36,
+   "lat": 32.1483,
+   "lng": 76.4192,
    "why": "Riverside goddess temple below the Dhauladhar",
    "tier": "top",
    "months": [
@@ -1745,8 +1745,8 @@
    "district": "Kangra",
    "category": "Village",
    "g": "culture",
-   "lat": 32.07,
-   "lng": 76.58,
+   "lat": 32.0639,
+   "lng": 76.563,
    "why": "Artists' village with a pottery and Sobha Singh's gallery",
    "tier": "gem",
    "months": [
@@ -1901,8 +1901,8 @@
    "district": "Chamba",
    "category": "Hill station",
    "g": "hills",
-   "lat": 32.539,
-   "lng": 75.975,
+   "lat": 32.53,
+   "lng": 75.98,
    "why": "Colonial hill station on five hills",
    "tier": "top",
    "months": [
@@ -2064,8 +2064,8 @@
    "district": "Chamba",
    "category": "Valley",
    "g": "hills",
-   "lat": 33.05,
-   "lng": 76.37,
+   "lat": 33.084,
+   "lng": 76.407,
    "why": "Remote valley over the Sach Pass",
    "tier": "gem",
    "months": [
@@ -2080,8 +2080,8 @@
    "district": "Chamba",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.88,
-   "lng": 76.26,
+   "lat": 33.006,
+   "lng": 76.24,
    "why": "High pass into Pangi",
    "tier": "gem",
    "months": [
@@ -2163,8 +2163,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "hills",
-   "lat": 32.48,
-   "lng": 77.13,
+   "lat": 32.4833,
+   "lng": 77.1167,
    "why": "Waterfall village just past the Atal Tunnel",
    "tier": "top",
    "months": [
@@ -2179,8 +2179,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "hills",
-   "lat": 32.64,
-   "lng": 77.19,
+   "lat": 32.6333,
+   "lng": 77.1667,
    "why": "Riverside camping stop on the Leh road",
    "tier": "gem",
    "months": [
@@ -2211,8 +2211,8 @@
    "district": "Lahaul and Spiti",
    "category": "Lake",
    "g": "water",
-   "lat": 32.76,
-   "lng": 77.4,
+   "lat": 32.7628,
+   "lng": 77.3978,
    "why": "High lake below Baralacha La",
    "tier": "gem",
    "months": [
@@ -2444,8 +2444,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "hills",
-   "lat": 32.27,
-   "lng": 78.08,
+   "lat": 32.2738,
+   "lng": 78.0816,
    "why": "Fossil village with a giant Buddha statue",
    "tier": "top",
    "months": [
@@ -2469,8 +2469,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "hills",
-   "lat": 32.25,
-   "lng": 78.1,
+   "lat": 32.2333,
+   "lng": 78.0833,
    "why": "One of the world's highest post offices",
    "tier": "gem",
    "months": [
@@ -2485,8 +2485,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "buddhist",
-   "lat": 32.24,
-   "lng": 78.11,
+   "lat": 32.2331,
+   "lng": 78.1087,
    "why": "High village with a monastery",
    "tier": "gem",
    "months": [
@@ -2523,8 +2523,8 @@
    "district": "Lahaul and Spiti",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 32.093,
-   "lng": 78.383,
+   "lat": 32.08,
+   "lng": 78.38,
    "why": "Over 1,000-year-old monastery with murals",
    "tier": "icon",
    "months": [
@@ -2590,8 +2590,8 @@
    "district": "Lahaul and Spiti",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 32.13,
-   "lng": 78.25,
+   "lat": 32.146,
+   "lng": 78.235,
    "why": "Ancient monastery with carved panels",
    "tier": "gem",
    "months": [
@@ -2606,8 +2606,8 @@
    "district": "Kinnaur",
    "category": "Village",
    "g": "hills",
-   "lat": 31.538,
-   "lng": 78.258,
+   "lat": 31.53,
+   "lng": 78.25,
    "why": "Village facing the Kinner Kailash range",
    "tier": "icon",
    "months": [
@@ -2644,8 +2644,8 @@
    "district": "Kinnaur",
    "category": "Town",
    "g": "hills",
-   "lat": 31.538,
-   "lng": 78.27,
+   "lat": 31.5403,
+   "lng": 78.2722,
    "why": "Kinnaur's main town",
    "tier": "gem",
    "months": [
@@ -2715,8 +2715,8 @@
    "district": "Kinnaur",
    "category": "Village",
    "g": "hills",
-   "lat": 31.39,
-   "lng": 78.36,
+   "lat": 31.377,
+   "lng": 78.366,
    "why": "Riverside village in the Baspa valley",
    "tier": "gem",
    "months": [
@@ -2802,8 +2802,8 @@
    "district": "Hamirpur",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.5022,
-   "lng": 76.4619,
+   "lat": 31.4551,
+   "lng": 76.5411,
    "why": "Cave shrine of Baba Balak Nath",
    "tier": "gem",
    "months": [
@@ -2818,8 +2818,8 @@
    "district": "Una",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.81,
-   "lng": 75.99,
+   "lat": 31.8086,
+   "lng": 76.1029,
    "why": "Popular Shakti Peetha",
    "tier": "top",
    "months": [
@@ -2903,8 +2903,8 @@
    "district": "Shimla",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.085,
-   "lng": 77.15,
+   "lat": 31.0853,
+   "lng": 77.1425,
    "why": "Hillside Hanuman temple with valley views",
    "tier": "gem",
    "n": 145,
@@ -2989,8 +2989,8 @@
    "district": "Kinnaur",
    "category": "Village",
    "g": "culture",
-   "lat": 31.41,
-   "lng": 78.3,
+   "lat": 31.408,
+   "lng": 78.304,
    "why": "Wooden Baspa village with a carved temple",
    "tier": "gem",
    "n": 150,
@@ -3069,8 +3069,8 @@
    "district": "Lahaul and Spiti",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 31.99,
-   "lng": 78.05,
+   "lat": 32.044,
+   "lng": 78.075,
    "why": "Old Nyingma monastery of the Pin valley",
    "tier": "gem",
    "n": 155,
@@ -3085,8 +3085,8 @@
    "district": "Lahaul and Spiti",
    "category": "Village",
    "g": "hills",
-   "lat": 32.16,
-   "lng": 78.17,
+   "lat": 32.1699,
+   "lng": 78.1791,
    "why": "High homestay village on the Spiti plateau",
    "tier": "gem",
    "n": 156,
@@ -3117,8 +3117,8 @@
    "district": "Lahaul and Spiti",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 32.23,
-   "lng": 78.08,
+   "lat": 32.2353,
+   "lng": 78.1111,
    "why": "Fort-style monastery above Kaza",
    "tier": "gem",
    "n": 158,
@@ -3155,8 +3155,8 @@
    "district": "Lahaul and Spiti",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.83,
-   "lng": 77.28,
+   "lat": 32.9089,
+   "lng": 77.1997,
    "why": "High pass on the new road into Zanskar",
    "tier": "gem",
    "n": 160,
@@ -3177,8 +3177,8 @@
    "district": "Lahaul and Spiti",
    "category": "Plain",
    "g": "hills",
-   "lat": 32.92,
-   "lng": 77.58,
+   "lat": 32.89,
+   "lng": 77.53,
    "why": "Wind-blown high plain and camping stop on the Leh road",
    "tier": "gem",
    "n": 161,
@@ -3200,8 +3200,8 @@
    "district": "Lahaul and Spiti",
    "category": "Fort",
    "g": "heritage",
-   "lat": 32.51,
-   "lng": 76.96,
+   "lat": 32.5094,
+   "lng": 77.0194,
    "why": "Seven-storey wooden tower fort of Lahaul",
    "tier": "gem",
    "n": 162,
@@ -3232,8 +3232,8 @@
    "district": "Lahaul and Spiti",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 32.58,
-   "lng": 77.03,
+   "lat": 32.5792,
+   "lng": 77.0256,
    "why": "Monastery above Keylong",
    "tier": "gem",
    "n": 164,
@@ -3248,8 +3248,8 @@
    "district": "Kullu",
    "category": "Village",
    "g": "hills",
-   "lat": 32.01,
-   "lng": 77.44,
+   "lat": 31.9953,
+   "lng": 77.4397,
    "why": "Forest hamlets on the walk to Kheerganga",
    "tier": "gem",
    "n": 165,
@@ -3296,8 +3296,8 @@
    "district": "Kullu",
    "category": "Snow point",
    "g": "hills",
-   "lat": 32.33,
-   "lng": 77.2,
+   "lat": 32.323,
+   "lng": 77.201,
    "why": "Snow point on the Rohtang road",
    "tier": "gem",
    "n": 168,
@@ -3388,8 +3388,8 @@
    "district": "Mandi",
    "category": "Lake",
    "g": "water",
-   "lat": 31.67,
-   "lng": 77.06,
+   "lat": 31.6714,
+   "lng": 77.0669,
    "why": "Beas reservoir on the Kullu road",
    "tier": "gem",
    "n": 173,
@@ -3420,8 +3420,8 @@
    "district": "Mandi",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 31.97,
-   "lng": 76.8,
+   "lat": 31.9894,
+   "lng": 76.8074,
    "why": "1932 hydro station with a haulage line to Barot",
    "tier": "gem",
    "n": 175,
@@ -3436,8 +3436,8 @@
    "district": "Kangra",
    "category": "Viewpoint",
    "g": "hills",
-   "lat": 32.25,
-   "lng": 76.3,
+   "lat": 32.2501,
+   "lng": 76.3052,
    "why": "Village viewpoint facing the Dhauladhar",
    "tier": "gem",
    "n": 176,
@@ -3500,8 +3500,8 @@
    "district": "Kangra",
    "category": "Institute",
    "g": "buddhist",
-   "lat": 32.218,
-   "lng": 76.315,
+   "lat": 32.2263,
+   "lng": 76.3254,
    "why": "Great library of Tibetan manuscripts",
    "tier": "gem",
    "n": 180,
@@ -3538,8 +3538,8 @@
    "district": "Kangra",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 31.98,
-   "lng": 76.15,
+   "lat": 32,
+   "lng": 76.16,
    "why": "Birthplace of the Guler school of painting",
    "tier": "gem",
    "n": 182,
@@ -3554,8 +3554,8 @@
    "district": "Kangra",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.1,
-   "lng": 75.84,
+   "lat": 32.117,
+   "lng": 75.638,
    "why": "Temple with a twin-stone Shivling at Indora",
    "tier": "gem",
    "n": 183,
@@ -3634,8 +3634,8 @@
    "district": "Chamba",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.64,
-   "lng": 76.03,
+   "lat": 32.631,
+   "lng": 76.007,
    "why": "Popular goddess temple above the Chamera lake",
    "tier": "gem",
    "n": 188,
@@ -3666,8 +3666,8 @@
    "district": "Chamba",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 32.43,
-   "lng": 76.7,
+   "lat": 32.5986,
+   "lng": 76.8853,
    "why": "High sanctuary of ibex and snow leopard near Bharmour",
    "tier": "gem",
    "n": 190,
@@ -3682,8 +3682,8 @@
    "district": "Sirmaur",
    "category": "Fort",
    "g": "heritage",
-   "lat": 30.65,
-   "lng": 77.29,
+   "lat": 30.593,
+   "lng": 77.331,
    "why": "Gurkha-era hill fort above Nahan",
    "tier": "gem",
    "n": 191,
@@ -3768,8 +3768,8 @@
    "district": "Solan",
    "category": "Cantonment",
    "g": "heritage",
-   "lat": 31.0,
-   "lng": 76.98,
+   "lat": 30.97,
+   "lng": 76.99,
    "why": "Old cantonment with a Gurkha fort",
    "tier": "gem",
    "n": 196,
@@ -3800,8 +3800,8 @@
    "district": "Bilaspur",
    "category": "Engineering",
    "g": "water",
-   "lat": 31.41,
-   "lng": 76.43,
+   "lat": 31.4108,
+   "lng": 76.4333,
    "why": "One of the world's highest gravity dams",
    "tier": "top",
    "n": 198,
@@ -3881,8 +3881,8 @@
    "district": "Hamirpur",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.7,
-   "lng": 76.5,
+   "lat": 31.641,
+   "lng": 76.578,
    "why": "Old Shiva temple near Hamirpur, crowded during the Shravan fair",
    "tier": "gem",
    "months": [
@@ -3897,8 +3897,8 @@
    "district": "Kinnaur",
    "category": "Peak",
    "g": "hills",
-   "lat": 31.534,
-   "lng": 78.402,
+   "lat": 31.5206,
+   "lng": 78.3636,
    "why": "Peak whose 79-ft rock pinnacle is circled on a sacred parikrama; seen from Kalpa",
    "tier": "top",
    "months": [
@@ -3918,8 +3918,8 @@
    "district": "Kinnaur",
    "category": "Peak",
    "g": "hills",
-   "lat": 31.894,
-   "lng": 78.737,
+   "lat": 31.884,
+   "lng": 78.7314,
    "why": "Himachal's highest peak, on the Tibet border above Nako",
    "tier": "gem",
    "months": [
@@ -3939,8 +3939,8 @@
    "district": "Kullu",
    "category": "Peak",
    "g": "hills",
-   "lat": 32.265,
-   "lng": 77.29,
+   "lat": 32.213,
+   "lng": 77.3961,
    "why": "One of the highest Kullu peaks, seen from the Hampta and Bhrigu trails",
    "tier": "gem",
    "months": [
@@ -3960,8 +3960,8 @@
    "district": "Kullu",
    "category": "Peak",
    "g": "hills",
-   "lat": 32.205,
-   "lng": 77.388,
+   "lat": 32.1975,
+   "lng": 77.3825,
    "why": "Snow dome above the Jagatsukh valley; base camp at Chandratal (Kullu)",
    "tier": "gem",
    "months": [
@@ -4002,8 +4002,8 @@
    "district": "Lahaul and Spiti",
    "category": "Peak",
    "g": "hills",
-   "lat": 32.556,
-   "lng": 77.399,
+   "lat": 32.5453,
+   "lng": 77.4117,
    "why": "Highest of the Lahaul peaks above Keylong",
    "tier": "gem",
    "months": [
@@ -4045,8 +4045,8 @@
    "district": "Kullu",
    "category": "Pass",
    "g": "hills",
-   "lat": 31.92,
-   "lng": 77.83,
+   "lat": 31.8437,
+   "lng": 77.8421,
    "why": "Glacier crossing from the green Parvati valley into cold-desert Spiti",
    "tier": "top",
    "months": [
@@ -4067,8 +4067,8 @@
    "district": "Kinnaur",
    "category": "Pass",
    "g": "hills",
-   "lat": 31.82,
-   "lng": 77.96,
+   "lat": 31.787,
+   "lng": 77.996,
    "why": "Crossing from the forests of Kinnaur to the bare Pin valley",
    "tier": "top",
    "months": [
@@ -4111,8 +4111,8 @@
    "district": "Shimla",
    "category": "Pass",
    "g": "hills",
-   "lat": 31.4,
-   "lng": 78.2,
+   "lat": 31.3447,
+   "lng": 78.1644,
    "why": "Trek of waterfalls, hanging villages and snow fields from Dhaula to Sangla",
    "tier": "top",
    "months": [
@@ -4199,8 +4199,8 @@
    "district": "Kangra",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.23,
-   "lng": 76.85,
+   "lat": 32.2256,
+   "lng": 76.7786,
    "why": "Pass from Billing over the Dhauladhar into Bara Bhangal",
    "tier": "gem",
    "months": [
@@ -4243,8 +4243,8 @@
    "district": "Kangra",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 32.3,
-   "lng": 76.4,
+   "lat": 32.2875,
+   "lng": 76.3906,
    "why": "Climb above Indrahar Pass on the Dhauladhar crest",
    "tier": "gem",
    "months": [
@@ -4331,8 +4331,8 @@
    "district": "Kullu",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.02,
-   "lng": 77.38,
+   "lat": 32.07,
+   "lng": 77.3885,
    "why": "Classic snow pass above the Parvati valley, slid down on the descent",
    "tier": "top",
    "months": [
@@ -4462,8 +4462,8 @@
    "district": "Lahaul and Spiti",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 32.2,
-   "lng": 78.15,
+   "lat": 32.3691,
+   "lng": 78.0934,
    "why": "One of India's highest trekking summits, above Kibber",
    "tier": "gem",
    "months": [
@@ -4484,8 +4484,8 @@
    "district": "Lahaul and Spiti",
    "category": "Hike",
    "g": "hills",
-   "lat": 32.09,
-   "lng": 78.22,
+   "lat": 32.0897,
+   "lng": 78.2281,
    "why": "Lake above Dhankar's cliff-top monastery",
    "tier": "gem",
    "months": [
@@ -4640,8 +4640,8 @@
    "district": "Lahaul and Spiti",
    "category": "Peak",
    "g": "hills",
-   "lat": 31.96,
-   "lng": 78.33,
+   "lat": 31.9533,
+   "lng": 78.3667,
    "why": "Snow peak above Mane village in Spiti",
    "tier": "gem",
    "months": [
@@ -4705,8 +4705,8 @@
    "district": "Lahaul and Spiti",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 32.22,
-   "lng": 78.0,
+   "lat": 32.31,
+   "lng": 78.15,
    "why": "Spiti's 'blue moon in the sky' peak, climbed from Kaza",
    "tier": "gem",
    "months": [
@@ -4837,8 +4837,8 @@
    "district": "Lahaul and Spiti",
    "category": "Peak",
    "g": "hills",
-   "lat": 32.2,
-   "lng": 77.7,
+   "lat": 32.1856,
+   "lng": 77.6744,
    "why": "One of the longest glaciers of the Himalaya, below the Kunzum range",
    "tier": "gem",
    "months": [
@@ -5482,6 +5482,1030 @@
     6
    ],
    "time": "1 hr"
+  },
+  {
+   "n": 284,
+   "name": "Manleshwar Temple, Balag",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.0335,
+   "lng": 77.3721,
+   "why": "Stone temple of the 10th–11th century",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 285,
+   "name": "Champavati Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5561,
+   "lng": 76.125,
+   "why": "Stone spire temple named after the princess Champavati",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 286,
+   "name": "Hari Rai Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5558,
+   "lng": 76.1232,
+   "why": "An 11th-century temple with a noted bronze of Vishnu Vaikuntha",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 287,
+   "name": "Sun Temple, Nirath",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.3703,
+   "lng": 77.5425,
+   "why": "Rare Himalayan sun temple of the 12th century, rebuilt in the 16th",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 288,
+   "name": "Barsela Memorial Stones, Mandi",
+   "district": "Mandi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.7043,
+   "lng": 76.9342,
+   "why": "Carved memorial stones of Mandi's kings and the queens who died with them",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 289,
+   "name": "Ashapuri Temple",
+   "district": "Kangra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.9725,
+   "lng": 76.5767,
+   "why": "A 17th-century hilltop goddess temple above the Beas",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 290,
+   "name": "Narmadeshwar Temple, Sujanpur Tira",
+   "district": "Hamirpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.8372,
+   "lng": 76.5046,
+   "why": "A 19th-century temple with Kangra-style murals, built by Sansar Chand's queen",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 291,
+   "name": "Khaniara Rock Inscription",
+   "district": "Kangra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 32.208,
+   "lng": 76.3477,
+   "why": "Boulders inscribed in Brahmi and Kharoshthi in the 1st–2nd century",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 292,
+   "name": "Shakti Devi Temple, Chhatrari",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.4471,
+   "lng": 76.3753,
+   "why": "Hill-style temple with a 7th-century brass Shakti by the master Gugga",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 293,
+   "name": "Ambika Temple, Nirmand",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.4249,
+   "lng": 77.5717,
+   "why": "Goddess temple with roots in the 7th century",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 294,
+   "name": "Parashurama Temple, Nirmand",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.4256,
+   "lng": 77.5732,
+   "why": "Wooden temple-palace linked to Parashurama and a 12-yearly Bhunda rite",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 295,
+   "name": "Shiva Temple, Mangarh",
+   "district": "Sirmaur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.7521,
+   "lng": 77.2586,
+   "why": "A 9th-century Shiva temple with Buddhist additions",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 296,
+   "name": "Gauri Shankar Temple, Naggar",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.1131,
+   "lng": 77.1642,
+   "why": "Carved stone temple of the 9th–10th century below the castle",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 297,
+   "name": "Gauri Shankar Temple, Dasal",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.1414,
+   "lng": 77.1788,
+   "why": "A 9th-century Shiva temple above the Beas",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 298,
+   "name": "Pohlani Mata Temple",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5202,
+   "lng": 76.033,
+   "why": "Hill temple 8 km from Dalhousie facing the Pir Panjal range",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 299,
+   "name": "Chandra–Bhaga Confluence, Tandi",
+   "district": "Lahaul and Spiti",
+   "category": "River",
+   "g": "water",
+   "lat": 32.5508,
+   "lng": 76.9759,
+   "why": "Tandi, where the Chandra and Bhaga meet to form the Chenab",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 300,
+   "name": "Gurdwara Paddal Sahib, Mandi",
+   "district": "Mandi",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.7027,
+   "lng": 76.9413,
+   "why": "Gurdwara marking Guru Gobind Singh's stay in Mandi",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 301,
+   "name": "Tripura Sundari Temple, Naggar",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.1122,
+   "lng": 77.1662,
+   "why": "Three-tiered wooden pagoda temple",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 302,
+   "name": "Gaden Choeling Nunnery",
+   "district": "Kangra",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.236,
+   "lng": 76.326,
+   "why": "Home of nuns who fled Nechung Ri nunnery in Tibet during the Cultural Revolution",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 303,
+   "name": "Lord Elgin's Tomb",
+   "district": "Kangra",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 32.2428,
+   "lng": 76.3189,
+   "why": "Tomb of the viceroy Lord Elgin, who died here in 1863, at St John's church",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 304,
+   "name": "Sherab Ling Monastery",
+   "district": "Kangra",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.0307,
+   "lng": 76.4122,
+   "why": "Large monastery in pine woods near Bir, seat of the Tai Situ Rinpoche",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 305,
+   "name": "Taragarh Palace",
+   "district": "Kangra",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 32.0638,
+   "lng": 76.6176,
+   "why": "Former summer house of the Bahawalpur rulers, now a heritage hotel near Palampur",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 306,
+   "name": "Tushita Meditation Centre",
+   "district": "Kangra",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.2386,
+   "lng": 76.3239,
+   "why": "Centre in the woods above McLeod Ganj that runs introductory courses in Tibetan Buddhism",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 307,
+   "name": "Dashair Lake",
+   "district": "Kullu",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.375,
+   "lng": 77.224,
+   "why": "Alpine lake at about 4,270 m near Rohtang Pass, also called Sarkund",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 308,
+   "name": "Rehala Falls",
+   "district": "Kullu",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 32.336,
+   "lng": 77.218,
+   "why": "Cascade among birch and deodar, 16 km up the road from Manali towards Rohtang",
+   "tier": "top",
+   "months": [
+    3,
+    11
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 309,
+   "name": "Victoria Bridge, Mandi",
+   "district": "Mandi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.7128,
+   "lng": 76.9303,
+   "why": "Suspension bridge of 1877 linking Mandi with Purani Mandi, modelled on Chelsea Bridge",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 310,
+   "name": "Nechung Monastery, Dharamshala",
+   "district": "Kangra",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.2255,
+   "lng": 76.3248,
+   "why": "Seat of the Nechung oracle, next to the Tibetan library",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 311,
+   "name": "Bijat Maharaj Temple, Sarahan",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.9039,
+   "lng": 77.5141,
+   "why": "Twin wooden towers of the god Bijat, facing Churdhar",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 312,
+   "name": "Daranghati Sanctuary",
+   "district": "Shimla",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 31.3917,
+   "lng": 77.803,
+   "why": "Undisturbed forest near Rampur with monal, tragopan, koklass and kalij pheasants",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 313,
+   "name": "Maa Bhangayani Temple, Haripurdhar",
+   "district": "Sirmaur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.765,
+   "lng": 77.525,
+   "why": "Ridge-top temple to Sirmaur's most revered goddess, linked to Shirgul Maharaj",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 314,
+   "name": "Submerged Temples of Old Bilaspur",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.3299,
+   "lng": 76.7562,
+   "why": "Old Bilaspur temples that surface when the lake level falls",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 315,
+   "name": "Pho Gompa Cave, Tabo",
+   "district": "Lahaul and Spiti",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 32.0964,
+   "lng": 78.3822,
+   "why": "Cave shrine across the road from Tabo monastery, with old murals",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 316,
+   "name": "Katoch Palace, Sujanpur Tira",
+   "district": "Hamirpur",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 31.8289,
+   "lng": 76.5121,
+   "why": "Palace and audience hall of the Katoch kings of Kangra on the hill",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 317,
+   "name": "Kotla Fort",
+   "district": "Kangra",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 32.236,
+   "lng": 76.0455,
+   "why": "Guler kings' hill fort above the Pathankot–Mandi road",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 318,
+   "name": "Padmasambhava Statue, Rewalsar",
+   "district": "Mandi",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 31.6333,
+   "lng": 76.8307,
+   "why": "Giant statue of Guru Padmasambhava above Rewalsar lake",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 319,
+   "name": "Ardhanarishvara Temple, Mandi",
+   "district": "Mandi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.7127,
+   "lng": 76.93,
+   "why": "Stone temple to the half-male, half-female form of Shiva",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 320,
+   "name": "Bajreshwari Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5613,
+   "lng": 76.1308,
+   "why": "Shikhara temple to the goddess at the top of Chamba town",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 321,
+   "name": "Jibhi Waterfall",
+   "district": "Kullu",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 31.5798,
+   "lng": 77.3581,
+   "why": "Short forest walk to a waterfall near Jibhi village",
+   "tier": "top",
+   "months": [
+    3,
+    11
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 322,
+   "name": "Shangchul Mahadev Temple",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.7592,
+   "lng": 77.3814,
+   "why": "Wooden tower temple on the edge of the Shangarh meadow",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 323,
+   "name": "Siddhnath Temple, Baijnath",
+   "district": "Kangra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.0504,
+   "lng": 76.6434,
+   "why": "A 13th-century Shiva temple near the main Baijnath temple",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 324,
+   "name": "Bansi Gopal Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5581,
+   "lng": 76.1259,
+   "why": "A 16th-century Krishna temple",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 325,
+   "name": "Sita Ram Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.5558,
+   "lng": 76.1261,
+   "why": "A 17th-century temple built by the nurse of a Chamba king",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 326,
+   "name": "Pathiyar Rock Inscription",
+   "district": "Kangra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 32.1381,
+   "lng": 76.409,
+   "why": "Brahmi and Kharoshthi inscription of the 3rd–2nd century BCE",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 327,
+   "name": "Chandi Devi Temple & Baoli, Nirmand",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.4259,
+   "lng": 77.5758,
+   "why": "Kali temple beside an old stone spring house",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 328,
+   "name": "Shiva Temple, Jagatsukh",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.1983,
+   "lng": 77.2027,
+   "why": "Small stone temple of the 8th–9th century in an old Kullu capital",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 329,
+   "name": "Chaturbhuj Temple, Naggar",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.112,
+   "lng": 77.1652,
+   "why": "Small 9th-century Vishnu temple",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 330,
+   "name": "Dakshineshwar Temple, Nirmand",
+   "district": "Kullu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.4242,
+   "lng": 77.5724,
+   "why": "Shiva temple of the 9th–10th century",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 331,
+   "name": "Koldam Dam",
+   "district": "Bilaspur",
+   "category": "Dam",
+   "g": "water",
+   "lat": 31.3831,
+   "lng": 76.8711,
+   "why": "Rock-fill dam on the Sutlej off the Chandigarh–Manali highway near Barmana",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 332,
+   "name": "Gamgul Siyabehi Wildlife Sanctuary",
+   "district": "Chamba",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 32.847,
+   "lng": 76.068,
+   "why": "High forest on the Jammu border, the only Himachal sanctuary with records of the Kashmir stag",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 333,
+   "name": "Mahakali Lake",
+   "district": "Chamba",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.8725,
+   "lng": 76.3339,
+   "why": "Lake at about 4,080 m, frozen from November to April",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "2 days"
+  },
+  {
+   "n": 334,
+   "name": "Sarotha Nala Rock Reliefs",
+   "district": "Chamba",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 32.5607,
+   "lng": 76.1333,
+   "why": "Reliefs of Rama, Sita and Hanuman cut on a hillside boulder",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 335,
+   "name": "Kanawar Wildlife Sanctuary",
+   "district": "Kullu",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 31.9523,
+   "lng": 77.3116,
+   "why": "Deodar and fir forest above Kasol, walked along the Grahan stream",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 336,
+   "name": "Parvati Parbat",
+   "district": "Kullu",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 32.0901,
+   "lng": 77.7326,
+   "why": "A 6,633 m peak at the head of the Parvati valley",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 337,
+   "name": "Chhota Shigri Glacier",
+   "district": "Lahaul and Spiti",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 32.25,
+   "lng": 77.5167,
+   "why": "Well-studied glacier on the north side of the Pir Panjal, east of Rohtang",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "2 days"
+  },
+  {
+   "n": 338,
+   "name": "Shilla (mountain)",
+   "district": "Lahaul and Spiti",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 32.4075,
+   "lng": 78.2029,
+   "why": "A 6,132 m peak above the Spiti valley",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 339,
+   "name": "Takling La",
+   "district": "Lahaul and Spiti",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 32.5033,
+   "lng": 77.9836,
+   "why": "High pass (18,290 ft) on the old trade route from Spiti to Ladakh, beside Parang La",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "7–10 days"
+  },
+  {
+   "n": 340,
+   "name": "Maa Simsa Temple",
+   "district": "Mandi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.902,
+   "lng": 76.698,
+   "why": "Temple to Sharada Devi at Simsa village near Joginder Nagar",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 341,
+   "name": "Machhial Lake",
+   "district": "Mandi",
+   "category": "Lake",
+   "g": "water",
+   "lat": 31.9381,
+   "lng": 76.797,
+   "why": "Low-altitude lake in the hills of Mandi district",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 342,
+   "name": "Talra Wildlife Sanctuary",
+   "district": "Shimla",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 31.017,
+   "lng": 77.779,
+   "why": "A 40 sq km deodar forest, protected since 1962",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 343,
+   "name": "Majthal Sanctuary",
+   "district": "Solan",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 31.3092,
+   "lng": 76.9587,
+   "why": "Steep grassy slopes that hold cheer pheasant and goral",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 344,
+   "name": "Pangan Nyingmapa Monastery",
+   "district": "Kullu",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.1506,
+   "lng": 77.1611,
+   "why": "Tibetan Buddhist centre at Pangan, north of Kullu",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 345,
+   "name": "Bharwain",
+   "district": "Una",
+   "category": "Hill station",
+   "g": "hills",
+   "lat": 31.7982,
+   "lng": 76.1245,
+   "why": "Small hill station on the road to the Chintpurni temple",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 346,
+   "name": "Chaitru Stupa",
+   "district": "Kangra",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 32.1602,
+   "lng": 76.2884,
+   "why": "Earthen stupa mound known as Bhim Tila, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 347,
+   "name": "Lankra Veer Temple, Summerkot",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.2818,
+   "lng": 77.6977,
+   "why": "Tall wooden tower temple",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "45 min"
   }
  ],
  "festivals": [

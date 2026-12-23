@@ -86,8 +86,8 @@
    "district": "Aizawl",
    "category": "Church",
    "g": "heritage",
-   "lat": 23.68,
-   "lng": 92.75,
+   "lat": 23.7479,
+   "lng": 92.6884,
    "why": "Grand white church of the Kohhran Thianghlim",
    "tier": "top",
    "months": [
@@ -124,8 +124,8 @@
    "district": "Aizawl",
    "category": "Museum",
    "g": "culture",
-   "lat": 23.73,
-   "lng": 92.72,
+   "lat": 23.7381,
+   "lng": 92.7156,
    "why": "Mizo costumes, tools and history",
    "tier": "gem",
    "months": [
@@ -216,8 +216,8 @@
    "district": "Serchhip",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.2146,
-   "lng": 92.7073,
+   "lat": 23.2569,
+   "lng": 92.7625,
    "why": "Mizoram's tallest waterfall",
    "tier": "top",
    "months": [
@@ -240,8 +240,8 @@
    "district": "Serchhip",
    "category": "Village",
    "g": "culture",
-   "lat": 23.29,
-   "lng": 92.76,
+   "lat": 23.32,
+   "lng": 92.75,
    "why": "Weaving town of puan cloth and a golf course",
    "tier": "gem",
    "months": [
@@ -256,8 +256,8 @@
    "district": "Champhai",
    "category": "Town",
    "g": "hills",
-   "lat": 23.46,
-   "lng": 93.33,
+   "lat": 23.456,
+   "lng": 93.329,
    "why": "Rice bowl valley on the Myanmar border",
    "tier": "top",
    "months": [
@@ -295,8 +295,8 @@
    "district": "Champhai",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 23.7,
-   "lng": 93.2,
+   "lat": 23.8333,
+   "lng": 93.2167,
    "why": "Forested peak sanctuary",
    "tier": "gem",
    "months": [
@@ -343,8 +343,8 @@
    "district": "Lawngtlai",
    "category": "National park",
    "g": "hills",
-   "lat": 22.63,
-   "lng": 93.03,
+   "lat": 22.6315,
+   "lng": 93.0388,
    "why": "Mizoram's highest peak with rhododendrons",
    "tier": "icon",
    "months": [
@@ -432,7 +432,7 @@
    "category": "Town",
    "g": "hills",
    "lat": 22.88,
-   "lng": 92.74,
+   "lng": 92.73,
    "why": "Second town, perched on a ridge",
    "tier": "gem",
    "months": [
@@ -447,8 +447,8 @@
    "district": "Hnahthial",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 23.05,
-   "lng": 92.9,
+   "lat": 23.1233,
+   "lng": 92.9467,
    "why": "Sanctuary of a Mizo battle legend",
    "tier": "gem",
    "months": [
@@ -463,8 +463,8 @@
    "district": "Lunglei",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 23.15,
-   "lng": 92.65,
+   "lat": 23.3,
+   "lng": 92.55,
    "why": "Forest sanctuary",
    "tier": "gem",
    "months": [
@@ -527,8 +527,8 @@
    "district": "Aizawl",
    "category": "Engineering",
    "g": "culture",
-   "lat": 23.81,
-   "lng": 92.66,
+   "lat": 23.7989,
+   "lng": 92.6522,
    "why": "End of the new Bairabi–Sairang line that brought trains to Aizawl",
    "tier": "top",
    "months": [
@@ -573,8 +573,8 @@
    "district": "Aizawl",
    "category": "Village",
    "g": "hills",
-   "lat": 23.4,
-   "lng": 92.73,
+   "lat": 23.3978,
+   "lng": 92.75,
    "why": "Hill village of heritage stones",
    "tier": "gem",
    "months": [
@@ -618,11 +618,11 @@
   {
    "n": 31,
    "name": "Kawlkulh",
-   "district": "Champhai",
+   "district": "Khawzawl",
    "category": "Village",
    "g": "culture",
-   "lat": 23.3,
-   "lng": 93.2,
+   "lat": 23.6153,
+   "lng": 93.0839,
    "why": "Village with heritage terraces",
    "tier": "gem",
    "months": [
@@ -653,8 +653,8 @@
    "district": "Mamit",
    "category": "Cave",
    "g": "caves",
-   "lat": 23.8,
-   "lng": 92.5,
+   "lat": 23.773,
+   "lng": 92.266,
    "why": "Large natural cave in the west",
    "tier": "gem",
    "months": [
@@ -716,8 +716,8 @@
    "district": "Champhai",
    "category": "Town",
    "g": "culture",
-   "lat": 23.37,
-   "lng": 93.38,
+   "lat": 23.3652,
+   "lng": 93.3855,
    "why": "Border town at the Tiau river crossing to Myanmar, near Rih Dil lake",
    "tier": "gem",
    "n": 37,
@@ -829,6 +829,278 @@
     4
    ],
    "time": "30 min"
+  },
+  {
+   "n": 44,
+   "name": "Aizawl Zoological Park, Lungverh",
+   "district": "Aizawl",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 23.8,
+   "lng": 92.66,
+   "why": "State zoo outside Aizawl with animals of the Mizo hills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 45,
+   "name": "KV Paradise, Durtlang",
+   "district": "Aizawl",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 23.783,
+   "lng": 92.732,
+   "why": "Marble mausoleum near Aizawl that a husband built in memory of his wife",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 46,
+   "name": "Khuangchera Puk, Ailawng",
+   "district": "Mamit",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 23.7,
+   "lng": 92.605,
+   "why": "Cave near Reiek named after the warrior Khuangchera, 30 km west of Aizawl",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 47,
+   "name": "Mangkhaia Lung, Champhai",
+   "district": "Champhai",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 23.463,
+   "lng": 93.327,
+   "why": "Large memorial stone to the Ralte chief Mangkhaia, from about 1700",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 48,
+   "name": "Sibuta Lung, Tachhip",
+   "district": "Aizawl",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 23.565,
+   "lng": 92.735,
+   "why": "Memorial stone of the chief Sibuta, known through Mizo legend",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 49,
+   "name": "Zokhua Cultural Village, Falkawn",
+   "district": "Aizawl",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 23.625,
+   "lng": 92.722,
+   "why": "Model of an old Mizo village set up in 1992, 18 km south of Aizawl",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 50,
+   "name": "Bairabi",
+   "district": "Kolasib",
+   "category": "Town",
+   "g": "culture",
+   "lat": 24.236,
+   "lng": 92.521,
+   "why": "Town on the Tlawng that had Mizoram's only railway station until the Sairang line",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 51,
+   "name": "Biate",
+   "district": "Khawzawl",
+   "category": "Town",
+   "g": "hills",
+   "lat": 23.268,
+   "lng": 93.098,
+   "why": "Hill town in the east named after the Biate people",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 52,
+   "name": "Chawngtlai",
+   "district": "Khawzawl",
+   "category": "Village",
+   "g": "culture",
+   "lat": 23.448,
+   "lng": 93.209,
+   "why": "Old Mizo village in Khawzawl district, on the state's list of tourist places",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 53,
+   "name": "Farkawn",
+   "district": "Champhai",
+   "category": "Village",
+   "g": "hills",
+   "lat": 23.067,
+   "lng": 93.3,
+   "why": "Village near the Myanmar border, close to Lamsial Puk",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 54,
+   "name": "Lung Milem, Suangpuilawn",
+   "district": "Saitual",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 23.95,
+   "lng": 93.03,
+   "why": "Carved memorial stone at Suangpuilawn in Saitual district",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 55,
+   "name": "Tlabung",
+   "district": "Lunglei",
+   "category": "Town",
+   "g": "culture",
+   "lat": 22.912,
+   "lng": 92.498,
+   "why": "Old river port on the Karnaphuli, the British way into the Lushai Hills",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 56,
+   "name": "Tuirial Dam",
+   "district": "Aizawl",
+   "category": "Dam",
+   "g": "water",
+   "lat": 24.3565,
+   "lng": 92.886,
+   "why": "Earthfill dam with a long reservoir near Kolasib",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 57,
+   "name": "Pualreng Wildlife Sanctuary",
+   "district": "Kolasib",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.136,
+   "lng": 92.838,
+   "why": "A 50 sq km evergreen forest sanctuary, notified in 2004",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 58,
+   "name": "Mount Mawma",
+   "district": "Saiha",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 22.2964,
+   "lng": 93.1336,
+   "why": "Highest mountain of the Mara hills at 6,725 ft",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 59,
+   "name": "Tawi Wildlife Sanctuary",
+   "district": "Serchhip",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 23.5376,
+   "lng": 92.9485,
+   "why": "One of Mizoram's first sanctuaries, in the hills east of Aizawl",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 60,
+   "name": "Dilpui Park, Thenzawl",
+   "district": "Serchhip",
+   "category": "Park",
+   "g": "culture",
+   "lat": 23.2989,
+   "lng": 92.7834,
+   "why": "Pond and picnic park at Thenzawl",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

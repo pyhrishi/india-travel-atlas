@@ -80,8 +80,8 @@
    "district": "Chandigarh",
    "category": "Lake",
    "g": "water",
-   "lat": 30.742,
-   "lng": 76.818,
+   "lat": 30.7333,
+   "lng": 76.8167,
    "why": "Lake promenade below the Shivaliks",
    "tier": "icon",
    "months": [
@@ -128,8 +128,8 @@
    "district": "Chandigarh",
    "category": "Museum",
    "g": "culture",
-   "lat": 30.742,
-   "lng": 76.792,
+   "lat": 30.7302,
+   "lng": 76.7995,
    "why": "Story of the city's planning",
    "tier": "gem",
    "months": [
@@ -208,8 +208,8 @@
    "district": "Chandigarh",
    "category": "Garden",
    "g": "culture",
-   "lat": 30.73,
-   "lng": 76.79,
+   "lat": 30.7144,
+   "lng": 76.7717,
    "why": "Quiet city gardens",
    "tier": "gem",
    "months": [
@@ -321,6 +321,166 @@
     3
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 19,
+   "name": "IAF Heritage Museum",
+   "district": "Chandigarh",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.75,
+   "lng": 76.7833,
+   "why": "India's first air force heritage centre, opened in 2023, with aircraft and simulators",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 20,
+   "name": "Bougainvillea Garden, Sector 3",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.753,
+   "lng": 76.797,
+   "why": "Garden of bougainvillea bowers and arches near the Capitol Complex",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 21,
+   "name": "Butterfly Park, Sector 26",
+   "district": "Chandigarh",
+   "category": "Park",
+   "g": "culture",
+   "lat": 30.722,
+   "lng": 76.813,
+   "why": "Park planted with nectar plants to draw butterflies",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 22,
+   "name": "Garden of Fragrance, Sector 36",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.733,
+   "lng": 76.751,
+   "why": "Small park planted with jasmine, damask rose and other scented plants",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 23,
+   "name": "International Dolls Museum, Sector 23",
+   "district": "Chandigarh",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.741,
+   "lng": 76.764,
+   "why": "Museum opened in 1985 with dolls from about 25 countries",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 24,
+   "name": "Natural History Museum, Sector 10",
+   "district": "Chandigarh",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.75,
+   "lng": 76.788,
+   "why": "Museum on evolution, dinosaurs and embroidered natural history next to the art gallery",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 25,
+   "name": "Topiary Park, Sector 35",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.724,
+   "lng": 76.757,
+   "why": "Park with hedges trimmed into animals and other shapes",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 26,
+   "name": "Garden of Palms, Sector 42",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.7255,
+   "lng": 76.7343,
+   "why": "Theme garden in Sector 42 with 21 kinds of palm",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 27,
+   "name": "Garden of Springs, Sector 53",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.723,
+   "lng": 76.736,
+   "why": "Sector 53 garden opened in 2015",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 28,
+   "name": "Tagore Theatre",
+   "district": "Chandigarh",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 30.7331,
+   "lng": 76.7894,
+   "why": "Sector 18 theatre designed by Aditya Prakash of Le Corbusier's project team",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
   }
  ],
  "festivals": [

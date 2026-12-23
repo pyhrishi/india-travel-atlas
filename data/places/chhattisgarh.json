@@ -158,8 +158,8 @@
    "district": "Bastar",
    "category": "Waterfall",
    "g": "water",
-   "lat": 19.21,
-   "lng": 81.75,
+   "lat": 19.1652,
+   "lng": 81.6634,
    "why": "Waterfall plunging into a forested gorge near Chitrakote",
    "tier": "gem",
    "months": [
@@ -174,8 +174,8 @@
    "district": "Bastar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 19.2,
-   "lng": 81.77,
+   "lat": 19.1997,
+   "lng": 81.7403,
    "why": "11th-century Vishnu temple near the Indravati",
    "tier": "gem",
    "months": [
@@ -308,8 +308,8 @@
    "district": "Bastar",
    "category": "Caves",
    "g": "caves",
-   "lat": 18.8667,
-   "lng": 81.9333,
+   "lat": 18.8717,
+   "lng": 81.935,
    "why": "Long limestone cave with stalactites and blind cave fish",
    "tier": "top",
    "months": [
@@ -386,8 +386,8 @@
    "district": "Dantewada",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.8983,
-   "lng": 81.3507,
+   "lat": 18.8966,
+   "lng": 81.345,
    "why": "Shakti Peetha of Bastar's guardian goddess at a river confluence",
    "tier": "top",
    "months": [
@@ -504,7 +504,7 @@
    "district": "Dhamtari",
    "category": "Lake",
    "g": "water",
-   "lat": 20.63,
+   "lat": 20.6267,
    "lng": 81.56,
    "why": "Big Mahanadi reservoir with a beach, water sports and island stays",
    "tier": "top",
@@ -580,8 +580,8 @@
    "district": "Raipur",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.04,
-   "lng": 81.82,
+   "lat": 21.0369,
+   "lng": 81.9214,
    "why": "Birthplace of the Vaishnav saint Vallabhacharya",
    "tier": "gem",
    "months": [
@@ -596,8 +596,8 @@
    "district": "Raipur",
    "category": "Museum",
    "g": "culture",
-   "lat": 21.248,
-   "lng": 81.639,
+   "lat": 21.243,
+   "lng": 81.645,
    "why": "One of India's oldest museums, with Sirpur bronzes and tribal art",
    "tier": "gem",
    "months": [
@@ -612,8 +612,8 @@
    "district": "Raipur",
    "category": "Lake",
    "g": "water",
-   "lat": 21.24,
-   "lng": 81.64,
+   "lat": 21.232,
+   "lng": 81.633,
    "why": "City lake with a giant Vivekananda statue on an island",
    "tier": "gem",
    "months": [
@@ -628,8 +628,8 @@
    "district": "Raipur",
    "category": "Museum",
    "g": "culture",
-   "lat": 21.16,
-   "lng": 81.79,
+   "lat": 21.134,
+   "lng": 81.759,
    "why": "Open-air museum of Chhattisgarh's tribal life and art in Nava Raipur",
    "tier": "top",
    "months": [
@@ -644,8 +644,8 @@
    "district": "Raipur",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 21.15,
-   "lng": 81.81,
+   "lat": 21.0985,
+   "lng": 81.7778,
    "why": "Large safari park in Nava Raipur",
    "tier": "gem",
    "months": [
@@ -708,8 +708,8 @@
    "district": "Balodabazar-Bhatapara",
    "category": "Spiritual",
    "g": "temple",
-   "lat": 21.6,
-   "lng": 82.5,
+   "lat": 21.6116,
+   "lng": 82.5587,
    "why": "Birthplace of Guru Ghasidas, with the Jaitkham tower, taller than the Qutub Minar",
    "tier": "top",
    "months": [
@@ -724,8 +724,8 @@
    "district": "Kabirdham",
    "category": "Temple",
    "g": "temple",
-   "lat": 22.115,
-   "lng": 81.152,
+   "lat": 22.116,
+   "lng": 81.148,
    "why": "11th-century carved temple called the 'Khajuraho of Chhattisgarh'",
    "tier": "icon",
    "months": [
@@ -772,8 +772,8 @@
    "district": "Rajnandgaon",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.19,
-   "lng": 80.76,
+   "lat": 21.1794,
+   "lng": 80.7525,
    "why": "Hilltop goddess temple at Dongargarh, reached by steps or ropeway",
    "tier": "top",
    "months": [
@@ -788,8 +788,8 @@
    "district": "Rajnandgaon",
    "category": "Buddhist site",
    "g": "buddhist",
-   "lat": 21.195,
-   "lng": 80.77,
+   "lat": 21.1725,
+   "lng": 80.7633,
    "why": "Hill at Dongargarh with a large Buddha statue",
    "tier": "gem",
    "months": [
@@ -804,8 +804,8 @@
    "district": "Durg",
    "category": "Garden",
    "g": "hills",
-   "lat": 21.2,
-   "lng": 81.39,
+   "lat": 21.1714,
+   "lng": 81.3531,
    "why": "Garden and zoo in Bhilai marking Indo-Soviet friendship",
    "tier": "gem",
    "months": [
@@ -850,8 +850,8 @@
    "district": "Bilaspur",
    "category": "Temple",
    "g": "temple",
-   "lat": 22.286,
-   "lng": 82.168,
+   "lat": 22.2884,
+   "lng": 82.1599,
    "why": "Ancient Shakti temple at the old Kalachuri capital",
    "tier": "top",
    "months": [
@@ -866,8 +866,8 @@
    "district": "Bilaspur",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 22.08,
-   "lng": 82.11,
+   "lat": 22.112,
+   "lng": 82.062,
    "why": "Zoo and garden on the edge of Bilaspur",
    "tier": "gem",
    "months": [
@@ -882,8 +882,8 @@
    "district": "Bilaspur",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 21.95,
-   "lng": 82.03,
+   "lat": 21.9067,
+   "lng": 82.0258,
    "why": "Ruined 6th-century temples with the enigmatic Rudra Shiva sculpture",
    "tier": "top",
    "months": [
@@ -930,8 +930,8 @@
    "district": "Janjgir-Champa",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.74,
-   "lng": 82.58,
+   "lat": 21.75,
+   "lng": 82.57,
    "why": "Ancient Laxmaneshwar temple, whose lingam is said to have a hundred thousand holes",
    "tier": "gem",
    "months": [
@@ -994,8 +994,8 @@
    "district": "Korba",
    "category": "Fort",
    "g": "heritage",
-   "lat": 22.68,
-   "lng": 82.25,
+   "lat": 22.5103,
+   "lng": 82.2714,
    "why": "Hill fort and goddess temple in the Maikal hills",
    "tier": "gem",
    "months": [
@@ -1032,8 +1032,8 @@
    "district": "Surguja",
    "category": "Hill station",
    "g": "hills",
-   "lat": 22.81,
-   "lng": 83.32,
+   "lat": 22.837,
+   "lng": 83.315,
    "why": "Plateau of Tibetan settlements and monasteries, the 'Shimla of Chhattisgarh'",
    "tier": "top",
    "months": [
@@ -1112,8 +1112,8 @@
    "district": "Manendragarh-Chirmiri-Bharatpur",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.19,
-   "lng": 82.36,
+   "lat": 23.3332,
+   "lng": 82.3214,
    "why": "Falls on the Hasdeo river near Manendragarh",
    "tier": "gem",
    "months": [
@@ -1341,8 +1341,8 @@
    "district": "Dhamtari",
    "category": "Lake",
    "g": "water",
-   "lat": 20.4973,
-   "lng": 81.6964,
+   "lat": 20.5381,
+   "lng": 81.6617,
    "why": "Century-old siphon dam in forested hills",
    "tier": "gem",
    "n": 70,
@@ -1485,8 +1485,8 @@
    "district": "Raipur",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.24,
-   "lng": 81.63,
+   "lat": 21.2317,
+   "lng": 81.6286,
    "why": "Old goddess temple of the Kalchuri era",
    "tier": "gem",
    "n": 79,
@@ -1549,8 +1549,8 @@
    "district": "Durg",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.15,
-   "lng": 81.25,
+   "lat": 21.252,
+   "lng": 81.224,
    "why": "Jain pilgrimage complex on the Shivnath",
    "tier": "gem",
    "n": 83,
@@ -1565,8 +1565,8 @@
    "district": "Durg",
    "category": "Temple",
    "g": "temple",
-   "lat": 21.24,
-   "lng": 81.48,
+   "lat": 21.2186,
+   "lng": 81.4786,
    "why": "Carved 13th-century temple with a stepped tank",
    "tier": "gem",
    "n": 84,
@@ -1581,8 +1581,8 @@
    "district": "Balod",
    "category": "Lake",
    "g": "water",
-   "lat": 20.66,
-   "lng": 81.23,
+   "lat": 20.703,
+   "lng": 81.218,
    "why": "Large reservoir for sunsets and picnics",
    "tier": "gem",
    "n": 85,
@@ -1597,8 +1597,8 @@
    "district": "Balod",
    "category": "Temple",
    "g": "temple",
-   "lat": 20.62,
-   "lng": 81.24,
+   "lat": 20.7654,
+   "lng": 81.1488,
    "why": "Unique temple honouring a faithful dog",
    "tier": "gem",
    "n": 86,
@@ -1709,8 +1709,8 @@
    "district": "Bilaspur",
    "category": "Dargah",
    "g": "temple",
-   "lat": 22.25,
-   "lng": 82.0,
+   "lat": 22.154,
+   "lng": 82.379,
    "why": "Popular Sufi dargah near Bilaspur",
    "tier": "gem",
    "n": 93,
@@ -1853,8 +1853,8 @@
    "district": "Sarangarh-Bilaigarh",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 21.4446,
-   "lng": 83.0671,
+   "lat": 21.5,
+   "lng": 83.1333,
    "why": "Sal forest sanctuary of bears and deer",
    "tier": "gem",
    "n": 102,
@@ -2109,8 +2109,8 @@
    "district": "Dantewada",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.93,
-   "lng": 81.32,
+   "lat": 18.966,
+   "lng": 81.389,
    "why": "Small 11th-century Nagavanshi temple near Dantewada",
    "tier": "gem",
    "n": 118,
@@ -2439,6 +2439,902 @@
    "lat": 21.9514,
    "lng": 83.0255,
    "why": "Eight-armed goddess temple at Adbhar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 138,
+   "name": "Damakheda (Kabir Dharm Nagar)",
+   "district": "Balodabazar-Bhatapara",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 21.7,
+   "lng": 81.75,
+   "why": "Seat of the Dharamdasi branch of the Kabir Panth, a pilgrimage centre for its followers",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 139,
+   "name": "Mahishasur Mardini Temple, Chaiturgarh",
+   "district": "Korba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5104,
+   "lng": 82.2714,
+   "why": "An 11th-century goddess temple on the hill fort",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 140,
+   "name": "Narayanpur Mahadev Temple",
+   "district": "Balodabazar-Bhatapara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.5761,
+   "lng": 82.3704,
+   "why": "An 11th-century temple with a monastery above the Mahanadi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 141,
+   "name": "Deokirari Shiva Temple",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9259,
+   "lng": 82.0856,
+   "why": "An 11th-century Shiva temple of the Kalachuri period",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 142,
+   "name": "Twin Ganesha, Barsur",
+   "district": "Dantewada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1341,
+   "lng": 81.3737,
+   "why": "Two huge Ganesha images carved from single rocks, one over 2 m high",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 143,
+   "name": "Sita Devi Temple, Deorbija",
+   "district": "Bemetara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.6698,
+   "lng": 81.4083,
+   "why": "A 12th-century temple of red sandstone",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 144,
+   "name": "Phanikeshwar Mahadev Temple, Fingeshwar",
+   "district": "Gariaband",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.9711,
+   "lng": 82.0417,
+   "why": "A 13th–14th century Shiva temple with carved outer walls",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 145,
+   "name": "Jagannath Temple, Khallari",
+   "district": "Mahasamund",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.0945,
+   "lng": 82.2856,
+   "why": "A temple of the 14th–15th century said to have been paid for by a cobbler",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 146,
+   "name": "Kanthi Deul, Ratanpur",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.2892,
+   "lng": 82.16,
+   "why": "A 15th-century red stone monument beside the Mahamaya temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 147,
+   "name": "Lakshmaneshwar Temple, Kharod",
+   "district": "Janjgir-Champa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.7462,
+   "lng": 82.5753,
+   "why": "A 6th-century Shiva temple known for a linga with many holes",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 148,
+   "name": "Shabari Temple, Kharod",
+   "district": "Janjgir-Champa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.7406,
+   "lng": 82.5781,
+   "why": "An 8th-century brick temple to the goddess Shabari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 149,
+   "name": "Pujaripali Temple",
+   "district": "Sarangarh-Bilaigarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.645,
+   "lng": 83.3503,
+   "why": "Shiva temple of the 8th–10th century at Pujaripali",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 150,
+   "name": "Samat Sarna, Dipadih",
+   "district": "Balrampur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.3026,
+   "lng": 83.7246,
+   "why": "Temple ruins and sculpture shed of the 8th to 13th century",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 151,
+   "name": "Chitavari Devi Temple, Dhobni",
+   "district": "Balodabazar-Bhatapara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.6968,
+   "lng": 81.7522,
+   "why": "Star-plan temple of the 8th–9th century",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 152,
+   "name": "Kuleshwar Mahadev Temple, Rajim",
+   "district": "Dhamtari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.962,
+   "lng": 81.8716,
+   "why": "Shiva temple on an island where three rivers meet at Rajim",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 153,
+   "name": "Gamawada Memorial Pillars",
+   "district": "Dantewada",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.8118,
+   "lng": 81.3104,
+   "why": "Field of tall memorial stones, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 154,
+   "name": "Dhamdha Fort & Mahamaya Temple",
+   "district": "Durg",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 21.4579,
+   "lng": 81.3278,
+   "why": "Remains of a fort with its goddess temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 155,
+   "name": "Mahadev Temple, Tuman",
+   "district": "Korba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.575,
+   "lng": 82.4223,
+   "why": "Kalachuri temples at the dynasty's first capital in Chhattisgarh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 156,
+   "name": "Shiva Temple, Ganiyari",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.1924,
+   "lng": 82.0437,
+   "why": "Kalachuri Shiva temple of about 1100 CE",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "Garh Dhanora",
+   "district": "Kondagaon",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.0721,
+   "lng": 81.555,
+   "why": "Brick temple mounds of the 5th–6th century Nala period",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 158,
+   "name": "Hasdeo Bango Dam",
+   "district": "Korba",
+   "category": "Dam",
+   "g": "water",
+   "lat": 22.605,
+   "lng": 82.598,
+   "why": "The longest and widest dam in Chhattisgarh, built across the Hasdeo in 1961–62",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 159,
+   "name": "Marine Gondwana Fossil Park, Manendragarh",
+   "district": "Manendragarh-Chirmiri-Bharatpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.2065,
+   "lng": 82.2201,
+   "why": "Permian marine fossils in the rock, listed as a National Geological Monument",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Barfani Dham",
+   "district": "Rajnandgaon",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.0928,
+   "lng": 81.0061,
+   "why": "Temple with a giant Shiva linga on its roof and a large Nandi in front",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 161,
+   "name": "Kapileshwar Temples & Baori, Balod",
+   "district": "Balod",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.7375,
+   "lng": 81.2108,
+   "why": "Seven temples with a stepped tank in Balod",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 162,
+   "name": "Shiva Temple, Bastar Village",
+   "district": "Bastar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.2123,
+   "lng": 81.9328,
+   "why": "A 12th-century Shiva temple in the old capital village of Bastar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 163,
+   "name": "Satmahala Temples, Kalcha",
+   "district": "Surguja",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0187,
+   "lng": 82.9243,
+   "why": "Group of temples from the 8th to 12th century",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 164,
+   "name": "Karneshwar Temples, Sihawa",
+   "district": "Dhamtari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.3155,
+   "lng": 81.9275,
+   "why": "Group of five 12th-century temples near the source of the Mahanadi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 165,
+   "name": "Pataleshwar Temple, Malhar",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.8953,
+   "lng": 82.2797,
+   "why": "Kalachuri-period temple at Malhar with a sunken sanctum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 166,
+   "name": "Shiva Temple, Gandai",
+   "district": "Khairagarh-Chhuikhadan-Gandai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.665,
+   "lng": 81.1066,
+   "why": "Kawardha-period Shiva temple with carved walls, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Battisa Temple, Barsur",
+   "district": "Dantewada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1349,
+   "lng": 81.3821,
+   "why": "Twin Shiva shrines that share a hall of 32 pillars",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 168,
+   "name": "Ganga Maiya Temple, Jhalmala",
+   "district": "Balod",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.727,
+   "lng": 81.232,
+   "why": "Durga shrine near Balod that draws large Navratri gatherings twice a year",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 169,
+   "name": "Kaleshwarnath Temple, Pithampur",
+   "district": "Janjgir-Champa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.986,
+   "lng": 82.666,
+   "why": "Shiva temple 9 km from Champa, on the bank of the Hasdeo",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 170,
+   "name": "Sarvamangla Temple, Korba",
+   "district": "Korba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.338,
+   "lng": 82.705,
+   "why": "Durga temple founded by the family of Korba's former zamindars",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 171,
+   "name": "Dodrepal Temple",
+   "district": "Bastar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.9907,
+   "lng": 81.784,
+   "why": "An 11th-century temple group near Tirathgarh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 172,
+   "name": "Cherka Deur, Deogarh",
+   "district": "Surguja",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0193,
+   "lng": 82.944,
+   "why": "Ruins of a 12th–13th century goddess temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 173,
+   "name": "Brick Temple, Nawagaon",
+   "district": "Raipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.2218,
+   "lng": 81.8121,
+   "why": "Brick temple of the 12th–13th century",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 174,
+   "name": "Shiva Temple, Gumadpal",
+   "district": "Bastar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.8961,
+   "lng": 81.771,
+   "why": "A small stone temple of the 13th–14th century",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 175,
+   "name": "Shiva Temples, Harratoli",
+   "district": "Balrampur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.3232,
+   "lng": 83.6097,
+   "why": "Remains of a group of 8th–9th century temples",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 176,
+   "name": "Rani Talab Temple, Dipadih",
+   "district": "Balrampur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.3046,
+   "lng": 83.7246,
+   "why": "Ruins of a 9th-century temple beside Rani Talab",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 177,
+   "name": "Semarsot Wildlife Sanctuary",
+   "district": "Balrampur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 23.548,
+   "lng": 83.5283,
+   "why": "Forest sanctuary in Balrampur district in the state's north",
+   "tier": "gem",
+   "months": [
+    11,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 178,
+   "name": "Bhairamgarh Wildlife Sanctuary",
+   "district": "Bijapur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 19.0991,
+   "lng": 80.9394,
+   "why": "Wildlife sanctuary in the forests of Bijapur, southern Bastar",
+   "tier": "gem",
+   "months": [
+    11,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 179,
+   "name": "Pamed Wildlife Sanctuary",
+   "district": "Bijapur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 18.3171,
+   "lng": 80.841,
+   "why": "Forest sanctuary in Bijapur near the Telangana border",
+   "tier": "gem",
+   "months": [
+    11,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 180,
+   "name": "Sondur Dam",
+   "district": "Dhamtari",
+   "category": "Dam",
+   "g": "water",
+   "lat": 20.2275,
+   "lng": 82.1033,
+   "why": "Dam of 1988 on the Sondur River in the Sihawa hills",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 181,
+   "name": "Dudhawa Dam",
+   "district": "Kanker",
+   "category": "Dam",
+   "g": "water",
+   "lat": 20.3078,
+   "lng": 81.7717,
+   "why": "Mahanadi dam built between 1953 and 1964, 29 km from Kanker",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 182,
+   "name": "Chhindari Dam",
+   "district": "Khairagarh-Chhuikhadan-Gandai",
+   "category": "Dam",
+   "g": "water",
+   "lat": 21.53,
+   "lng": 80.98,
+   "why": "The district's largest dam, on the Pipariya River 8 km west of Chhuikhadan",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 183,
+   "name": "Khudia Dam",
+   "district": "Mungeli",
+   "category": "Dam",
+   "g": "water",
+   "lat": 22.387,
+   "lng": 81.601,
+   "why": "Irrigation reservoir in Lormi block, 45 km from Mungeli town",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 184,
+   "name": "Ghadi Chowk, Raipur",
+   "district": "Raipur",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 21.2448,
+   "lng": 81.6428,
+   "why": "Clock tower of 1995 at the centre of Raipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 185,
+   "name": "Gudhiyari Temple, Kesharpal",
+   "district": "Bastar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.3874,
+   "lng": 81.902,
+   "why": "Ruins of a 13th-century temple group",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 186,
+   "name": "Ghatiyari Temple Ruins",
+   "district": "Khairagarh-Chhuikhadan-Gandai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.6782,
+   "lng": 81.0596,
+   "why": "Ruins of an 11th-century group of five temples",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 187,
+   "name": "Gadiya Shiva Temple",
+   "district": "Bastar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1306,
+   "lng": 81.7419,
+   "why": "Ruins of a stone temple in the Bastar countryside",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 188,
+   "name": "Kasigarh Fort",
+   "district": "Sakti",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 21.8525,
+   "lng": 82.7852,
+   "why": "Remains of an old fort, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 189,
+   "name": "Kotgarh Fort, Akaltara",
+   "district": "Janjgir-Champa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 22.0503,
+   "lng": 82.4344,
+   "why": "Earthen fort with a broad moat, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Kotmi Fort",
+   "district": "Janjgir-Champa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 22.0286,
+   "lng": 82.3425,
+   "why": "Remains of an old mud fort, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 191,
+   "name": "Budheshwar & Chaturbhuji Temples, Dhamdha",
+   "district": "Durg",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.4574,
+   "lng": 81.33,
+   "why": "Kalachuri-period temples of about the 14th century",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 192,
+   "name": "St Joseph's Cathedral, Raipur",
+   "district": "Raipur",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 21.2342,
+   "lng": 81.6428,
+   "why": "Cathedral of the Catholic archdiocese of Raipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 193,
+   "name": "Ghughusraja Temple",
+   "district": "Bemetara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.5684,
+   "lng": 81.3173,
+   "why": "State-protected medieval temple",
    "tier": "gem",
    "months": [
     10,

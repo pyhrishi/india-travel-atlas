@@ -158,8 +158,8 @@
    "district": "North Goa",
    "category": "Fort",
    "g": "heritage",
-   "lat": 15.7186,
-   "lng": 73.6896,
+   "lat": 15.7306,
+   "lng": 73.682,
    "why": "17th-century fort across the river at Goa's northern tip, now a heritage hotel",
    "tier": "gem",
    "months": [
@@ -174,8 +174,8 @@
    "district": "North Goa",
    "category": "Beach",
    "g": "coast",
-   "lat": 15.714,
-   "lng": 73.694,
+   "lat": 15.709,
+   "lng": 73.693,
    "why": "Quiet casuarina-lined beach at the far north of Goa",
    "tier": "gem",
    "months": [
@@ -313,8 +313,8 @@
    "district": "North Goa",
    "category": "Beach",
    "g": "coast",
-   "lat": 15.6,
-   "lng": 73.733,
+   "lat": 15.598,
+   "lng": 73.7448,
    "why": "Red-cliffed beach below Chapora Fort",
    "tier": "top",
    "months": [
@@ -483,8 +483,8 @@
    "district": "North Goa",
    "category": "Fort",
    "g": "heritage",
-   "lat": 15.492,
-   "lng": 73.773,
+   "lat": 15.488,
+   "lng": 73.763,
    "why": "17th-century Portuguese fort and lighthouse on the Mandovi's mouth",
    "tier": "icon",
    "months": [
@@ -547,8 +547,8 @@
    "district": "North Goa",
    "category": "Lake",
    "g": "water",
-   "lat": 15.58,
-   "lng": 73.94,
+   "lat": 15.5756,
+   "lng": 73.9394,
    "why": "Hill-ringed lake for boating and walks",
    "tier": "gem",
    "months": [
@@ -563,8 +563,8 @@
    "district": "North Goa",
    "category": "Temple",
    "g": "temple",
-   "lat": 15.59,
-   "lng": 73.9,
+   "lat": 15.554,
+   "lng": 73.937,
    "why": "Temple rebuilt by Shivaji after Portuguese destruction",
    "tier": "gem",
    "months": [
@@ -617,8 +617,8 @@
    "district": "North Goa",
    "category": "Hills",
    "g": "hills",
-   "lat": 15.64,
-   "lng": 74.1,
+   "lat": 15.6504,
+   "lng": 74.1243,
    "why": "Misty Western Ghats pass on the Goa–Karnataka border",
    "tier": "top",
    "months": [
@@ -639,8 +639,8 @@
    "district": "North Goa",
    "category": "Temple",
    "g": "temple",
-   "lat": 15.55,
-   "lng": 74.17,
+   "lat": 15.5695,
+   "lng": 74.1627,
    "why": "One of India's rare temples to Brahma, in a Sattari village",
    "tier": "gem",
    "months": [
@@ -725,8 +725,8 @@
    "district": "North Goa",
    "category": "Viewpoint",
    "g": "coast",
-   "lat": 15.456,
-   "lng": 73.804,
+   "lat": 15.4506,
+   "lng": 73.8033,
    "why": "Headland jetty with views across the Zuari and Mormugao harbour",
    "tier": "gem",
    "months": [
@@ -741,8 +741,8 @@
    "district": "North Goa",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 15.515,
-   "lng": 73.87,
+   "lat": 15.5146,
+   "lng": 73.8575,
    "why": "Mangrove sanctuary on Chorao island, explored by canoe",
    "tier": "top",
    "months": [
@@ -993,8 +993,8 @@
    "district": "North Goa",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 15.43,
-   "lng": 74.1,
+   "lat": 15.4397,
+   "lng": 74.1059,
    "why": "Goa's smallest sanctuary, with a zoo and forest trails",
    "tier": "gem",
    "months": [
@@ -1025,8 +1025,8 @@
    "district": "Kushavati",
    "category": "National park",
    "g": "wildlife",
-   "lat": 15.35,
-   "lng": 74.25,
+   "lat": 15.3736,
+   "lng": 74.2586,
    "why": "Goa's largest protected forest, around Mollem",
    "tier": "top",
    "months": [
@@ -1149,8 +1149,8 @@
    "district": "Kushavati",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 14.97,
-   "lng": 74.19,
+   "lat": 14.976,
+   "lng": 74.206,
    "why": "Forest sanctuary with treetop watchtowers",
    "tier": "gem",
    "months": [
@@ -1190,8 +1190,8 @@
    "district": "South Goa",
    "category": "Museum",
    "g": "culture",
-   "lat": 15.38,
-   "lng": 73.84,
+   "lat": 15.3747,
+   "lng": 73.8385,
    "why": "Navy aircraft and history on the Bogmalo road",
    "tier": "top",
    "months": [
@@ -1279,8 +1279,8 @@
    "district": "South Goa",
    "category": "Museum",
    "g": "culture",
-   "lat": 15.26,
-   "lng": 73.94,
+   "lat": 15.2649,
+   "lng": 73.9415,
    "why": "Museum of Goan farm tools, crafts and rural life",
    "tier": "gem",
    "months": [
@@ -1317,8 +1317,8 @@
    "district": "South Goa",
    "category": "Beach",
    "g": "coast",
-   "lat": 15.17,
-   "lng": 73.942,
+   "lat": 15.174,
+   "lng": 73.945,
    "why": "Beaches where the Sal river meets the sea",
    "tier": "gem",
    "months": [
@@ -1333,8 +1333,8 @@
    "district": "Kushavati",
    "category": "Village",
    "g": "coast",
-   "lat": 15.1326,
-   "lng": 73.9689,
+   "lat": 15.1448,
+   "lng": 73.9582,
    "why": "Fishing village on the Sal river mouth, known for its seafood",
    "tier": "gem",
    "months": [
@@ -1712,8 +1712,8 @@
    "district": "North Goa",
    "category": "Museum",
    "g": "culture",
-   "lat": 15.53,
-   "lng": 73.81,
+   "lat": 15.5255,
+   "lng": 73.7953,
    "why": "Contemporary art museum at Pilerne",
    "tier": "top",
    "n": 83,
@@ -1728,8 +1728,8 @@
    "district": "North Goa",
    "category": "Museum",
    "g": "culture",
-   "lat": 15.495,
-   "lng": 73.83,
+   "lat": 15.4959,
+   "lng": 73.8336,
    "why": "Sculpture, coins and Goan history in Panaji",
    "tier": "gem",
    "n": 84,
@@ -1744,8 +1744,8 @@
    "district": "North Goa",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 15.499,
-   "lng": 73.827,
+   "lat": 15.5008,
+   "lng": 73.8299,
    "why": "Panaji's oldest building, once the old Secretariat, on the Mandovi",
    "tier": "gem",
    "n": 85,
@@ -1760,8 +1760,8 @@
    "district": "North Goa",
    "category": "Culture",
    "g": "culture",
-   "lat": 15.49,
-   "lng": 73.82,
+   "lat": 15.4943,
+   "lng": 73.8177,
    "why": "Charles Correa's riverside arts centre at Campal",
    "tier": "gem",
    "n": 86,
@@ -1840,8 +1840,8 @@
    "district": "North Goa",
    "category": "Church",
    "g": "heritage",
-   "lat": 15.48,
-   "lng": 73.92,
+   "lat": 15.4781,
+   "lng": 73.8914,
    "why": "Grand baroque church in a quiet village",
    "tier": "gem",
    "n": 91,
@@ -1872,8 +1872,8 @@
    "district": "North Goa",
    "category": "Spice farm",
    "g": "culture",
-   "lat": 15.46,
-   "lng": 74.07,
+   "lat": 15.48,
+   "lng": 74.02,
    "why": "Old family spice plantation with farm lunches",
    "tier": "gem",
    "n": 93,
@@ -1920,8 +1920,8 @@
    "district": "North Goa",
    "category": "Temple",
    "g": "temple",
-   "lat": 15.43,
-   "lng": 73.95,
+   "lat": 15.4188,
+   "lng": 73.9435,
    "why": "Riverside temple of the goddess Navdurga",
    "tier": "gem",
    "n": 96,
@@ -2089,8 +2089,8 @@
    "district": "South Goa",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 15.3,
-   "lng": 74.0,
+   "lat": 15.31,
+   "lng": 74.0014,
    "why": "Fortified 16th-century seminary with a museum",
    "tier": "top",
    "n": 106,
@@ -2153,8 +2153,8 @@
    "district": "Kushavati",
    "category": "Village",
    "g": "water",
-   "lat": 15.2,
-   "lng": 74.14,
+   "lat": 15.15,
+   "lng": 74.1833,
    "why": "Submerged village that reappears in summer",
    "tier": "gem",
    "n": 110,
@@ -2169,8 +2169,8 @@
    "district": "Kushavati",
    "category": "Lake",
    "g": "water",
-   "lat": 15.21,
-   "lng": 74.19,
+   "lat": 15.2131,
+   "lng": 74.1789,
    "why": "Reservoir with a famous circular spillway",
    "tier": "top",
    "n": 111,
@@ -2314,8 +2314,8 @@
    "district": "Sattari",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 15.63,
-   "lng": 74.11,
+   "lat": 15.5226,
+   "lng": 74.2784,
    "why": "Goa's highest peak, on the Karnataka border",
    "tier": "gem",
    "months": [
@@ -2804,6 +2804,854 @@
    "lat": 15.548,
    "lng": 73.879,
    "why": "1569 church of Chorão island",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 149,
+   "name": "Convent of St Monica",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5013,
+   "lng": 73.9075,
+   "why": "17th-century convent on Old Goa's Holy Hill, now home to the Museum of Christian Art",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 150,
+   "name": "Kamakshi Temple, Shiroda",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.3209,
+   "lng": 74.0348,
+   "why": "Hindu temple to Kamakshi, moved here from Raia in Portuguese times",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 151,
+   "name": "Kazur Rock Carvings",
+   "district": "Kushavati",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.0784,
+   "lng": 74.1613,
+   "why": "Prehistoric engravings on a granite boulder by a stream in the Quepem forest",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 152,
+   "name": "Khandepar Caves",
+   "district": "North Goa",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 15.4291,
+   "lng": 74.0498,
+   "why": "Four laterite rock-cut cells near the Khandepar river, protected by the state",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 153,
+   "name": "Marmagoa Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.4117,
+   "lng": 73.7941,
+   "why": "Remains of the 17th-century Portuguese fort above Marmagoa harbour",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 154,
+   "name": "Lairai Devi Temple, Shirgao",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.6047,
+   "lng": 73.8997,
+   "why": "Temple known for its spring zatra, when devotees walk through fire",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 155,
+   "name": "Alorna Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.7002,
+   "lng": 73.9054,
+   "why": "A 17th-century fort of the Bhonsles of Sawantwadi, by the Chapora River in Pernem",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 156,
+   "name": "Raneache Zuem",
+   "district": "North Goa",
+   "category": "Island",
+   "g": "water",
+   "lat": 15.6725,
+   "lng": 73.8536,
+   "why": "Small inhabited island in the Chapora River at Revora, reached by a footbridge",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "St Jerome Church, Mapusa",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5896,
+   "lng": 73.8183,
+   "why": "Mapusa's parish church, also known as the Milagres Church",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 158,
+   "name": "Sunaparanta, Goa Centre for the Arts",
+   "district": "North Goa",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 15.4939,
+   "lng": 73.8275,
+   "why": "Arts centre in an Altinho house, with exhibitions, talks and a café",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 159,
+   "name": "Arossim Beach",
+   "district": "South Goa",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 15.328,
+   "lng": 73.8956,
+   "why": "Long white-sand beach between Velsao and Utorda",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 160,
+   "name": "Chandor Fort Excavations",
+   "district": "South Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.2581,
+   "lng": 74.0549,
+   "why": "Excavated remains of Chandrapur, capital of the Kadambas before Goa Velha",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 161,
+   "name": "Chapel of St Sebastian, Fontainhas",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.4962,
+   "lng": 73.8307,
+   "why": "Fontainhas chapel holding the crucifix that once hung in the Inquisition's palace",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 162,
+   "name": "Church of St Francis, Colvale",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.6492,
+   "lng": 73.8306,
+   "why": "Church of St Francis of Assisi overlooking the Chapora River",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 163,
+   "name": "Church of the Saviour, Loutolim",
+   "district": "South Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.3407,
+   "lng": 73.9842,
+   "why": "Large Portuguese-period parish church on Loutolim's village square",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 164,
+   "name": "Mahadev Temple, Kurdi",
+   "district": "Kushavati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.2066,
+   "lng": 74.176,
+   "why": "Stone temple of the Kadamba period moved here from a valley now under Salaulim lake",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 165,
+   "name": "Aquem Caves, Margao",
+   "district": "South Goa",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 15.2725,
+   "lng": 73.9707,
+   "why": "Old rock-cut caves on the edge of Margao, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 166,
+   "name": "Brahmapuri (Gomanteshwar), Old Goa",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.4898,
+   "lng": 73.916,
+   "why": "Old Shiva temple and tank on the edge of Old Goa, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "British Cemetery, Dona Paula",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.4582,
+   "lng": 73.7977,
+   "why": "Walled graveyard from the British garrison's stay in Goa in the early 1800s",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 168,
+   "name": "Casa da Pólvora, Panelim",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.5028,
+   "lng": 73.9102,
+   "why": "Site of the Portuguese gunpowder house near Old Goa, on the Mandovi road",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 169,
+   "name": "Colvale Fort Remains",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.6349,
+   "lng": 73.8506,
+   "why": "Traces of the Portuguese fort at Colvale that covered the Chapora river crossing",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 170,
+   "name": "Gate of St Paul's College, Old Goa",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.4992,
+   "lng": 73.9183,
+   "why": "Arch left from the Jesuit college that housed Asia's first printing press in 1556",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 171,
+   "name": "Jain Basti Ruins, Bandivade",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.4058,
+   "lng": 73.9832,
+   "why": "Ruins of a medieval Jain temple near Ponda, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 172,
+   "name": "Lakshmi Narayan Temple, Kundaim",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.4492,
+   "lng": 73.9551,
+   "why": "Temple in Kundaim's Dasol ward to Mahalakshmi, once known as Adoskann, and Narayan",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 173,
+   "name": "Namazgah, Bicholim",
+   "district": "North Goa",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 15.5824,
+   "lng": 73.9461,
+   "why": "Mughal-era prayer wall on a Bicholim hill, linked to Aurangzeb's son Akbar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 174,
+   "name": "Narayandev Temple, Vichundre",
+   "district": "Kushavati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.1017,
+   "lng": 74.1933,
+   "why": "Ruined stone temple in the forest of Sanguem, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 175,
+   "name": "Naroa Caves",
+   "district": "North Goa",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 15.5553,
+   "lng": 73.9349,
+   "why": "Rock-cut caves near the Saptakoteshwar temple, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 176,
+   "name": "Rachol Fort Gate",
+   "district": "South Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.3085,
+   "lng": 74.0008,
+   "why": "Surviving gateway of the fort that once guarded the Zuari at Rachol",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 177,
+   "name": "Rudreshwar Temple, Harvalem",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.5487,
+   "lng": 74.0262,
+   "why": "Shiva temple beside Arvalem Falls at Sanquelim",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 178,
+   "name": "Shigao Cave",
+   "district": "Kushavati",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 15.3308,
+   "lng": 74.2009,
+   "why": "Rock-cut cave near Collem, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 179,
+   "name": "Sidhanath Cave, Surla",
+   "district": "North Goa",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 15.4996,
+   "lng": 74.0245,
+   "why": "Rock-cut cave shrine in Surla village, protected by the state",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 180,
+   "name": "St Anthony's Chapel, Goa Velha",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.4453,
+   "lng": 73.8915,
+   "why": "Chapel to St Anthony of Padua visited by people of several faiths",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 181,
+   "name": "St Cajetan Church, Assagao",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5975,
+   "lng": 73.7765,
+   "why": "Village church that began as a chapel in 1775",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 182,
+   "name": "Surla Mosque & Tank",
+   "district": "North Goa",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 15.4976,
+   "lng": 74.0185,
+   "why": "State-protected mosque site with its tank, in Surla village of Bicholim",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 183,
+   "name": "Betul Lighthouse",
+   "district": "South Goa",
+   "category": "Lighthouse",
+   "g": "coast",
+   "lat": 15.1449,
+   "lng": 73.9582,
+   "why": "Lighthouse on the headland above the mouth of the Sal",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 184,
+   "name": "Vimleshwar Temple, Rivona",
+   "district": "Kushavati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.165,
+   "lng": 74.107,
+   "why": "Shiva temple at Rivona with a self-formed linga",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 185,
+   "name": "Bambolim Beach",
+   "district": "North Goa",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 15.45,
+   "lng": 73.85,
+   "why": "Quiet bay between Dona Paula and Siridao, just outside Panaji",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 186,
+   "name": "Banastarim Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.4912,
+   "lng": 73.9566,
+   "why": "Ruins of a Portuguese fort guarding the Cumbarjua Canal at the edge of Old Goa",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 187,
+   "name": "Capela da Saúde, Chorão",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5491,
+   "lng": 73.8919,
+   "why": "Chapel of Our Lady of Health on Chorão island, first built in 1705",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 188,
+   "name": "Chapel of St Jerome, Chorão",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5274,
+   "lng": 73.8779,
+   "why": "Abandoned chapel of the former Chorão seminary, still standing",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 189,
+   "name": "Gate of Adil Shah's Palace, Old Goa",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.5055,
+   "lng": 73.9142,
+   "why": "Basalt gateway that is all that stands of Adil Shah's palace, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 190,
+   "name": "Madhav Govind Rameshwar Temple",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.3885,
+   "lng": 73.9645,
+   "why": "Shrine at Agapur with Vishnu as Madhav and Govind alongside Shiva as Rameshwar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Shantadurga Temple, Nanora",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.6344,
+   "lng": 73.925,
+   "why": "Temple of Shantadurga at Nanora village in Bicholim taluka",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 192,
+   "name": "Sharvani Devasthan",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.6383,
+   "lng": 73.9025,
+   "why": "Temple of Sharvani and Vetoba at Advalpal, near Bicholim",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 193,
+   "name": "St Clara's Church, Assonora",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.6185,
+   "lng": 73.8946,
+   "why": "Catholic church at Assonora in Bardez",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 194,
+   "name": "Tivim Fort Wall",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.6197,
+   "lng": 73.8297,
+   "why": "Remains of a Portuguese wall that ran from Tivim to Colvale, now mostly ruined",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 195,
+   "name": "Birla Radha Krishna Mandir",
+   "district": "South Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.3873,
+   "lng": 73.8739,
+   "why": "Radha Krishna temple of the Birla group, near Zuarinagar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 196,
+   "name": "D'Mello House",
+   "district": "South Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.3151,
+   "lng": 73.9959,
+   "why": "Deserted Portuguese-era mansion at Santimol, Raia, known for ghost stories",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 197,
+   "name": "St Francis Xavier Church, Velim",
+   "district": "South Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.1657,
+   "lng": 73.9741,
+   "why": "Catholic church in Velim, in the far south of Salcete",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 198,
+   "name": "House of Bull, Old Goa",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.5041,
+   "lng": 73.9139,
+   "why": "Old Goa building protected by the ASI",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 199,
+   "name": "Sanquelim Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.5641,
+   "lng": 74.01,
+   "why": "Fort by the Valvanti River in Sanquelim",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 200,
+   "name": "São Tomé Fort, Tivim",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.6325,
+   "lng": 73.8006,
+   "why": "Portuguese fort of the line that once closed off Bardez",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 201,
+   "name": "Church of St Peter, Bainguinim",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5004,
+   "lng": 73.8973,
+   "why": "State-protected church on the river road at Bainguinim",
    "tier": "gem",
    "months": [
     11,

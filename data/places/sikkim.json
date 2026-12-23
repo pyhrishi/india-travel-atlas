@@ -172,8 +172,8 @@
    "district": "Gangtok",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.315,
-   "lng": 88.607,
+   "lat": 27.326,
+   "lng": 88.6108,
    "why": "Stupa ringed by 108 prayer wheels",
    "tier": "gem",
    "months": [
@@ -236,8 +236,8 @@
    "district": "Gangtok",
    "category": "Waterfall",
    "g": "water",
-   "lat": 27.35,
-   "lng": 88.59,
+   "lat": 27.3508,
+   "lng": 88.6036,
    "why": "Falls and shamanic theme park",
    "tier": "gem",
    "months": [
@@ -343,8 +343,8 @@
    "district": "Pakyong",
    "category": "Road",
    "g": "hills",
-   "lat": 27.2935,
-   "lng": 88.855,
+   "lat": 27.3434,
+   "lng": 88.8407,
    "why": "Zigzag Silk Route road of Zuluk and Thambi",
    "tier": "icon",
    "months": [
@@ -374,8 +374,8 @@
    "district": "Pakyong",
    "category": "Village",
    "g": "hills",
-   "lat": 27.25,
-   "lng": 88.78,
+   "lat": 27.251,
+   "lng": 88.775,
    "why": "Village on the 32 hairpins of the Silk Route",
    "tier": "top",
    "months": [
@@ -390,8 +390,8 @@
    "district": "Pakyong",
    "category": "Valley",
    "g": "hills",
-   "lat": 27.2973,
-   "lng": 88.8269,
+   "lat": 27.3001,
+   "lng": 88.8201,
    "why": "High valley of yaks and snow",
    "tier": "top",
    "months": [
@@ -455,7 +455,7 @@
    "category": "Village",
    "g": "hills",
    "lat": 27.69,
-   "lng": 88.74,
+   "lng": 88.746,
    "why": "Mountain village of apple orchards. Roads reopened in 2026 after the 2023 flood; check permit and road status before going",
    "tier": "icon",
    "months": [
@@ -502,8 +502,8 @@
    "district": "Mangan",
    "category": "Village",
    "g": "hills",
-   "lat": 27.72,
-   "lng": 88.56,
+   "lat": 27.7167,
+   "lng": 88.5578,
    "why": "Base for Gurudongmar. Roads reopened in 2026 after the 2023 flood; check permit and road status before going",
    "tier": "top",
    "months": [
@@ -518,7 +518,7 @@
    "district": "Mangan",
    "category": "Lake",
    "g": "water",
-   "lat": 28.025,
+   "lat": 28.02,
    "lng": 88.71,
    "why": "Sacred lake at 17,800 ft near the China border. Roads reopened in 2026 after the 2023 flood; check permit and road status before going",
    "tier": "icon",
@@ -719,8 +719,8 @@
    "district": "Gyalshing",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.3,
-   "lng": 88.25,
+   "lat": 27.3044,
+   "lng": 88.2528,
    "why": "Monastery with a seven-tier wooden model of heaven",
    "tier": "top",
    "months": [
@@ -751,8 +751,8 @@
    "district": "Gyalshing",
    "category": "Monument",
    "g": "buddhist",
-   "lat": 27.29,
-   "lng": 88.24,
+   "lat": 27.2977,
+   "lng": 88.2199,
    "why": "Glass skywalk to a giant Avalokiteshvara",
    "tier": "top",
    "months": [
@@ -838,8 +838,8 @@
    "district": "Gyalshing",
    "category": "Village",
    "g": "heritage",
-   "lat": 27.37,
-   "lng": 88.22,
+   "lat": 27.3733,
+   "lng": 88.2208,
    "why": "First capital of Sikkim, trailhead for Goecha La",
    "tier": "top",
    "months": [
@@ -870,7 +870,7 @@
    "district": "Gyalshing",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.38,
+   "lat": 27.3668,
    "lng": 88.23,
    "why": "Sikkim's oldest monastery",
    "tier": "gem",
@@ -931,8 +931,8 @@
    "district": "Gyalshing",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.3106,
-   "lng": 88.257,
+   "lat": 27.3083,
+   "lng": 88.2981,
    "why": "Hilltop monastery of the Bumchu festival",
    "tier": "top",
    "months": [
@@ -947,8 +947,8 @@
    "district": "Gyalshing",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.31,
-   "lng": 88.24,
+   "lat": 27.2978,
+   "lng": 88.2217,
    "why": "Ridge monastery above Pelling",
    "tier": "gem",
    "months": [
@@ -960,11 +960,11 @@
   {
    "n": 47,
    "name": "Singshore Bridge",
-   "district": "Soreng",
+   "district": "Gyalshing",
    "category": "Engineering",
    "g": "water",
-   "lat": 27.24,
-   "lng": 88.17,
+   "lat": 27.2615,
+   "lng": 88.1117,
    "why": "One of Asia's highest suspension bridges",
    "tier": "top",
    "months": [
@@ -979,8 +979,8 @@
    "district": "Soreng",
    "category": "Village",
    "g": "hills",
-   "lat": 27.22,
-   "lng": 88.12,
+   "lat": 27.26,
+   "lng": 88.095,
    "why": "Border village near Nepal",
    "tier": "gem",
    "months": [
@@ -1027,8 +1027,8 @@
    "district": "Soreng",
    "category": "Village",
    "g": "culture",
-   "lat": 27.14,
-   "lng": 88.13,
+   "lat": 27.1428,
+   "lng": 88.1027,
    "why": "Sherpa village near Barsey",
    "tier": "gem",
    "months": [
@@ -1113,8 +1113,8 @@
    "district": "Namchi",
    "category": "Tea estate",
    "g": "hills",
-   "lat": 27.24,
-   "lng": 88.43,
+   "lat": 27.2367,
+   "lng": 88.4222,
    "why": "Sikkim's only tea estate",
    "tier": "top",
    "months": [
@@ -1129,8 +1129,8 @@
    "district": "Namchi",
    "category": "Town",
    "g": "buddhist",
-   "lat": 27.31,
-   "lng": 88.36,
+   "lat": 27.2925,
+   "lng": 88.3594,
    "why": "Town of Buddha Park",
    "tier": "top",
    "months": [
@@ -1145,8 +1145,8 @@
    "district": "Namchi",
    "category": "Monument",
    "g": "buddhist",
-   "lat": 27.3,
-   "lng": 88.36,
+   "lat": 27.3136,
+   "lng": 88.3636,
    "why": "130-ft Buddha statue",
    "tier": "top",
    "months": [
@@ -1247,8 +1247,8 @@
    "district": "Namchi",
    "category": "River",
    "g": "water",
-   "lat": 27.1,
-   "lng": 88.45,
+   "lat": 27.0906,
+   "lng": 88.4561,
    "why": "Teesta river rafting",
    "tier": "gem",
    "months": [
@@ -1279,8 +1279,8 @@
    "district": "Soreng",
    "category": "Village",
    "g": "buddhist",
-   "lat": 27.24,
-   "lng": 88.26,
+   "lat": 27.2422,
+   "lng": 88.2709,
    "why": "Village with a rare Adi Buddha statue",
    "tier": "gem",
    "months": [
@@ -1295,8 +1295,8 @@
    "district": "Soreng",
    "category": "Village",
    "g": "hills",
-   "lat": 27.23,
-   "lng": 88.26,
+   "lat": 27.2319,
+   "lng": 88.2516,
    "why": "Village with Kanchenjunga views",
    "tier": "gem",
    "months": [
@@ -1311,8 +1311,8 @@
    "district": "Gangtok",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 27.29,
-   "lng": 88.58,
+   "lat": 27.3308,
+   "lng": 88.5795,
    "why": "Large monastery used in films",
    "tier": "top",
    "months": [
@@ -1343,8 +1343,8 @@
    "district": "Gangtok",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 27.37,
-   "lng": 88.73,
+   "lat": 27.377,
+   "lng": 88.741,
    "why": "Alpine sanctuary on the Nathu La road",
    "tier": "gem",
    "months": [
@@ -1371,8 +1371,8 @@
    "district": "Gangtok",
    "category": "Garden",
    "g": "culture",
-   "lat": 27.2896,
-   "lng": 88.5866,
+   "lat": 27.277,
+   "lng": 88.595,
    "why": "Botanical garden",
    "tier": "gem",
    "months": [
@@ -1419,8 +1419,8 @@
    "district": "Mangan",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 27.78,
-   "lng": 88.72,
+   "lat": 27.8411,
+   "lng": 88.7392,
    "why": "24 species of rhododendron by Yumthang. Roads reopened in 2026 after the 2023 flood; check permit and road status before going",
    "tier": "top",
    "months": [
@@ -1499,8 +1499,8 @@
    "district": "Mangan",
    "category": "Peak",
    "g": "hills",
-   "lat": 27.709,
-   "lng": 88.369,
+   "lat": 27.7114,
+   "lng": 88.3178,
    "why": "Fluted ice peak often called one of the world's most beautiful",
    "tier": "gem",
    "months": [
@@ -1584,11 +1584,11 @@
   {
    "n": 82,
    "name": "Varsey Rhododendron Sanctuary",
-   "district": "Gyalshing",
+   "district": "Soreng",
    "category": "Hike",
    "g": "hills",
-   "lat": 27.24,
-   "lng": 88.11,
+   "lat": 27.1942,
+   "lng": 88.1183,
    "why": "4 km walk through rhododendrons in bloom to the Varsey hut",
    "tier": "top",
    "months": [
@@ -1653,8 +1653,8 @@
    "district": "Mangan",
    "category": "Peak",
    "g": "hills",
-   "lat": 27.95,
-   "lng": 88.82,
+   "lat": 27.9533,
+   "lng": 88.8425,
    "why": "Peak on the Sikkim–Tibet border near the Gurudongmar lake",
    "tier": "gem",
    "months": [
@@ -1718,8 +1718,8 @@
    "district": "Mangan",
    "category": "Peak",
    "g": "hills",
-   "lat": 27.96,
-   "lng": 88.7,
+   "lat": 27.9858,
+   "lng": 88.6547,
    "why": "Massif above Thangu and the Gurudongmar plateau",
    "tier": "gem",
    "months": [
@@ -2113,6 +2113,438 @@
     5
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 111,
+   "name": "Bakthang Falls",
+   "district": "Gangtok",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 27.349,
+   "lng": 88.618,
+   "why": "Roadside waterfall on the North Sikkim Highway just above Gangtok",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 112,
+   "name": "Darap",
+   "district": "Gyalshing",
+   "category": "Village",
+   "g": "culture",
+   "lat": 27.306,
+   "lng": 88.186,
+   "why": "Limboo village below Pelling with homestays and farm walks",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 113,
+   "name": "Himalayan Zoological Park, Gangtok",
+   "district": "Gangtok",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 27.3464,
+   "lng": 88.6236,
+   "why": "Large hillside zoo at Bulbuley with red pandas, snow leopards and Himalayan bears",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2–3 hrs"
+  },
+  {
+   "n": 114,
+   "name": "Jorethang",
+   "district": "Namchi",
+   "category": "Town",
+   "g": "culture",
+   "lat": 27.107,
+   "lng": 88.323,
+   "why": "South Sikkim's market town on the Rangeet, host of the Maghe Mela each January",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 115,
+   "name": "Lal Bazaar, Gangtok",
+   "district": "Gangtok",
+   "category": "Market",
+   "g": "culture",
+   "lat": 27.3283,
+   "lng": 88.6128,
+   "why": "Multi-storey produce market below MG Marg, busiest on Sundays",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 116,
+   "name": "Naga Falls",
+   "district": "Mangan",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 27.53,
+   "lng": 88.62,
+   "why": "Tiered waterfall crossing the Gangtok–Chungthang road beyond Mangan",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 117,
+   "name": "Ngor (Sakya) Monastery, Gangtok",
+   "district": "Gangtok",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.341,
+   "lng": 88.644,
+   "why": "The only Sakya monastery in Sikkim, founded in 1961 near Rongyek",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 118,
+   "name": "Hee Gyathang Monastery",
+   "district": "Mangan",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.476,
+   "lng": 88.501,
+   "why": "Upper Dzongu monastery built by the hermit Abi Putso Rangdrol in 1914",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 119,
+   "name": "Mamley Stromatolite Park",
+   "district": "Namchi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.15,
+   "lng": 88.35,
+   "why": "Rocks with stromatolites, fossil mats left by some of the earliest life on Earth",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 120,
+   "name": "Sinon Monastery",
+   "district": "Namchi",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.3422,
+   "lng": 88.2891,
+   "why": "Hilltop monastery of 1716, 10 km from Tashiding",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 121,
+   "name": "Chiwa Bhanjyang",
+   "district": "Soreng",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 27.2683,
+   "lng": 88.0306,
+   "why": "Border pass at 3,139 m between Uttarey and Nepal, on the Singalila ridge",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 122,
+   "name": "Gonjang Monastery",
+   "district": "Gangtok",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.369,
+   "lng": 88.6131,
+   "why": "Hillside monastery near Tashi Viewpoint, founded in 1981",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 123,
+   "name": "Shirdi Sai Temple, Assangthang",
+   "district": "Namchi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.14,
+   "lng": 88.33,
+   "why": "Hilltop Sai Baba temple near Namchi",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 124,
+   "name": "Tingvong",
+   "district": "Mangan",
+   "category": "Village",
+   "g": "culture",
+   "lat": 27.55,
+   "lng": 88.47,
+   "why": "Lepcha village in Upper Dzongu with homestays and cane bridges nearby",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 125,
+   "name": "Simik Monastery",
+   "district": "Gangtok",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.2871,
+   "lng": 88.4708,
+   "why": "Buddhist monastery in the hills above Singtam",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 126,
+   "name": "Bitang Tso",
+   "district": "Gangtok",
+   "category": "Lake",
+   "g": "water",
+   "lat": 27.3307,
+   "lng": 88.8457,
+   "why": "High glacial lake in East Sikkim; permits needed",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 127,
+   "name": "Narsing",
+   "district": "Namchi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 27.5137,
+   "lng": 88.2791,
+   "why": "A sharp snow peak seen from south and west Sikkim",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Expedition"
+  },
+  {
+   "n": 128,
+   "name": "Chomo Yummo",
+   "district": "Mangan",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 28.0336,
+   "lng": 88.5449,
+   "why": "A 6,829 m border peak; the name means \"goddess\" or \"lady\" in Tibetan",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 129,
+   "name": "Lingthem Monastery",
+   "district": "Mangan",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.522,
+   "lng": 88.501,
+   "why": "Monastery above Passingdang in the Lepcha reserve of Dzongu",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 130,
+   "name": "Teesta Khangtse Glacier",
+   "district": "Mangan",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 27.9676,
+   "lng": 88.8262,
+   "why": "Valley glacier that is the main source of the Teesta River",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 131,
+   "name": "Dalling Monastery",
+   "district": "Namchi",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.288,
+   "lng": 88.344,
+   "why": "Monastery built in 1840; the name means \"thunderbolt\"",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 132,
+   "name": "Agamlok Monastery",
+   "district": "Pakyong",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.2286,
+   "lng": 88.7286,
+   "why": "Small monastery in the hills of Pakyong district",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 133,
+   "name": "Aritar Dak Bungalow",
+   "district": "Pakyong",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.1854,
+   "lng": 88.6666,
+   "why": "British-era rest house by Lampokhari lake",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 134,
+   "name": "Rhenock Monastery",
+   "district": "Pakyong",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.1844,
+   "lng": 88.6771,
+   "why": "Buddhist monastery above the old trading town of Rhenock",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 135,
+   "name": "Sumin Reserve Forest",
+   "district": "Pakyong",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 27.2231,
+   "lng": 88.5272,
+   "why": "Forest on the slopes about 20 km from Rangpo",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 136,
+   "name": "British Cemetery, Aritar",
+   "district": "Pakyong",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.1822,
+   "lng": 88.6624,
+   "why": "Small colonial graveyard near Aritar lake",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 137,
+   "name": "Simvo",
+   "district": "Mangan",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 27.6786,
+   "lng": 88.2404,
+   "why": "A massif south of the Zemu glacier, next to Siniolchu",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Expedition"
   }
  ],
  "festivals": [

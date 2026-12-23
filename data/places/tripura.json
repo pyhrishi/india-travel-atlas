@@ -84,8 +84,8 @@
    "district": "Sepahijala",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 23.5,
-   "lng": 91.32,
+   "lat": 23.5067,
+   "lng": 91.3154,
    "why": "Lake palace in Rudrasagar, lit up at night",
    "tier": "icon",
    "months": [
@@ -145,8 +145,8 @@
    "district": "Sepahijala",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 23.67,
-   "lng": 91.32,
+   "lat": 23.6644,
+   "lng": 91.3117,
    "why": "Forest of spectacled monkeys and clouded leopard park",
    "tier": "top",
    "months": [
@@ -175,8 +175,8 @@
    "district": "North Tripura",
    "category": "Hill station",
    "g": "hills",
-   "lat": 23.95,
-   "lng": 92.27,
+   "lat": 23.9659,
+   "lng": 92.2773,
    "why": "Mizo villages of oranges and views into Bangladesh and Mizoram",
    "tier": "top",
    "months": [
@@ -213,8 +213,8 @@
    "district": "Gomati",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 23.48,
-   "lng": 91.64,
+   "lat": 23.542,
+   "lng": 91.6057,
    "why": "Rock carvings of goddesses on the Gomati cliffs, by boat",
    "tier": "top",
    "months": [
@@ -229,8 +229,8 @@
    "district": "South Tripura",
    "category": "Heritage",
    "g": "buddhist",
-   "lat": 23.22,
-   "lng": 91.64,
+   "lat": 23.2,
+   "lng": 91.6,
    "why": "Buddhist and Hindu terracotta ruins",
    "tier": "top",
    "months": [
@@ -245,8 +245,8 @@
    "district": "Gomati",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.53,
-   "lng": 91.49,
+   "lat": 23.5415,
+   "lng": 91.5043,
    "why": "Temple of Tagore's play Rajarshi",
    "tier": "gem",
    "months": [
@@ -277,8 +277,8 @@
    "district": "Sepahijala",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.7293,
-   "lng": 91.2323,
+   "lat": 23.7402,
+   "lng": 91.1598,
    "why": "Lake temple on the Bangladesh border",
    "tier": "gem",
    "months": [
@@ -437,8 +437,8 @@
    "district": "North Tripura",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 24.2,
-   "lng": 92.2,
+   "lat": 24.29,
+   "lng": 92.17,
    "why": "Small forest sanctuary",
    "tier": "gem",
    "months": [
@@ -533,8 +533,8 @@
    "district": "Dhalai",
    "category": "Hill",
    "g": "hills",
-   "lat": 23.93,
-   "lng": 91.88,
+   "lat": 23.9,
+   "lng": 91.9,
    "why": "Hill shrine of the Longtharai range",
    "tier": "gem",
    "months": [
@@ -721,6 +721,262 @@
     3
    ],
    "time": "1 hr"
+  },
+  {
+   "n": 39,
+   "name": "Albert Ekka War Memorial Park, Agartala",
+   "district": "West Tripura",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 23.867,
+   "lng": 91.292,
+   "why": "Memorial park named after the 1971 war hero Albert Ekka",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 40,
+   "name": "Durga Bari, Agartala",
+   "district": "West Tripura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.836,
+   "lng": 91.283,
+   "why": "Royal family's Durga temple facing Ujjayanta Palace",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 41,
+   "name": "Gedu Mia Mosque, Agartala",
+   "district": "West Tripura",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 23.8296,
+   "lng": 91.2898,
+   "why": "White mosque in Shibnagar built by Gedu Mia, who began as an elephant driver",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 42,
+   "name": "Gumti Wildlife Sanctuary",
+   "district": "Gomati",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 23.43,
+   "lng": 91.83,
+   "why": "Forest around Dumboor Lake with elephants, bison, sambar and winter waterbirds",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 43,
+   "name": "Khumulwng Eco Park & Heritage Museum",
+   "district": "West Tripura",
+   "category": "Park",
+   "g": "culture",
+   "lat": 23.806,
+   "lng": 91.44,
+   "why": "Park and tribal museum at the headquarters of Tripura's autonomous district council",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 44,
+   "name": "Tepania Eco Park",
+   "district": "Gomati",
+   "category": "Park",
+   "g": "culture",
+   "lat": 23.556,
+   "lng": 91.451,
+   "why": "Forest park opened in 1995 on the Udaipur road, 47 km from Agartala",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 45,
+   "name": "Vanghmun",
+   "district": "North Tripura",
+   "category": "Village",
+   "g": "hills",
+   "lat": 23.989,
+   "lng": 92.278,
+   "why": "Lushai village on the Jampui ridge, close to the state's eastern border",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 46,
+   "name": "Shyam Sundar Tilla, Pilak",
+   "district": "South Tripura",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.2062,
+   "lng": 91.6038,
+   "why": "Excavated Buddhist monastery and shrine at Pilak, from about the 9th century",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 47,
+   "name": "Maitri Setu",
+   "district": "South Tripura",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 23.0,
+   "lng": 91.73,
+   "why": "A 1.9 km bridge over the Feni River that links Sabroom with Ramgarh in Bangladesh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 48,
+   "name": "St. Francis Xavier Cathedral, Agartala",
+   "district": "West Tripura",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.87,
+   "lng": 91.28,
+   "why": "Seat of the Catholic diocese of Agartala, in the Durjoynagar area",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 49,
+   "name": "Thakurani Tilla, Pilak",
+   "district": "South Tripura",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.2036,
+   "lng": 91.5919,
+   "why": "Mound at Pilak with large stone images of Surya and other gods",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 50,
+   "name": "Chaturdasa Devata Temple, Udaipur",
+   "district": "Gomati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.5399,
+   "lng": 91.4997,
+   "why": "Old Udaipur temple of the fourteen gods, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 51,
+   "name": "Amar Sagar, Udaipur",
+   "district": "Gomati",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.529,
+   "lng": 91.49,
+   "why": "Tank dug in the reign of Amar Manikya in the late 16th century",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 52,
+   "name": "Jagannath Dighi, Udaipur",
+   "district": "Gomati",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.536,
+   "lng": 91.485,
+   "why": "One of the large tanks dug by the Manikya kings at Udaipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 53,
+   "name": "Malancha Niwas, Agartala",
+   "district": "West Tripura",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.853,
+   "lng": 91.285,
+   "why": "Bungalow beside Kunjaban Palace where Tagore stayed in 1919",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 54,
+   "name": "Sukanta Academy, Agartala",
+   "district": "West Tripura",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.833,
+   "lng": 91.279,
+   "why": "Science museum and planetarium in the centre of the city",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
   }
  ],
  "festivals": [

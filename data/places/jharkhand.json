@@ -154,8 +154,8 @@
    "district": "Deoghar",
    "category": "Hill",
    "g": "hills",
-   "lat": 24.47,
-   "lng": 86.6,
+   "lat": 24.499,
+   "lng": 86.837,
    "why": "Three-peaked hill with temples and forest trails above Deoghar",
    "tier": "top",
    "months": [
@@ -209,7 +209,7 @@
    "category": "Ashram",
    "g": "culture",
    "lat": 24.48,
-   "lng": 86.71,
+   "lng": 86.67,
    "why": "Ashram of Sri Sri Thakur Anukulchandra with a museum",
    "tier": "gem",
    "months": [
@@ -256,8 +256,8 @@
    "district": "Dumka",
    "category": "Lake",
    "g": "water",
-   "lat": 24.11,
-   "lng": 87.31,
+   "lat": 24.1068,
+   "lng": 87.3084,
    "why": "Mayurakshi reservoir ringed by hills",
    "tier": "top",
    "months": [
@@ -297,8 +297,8 @@
    "district": "Giridih",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.95,
-   "lng": 86.16,
+   "lat": 24.0138,
+   "lng": 86.1463,
    "why": "Jain temple town at the foot of Parasnath",
    "tier": "top",
    "months": [
@@ -313,8 +313,8 @@
    "district": "Giridih",
    "category": "Waterfall",
    "g": "water",
-   "lat": 24.2,
-   "lng": 86.35,
+   "lat": 24.0964,
+   "lng": 86.3706,
    "why": "Forest falls on the Usri near Giridih",
    "tier": "gem",
    "months": [
@@ -329,8 +329,8 @@
    "district": "Giridih",
    "category": "Lake",
    "g": "water",
-   "lat": 24.24,
-   "lng": 86.27,
+   "lat": 24.2394,
+   "lng": 86.3486,
    "why": "Reservoir with boating and paragliding near Giridih",
    "tier": "gem",
    "months": [
@@ -345,8 +345,8 @@
    "district": "Ramgarh",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.63,
-   "lng": 85.71,
+   "lat": 23.6322,
+   "lng": 85.6939,
    "why": "Shakti temple at the meeting of the Damodar and Bhairavi",
    "tier": "icon",
    "months": [
@@ -377,8 +377,8 @@
    "district": "Ranchi",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.31,
-   "lng": 85.61,
+   "lat": 23.3417,
+   "lng": 85.6439,
    "why": "Waterfall near Jonha",
    "tier": "gem",
    "months": [
@@ -462,8 +462,8 @@
    "district": "Ranchi",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.37,
-   "lng": 85.31,
+   "lat": 23.375,
+   "lng": 85.311,
    "why": "Hilltop Shiva temple where the flag flies on Independence Day",
    "tier": "top",
    "months": [
@@ -484,8 +484,8 @@
    "district": "Ranchi",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.32,
-   "lng": 85.28,
+   "lat": 23.3169,
+   "lng": 85.2817,
    "why": "1691 hill temple with a big Rath Yatra",
    "tier": "top",
    "months": [
@@ -500,8 +500,8 @@
    "district": "Ranchi",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.0479,
-   "lng": 85.6484,
+   "lat": 23.0461,
+   "lng": 85.6828,
    "why": "Old Durga temple at Tamar, revered by cricketer MS Dhoni",
    "tier": "top",
    "months": [
@@ -548,8 +548,8 @@
    "district": "Ranchi",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 23.39,
-   "lng": 85.35,
+   "lat": 23.401,
+   "lng": 85.338,
    "why": "Hill retreat of Jyotirindranath Tagore",
    "tier": "gem",
    "months": [
@@ -570,8 +570,8 @@
    "district": "Ranchi",
    "category": "Lake",
    "g": "water",
-   "lat": 23.37,
-   "lng": 85.32,
+   "lat": 23.367,
+   "lng": 85.317,
    "why": "Old lake in the heart of the city",
    "tier": "gem",
    "months": [
@@ -602,8 +602,8 @@
    "district": "Ranchi",
    "category": "Museum",
    "g": "culture",
-   "lat": 23.38,
-   "lng": 85.34,
+   "lat": 23.394,
+   "lng": 85.333,
    "why": "Museum of Jharkhand's tribal life and arts",
    "tier": "gem",
    "months": [
@@ -618,8 +618,8 @@
    "district": "Ranchi",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 23.42,
-   "lng": 85.44,
+   "lat": 23.458,
+   "lng": 85.457,
    "why": "Zoo and forest park on the Ormanjhi road",
    "tier": "gem",
    "months": [
@@ -634,8 +634,8 @@
    "district": "Ranchi",
    "category": "Lake",
    "g": "water",
-   "lat": 23.46,
-   "lng": 85.56,
+   "lat": 23.4567,
+   "lng": 85.5553,
    "why": "Subarnarekha reservoir near Ranchi",
    "tier": "gem",
    "months": [
@@ -651,7 +651,7 @@
    "category": "Village",
    "g": "heritage",
    "lat": 23.64,
-   "lng": 85.09,
+   "lng": 84.94,
    "why": "Anglo-Indian settlement of old bungalows in the forest",
    "tier": "top",
    "months": [
@@ -666,8 +666,8 @@
    "district": "Khunti",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.03,
-   "lng": 85.27,
+   "lat": 22.9556,
+   "lng": 85.2629,
    "why": "Five streams cascading together, safe for bathing",
    "tier": "top",
    "months": [
@@ -682,8 +682,8 @@
    "district": "Khunti",
    "category": "Heritage",
    "g": "culture",
-   "lat": 22.95,
-   "lng": 85.41,
+   "lat": 22.983,
+   "lng": 85.4913,
    "why": "Birthplace of Birsa Munda",
    "tier": "gem",
    "months": [
@@ -698,8 +698,8 @@
    "district": "Khunti",
    "category": "Waterfall",
    "g": "water",
-   "lat": 22.9,
-   "lng": 85.15,
+   "lat": 22.8356,
+   "lng": 85.1646,
    "why": "Forest falls in Munda country",
    "tier": "gem",
    "months": [
@@ -714,8 +714,8 @@
    "district": "West Singhbhum",
    "category": "Waterfall",
    "g": "water",
-   "lat": 22.86,
-   "lng": 85.37,
+   "lat": 22.8667,
+   "lng": 85.3333,
    "why": "Forest falls said to look like a leaping doe",
    "tier": "top",
    "months": [
@@ -730,8 +730,8 @@
    "district": "West Singhbhum",
    "category": "Forest",
    "g": "wildlife",
-   "lat": 22.1,
-   "lng": 85.3,
+   "lat": 22.2,
+   "lng": 85.35,
    "why": "Asia's largest sal forest; go with local guidance",
    "tier": "gem",
    "months": [
@@ -763,7 +763,7 @@
    "category": "Park",
    "g": "culture",
    "lat": 22.81,
-   "lng": 86.19,
+   "lng": 86.1952,
    "why": "Jamshedpur's grand park, lit up for Founder's Day",
    "tier": "top",
    "months": [
@@ -778,8 +778,8 @@
    "district": "East Singhbhum",
    "category": "Lake",
    "g": "water",
-   "lat": 22.85,
-   "lng": 86.28,
+   "lat": 22.8631,
+   "lng": 86.2616,
    "why": "Reservoir at the foot of the Dalma hills",
    "tier": "top",
    "months": [
@@ -817,8 +817,8 @@
    "district": "East Singhbhum",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 22.81,
-   "lng": 86.18,
+   "lat": 22.8146,
+   "lng": 86.1959,
    "why": "Zoo and nature park next to Jubilee Park",
    "tier": "gem",
    "months": [
@@ -945,8 +945,8 @@
    "district": "Seraikela-Kharsawan",
    "category": "Lake",
    "g": "water",
-   "lat": 22.97,
-   "lng": 86.03,
+   "lat": 22.9747,
+   "lng": 86.0203,
    "why": "Subarnarekha reservoir with boating and a museum of finds",
    "tier": "gem",
    "months": [
@@ -961,8 +961,8 @@
    "district": "Latehar",
    "category": "Hill station",
    "g": "hills",
-   "lat": 23.48,
-   "lng": 84.27,
+   "lat": 23.4753,
+   "lng": 84.2672,
    "why": "Queen of Chotanagpur, famous for sunrises over pine forest",
    "tier": "icon",
    "months": [
@@ -1009,8 +1009,8 @@
    "district": "Latehar",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.52,
-   "lng": 84.26,
+   "lat": 23.5315,
+   "lng": 84.2459,
    "why": "Forest falls 10 km from Netarhat",
    "tier": "top",
    "months": [
@@ -1041,8 +1041,8 @@
    "district": "Latehar",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.44,
-   "lng": 84.03,
+   "lat": 23.4806,
+   "lng": 84.0194,
    "why": "Jharkhand's highest waterfall",
    "tier": "icon",
    "months": [
@@ -1095,8 +1095,8 @@
    "district": "Latehar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 23.8949,
-   "lng": 84.2297,
+   "lat": 23.8946,
+   "lng": 84.2328,
    "why": "Old and new forts of the Chero kings in the forest",
    "tier": "top",
    "months": [
@@ -1159,8 +1159,8 @@
    "district": "Gumla",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.4145,
-   "lng": 84.4455,
+   "lat": 23.2833,
+   "lng": 84.2333,
    "why": "Snake-shaped falls 35 km from Netarhat",
    "tier": "top",
    "months": [
@@ -1175,8 +1175,8 @@
    "district": "Gumla",
    "category": "Temple",
    "g": "temple",
-   "lat": 23.15,
-   "lng": 84.55,
+   "lat": 23.125,
+   "lng": 84.469,
    "why": "Hill shrine revered as Hanuman's birthplace",
    "tier": "gem",
    "months": [
@@ -1207,8 +1207,8 @@
    "district": "Gumla",
    "category": "River",
    "g": "culture",
-   "lat": 22.98,
-   "lng": 84.6,
+   "lat": 23.1253,
+   "lng": 84.6813,
    "why": "Rocks on the Koel carved with serpent figures",
    "tier": "gem",
    "months": [
@@ -1390,8 +1390,8 @@
    "district": "Hazaribagh",
    "category": "Hot spring",
    "g": "water",
-   "lat": 24.24,
-   "lng": 85.6,
+   "lat": 24.1495,
+   "lng": 85.6454,
    "why": "Hot spring on the GT Road",
    "tier": "gem",
    "months": [
@@ -1406,8 +1406,8 @@
    "district": "Hazaribagh",
    "category": "Lake",
    "g": "water",
-   "lat": 23.94,
-   "lng": 85.77,
+   "lat": 23.9411,
+   "lng": 85.775,
    "why": "Damodar Valley reservoir",
    "tier": "gem",
    "months": [
@@ -1422,8 +1422,8 @@
    "district": "Chatra",
    "category": "Temple",
    "g": "temple",
-   "lat": 24.3,
-   "lng": 84.93,
+   "lat": 24.2987,
+   "lng": 85.1624,
    "why": "9th-century Bhadrakali temple with Buddhist and Jain relics",
    "tier": "top",
    "months": [
@@ -1454,8 +1454,8 @@
    "district": "Koderma",
    "category": "Lake",
    "g": "water",
-   "lat": 24.32,
-   "lng": 85.52,
+   "lat": 24.3239,
+   "lng": 85.5211,
    "why": "The first Damodar Valley dam, with hills and boating",
    "tier": "top",
    "months": [
@@ -1502,8 +1502,8 @@
    "district": "Dhanbad",
    "category": "Lake",
    "g": "water",
-   "lat": 23.7046,
-   "lng": 86.76,
+   "lat": 23.6819,
+   "lng": 86.7478,
    "why": "Damodar reservoir on the Bengal border",
    "tier": "gem",
    "months": [
@@ -1534,8 +1534,8 @@
    "district": "Dhanbad",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.8,
-   "lng": 86.35,
+   "lat": 23.7108,
+   "lng": 86.3317,
    "why": "Small falls near Dhanbad",
    "tier": "gem",
    "months": [
@@ -1665,8 +1665,8 @@
    "district": "Sahibganj",
    "category": "Fort",
    "g": "heritage",
-   "lat": 25.2279,
-   "lng": 87.5026,
+   "lat": 25.261,
+   "lng": 87.5385,
    "why": "Ruined gateway fort on the Ganga",
    "tier": "gem",
    "months": [
@@ -1681,8 +1681,8 @@
    "district": "Sahibganj",
    "category": "Waterfall",
    "g": "water",
-   "lat": 25.17,
-   "lng": 87.6,
+   "lat": 25.2071,
+   "lng": 87.7262,
    "why": "Two-tier falls in the Rajmahal hills",
    "tier": "top",
    "months": [
@@ -1729,8 +1729,8 @@
    "district": "Lohardaga",
    "category": "Waterfall",
    "g": "water",
-   "lat": 23.59,
-   "lng": 84.52,
+   "lat": 23.5974,
+   "lng": 84.5456,
    "why": "Tall stepped falls in the Lohardaga forests",
    "tier": "gem",
    "months": [
@@ -1761,8 +1761,8 @@
    "district": "Giridih",
    "category": "Temple",
    "g": "temple",
-   "lat": 24.06,
-   "lng": 85.87,
+   "lat": 24.07,
+   "lng": 85.8211,
    "why": "Temple built around one of the world's largest Shivlings, at Bagodar",
    "tier": "gem",
    "months": [
@@ -1777,8 +1777,8 @@
    "district": "Hazaribagh",
    "category": "Museum",
    "g": "culture",
-   "lat": 24.0,
-   "lng": 85.36,
+   "lat": 24.009,
+   "lng": 85.378,
    "why": "Museum of Sohrai art and the region's prehistory",
    "tier": "gem",
    "months": [
@@ -2218,6 +2218,422 @@
     3
    ],
    "time": "Half day"
+  },
+  {
+   "n": 125,
+   "name": "Karneshwar Dham",
+   "district": "Deoghar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.1272,
+   "lng": 86.7447,
+   "why": "Shiva temple complex at Karon named after Karna of the Mahabharata",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 126,
+   "name": "Kapilnath Temple",
+   "district": "Gumla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1167,
+   "lng": 84.7667,
+   "why": "Shiva temple built in 1643 by the Nagvanshi king Ram Shah at Navratangarh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 127,
+   "name": "Dhurwa Dam",
+   "district": "Ranchi",
+   "category": "Dam",
+   "g": "water",
+   "lat": 23.2914,
+   "lng": 85.2566,
+   "why": "Hatia dam and reservoir on the Subarnarekha, on the edge of Ranchi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 128,
+   "name": "State Museum, Ranchi",
+   "district": "Ranchi",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.3835,
+   "lng": 85.3855,
+   "why": "State museum at Hotwar with tribal art, sculpture and archaeology",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 129,
+   "name": "Christ Church (GEL), Ranchi",
+   "district": "Ranchi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.3566,
+   "lng": 85.3249,
+   "why": "Lutheran church of 1855 built by German missionaries, the first church in the region",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 130,
+   "name": "Jami Masjid, Rajmahal",
+   "district": "Sahibganj",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 25.0739,
+   "lng": 87.7776,
+   "why": "Mughal mosque at Hadaf, Rajmahal, from Man Singh's time, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 131,
+   "name": "Tribal Culture Centre, Jamshedpur",
+   "district": "East Singhbhum",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.8241,
+   "lng": 86.179,
+   "why": "Tata Steel Foundation museum on the Santhal, Ho, Munda and Oraon peoples",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 132,
+   "name": "Jain Museum, Madhuban",
+   "district": "Giridih",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.0081,
+   "lng": 86.1488,
+   "why": "Museum on Jain art and the pilgrimage to Parasnath hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 133,
+   "name": "Benisagar",
+   "district": "West Singhbhum",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 21.9873,
+   "lng": 85.8892,
+   "why": "Large tank with temple remains and sculpture from about the 5th century onwards",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 134,
+   "name": "Khakhparta Temple",
+   "district": "Lohardaga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.4538,
+   "lng": 84.7468,
+   "why": "Old stone Shiva temple on a rock outcrop near Lohardaga, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 135,
+   "name": "Khunti Tola Asura Site",
+   "district": "Khunti",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.0565,
+   "lng": 85.2745,
+   "why": "Asura burial and iron-working site, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 136,
+   "name": "Baradari, Rajmahal",
+   "district": "Sahibganj",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.0755,
+   "lng": 87.7797,
+   "why": "Ruins of a Mughal pavilion near Rajmahal, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 137,
+   "name": "St Joseph's Cathedral, Jamshedpur",
+   "district": "East Singhbhum",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.7918,
+   "lng": 86.2254,
+   "why": "Cathedral of the Catholic diocese of Jamshedpur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 138,
+   "name": "St Ignatius Church, Soso",
+   "district": "Gumla",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.0709,
+   "lng": 84.5257,
+   "why": "Catholic mission church in the Gumla countryside",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 139,
+   "name": "St Paul's Church, Tongo",
+   "district": "Gumla",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.0783,
+   "lng": 84.3155,
+   "why": "Village Catholic church at Tongo",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 140,
+   "name": "Charowa dam",
+   "district": "Hazaribagh",
+   "category": "Dam",
+   "g": "water",
+   "lat": 24.0286,
+   "lng": 85.3154,
+   "why": "Reservoir ringed by four hills near Hazaribagh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 141,
+   "name": "Birla Mandir, Jamshedpur",
+   "district": "East Singhbhum",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7872,
+   "lng": 86.2241,
+   "why": "White-marble Radha Krishna temple in Jamshedpur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 142,
+   "name": "Kunjla Asura Site",
+   "district": "Khunti",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.0434,
+   "lng": 85.2534,
+   "why": "Asura burial and iron-working site, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 143,
+   "name": "Saridkel",
+   "district": "Khunti",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.0597,
+   "lng": 85.3352,
+   "why": "Ruins of burnt-brick houses that yielded copper tools, coins and gold earrings",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 144,
+   "name": "Gajana Dham",
+   "district": "Palamu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.506,
+   "lng": 84.0895,
+   "why": "Pilgrim temple near the Bihar border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 145,
+   "name": "Jharkhand War Memorial",
+   "district": "Ranchi",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 23.397,
+   "lng": 85.387,
+   "why": "Memorial of 2008 at Dipatoli to soldiers from Jharkhand",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 146,
+   "name": "Nakshatra Van",
+   "district": "Ranchi",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 23.381,
+   "lng": 85.321,
+   "why": "City garden planted on the theme of the 27 lunar mansions",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 147,
+   "name": "St Xavier's Church, Ranchi",
+   "district": "Ranchi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.3675,
+   "lng": 85.3268,
+   "why": "Catholic church in the centre of Ranchi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 148,
+   "name": "St Anne's Cathedral, Simdega",
+   "district": "Simdega",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.6173,
+   "lng": 84.4858,
+   "why": "Cathedral of the Catholic diocese of Simdega",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 149,
+   "name": "Ruam Fort",
+   "district": "East Singhbhum",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 22.6286,
+   "lng": 86.3881,
+   "why": "Mound of an old fort with signs of early copper working, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 150,
+   "name": "St Patrick's Cathedral, Gumla",
+   "district": "Gumla",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.0465,
+   "lng": 84.5566,
+   "why": "Cathedral of the Catholic diocese of Gumla",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
   }
  ],
  "festivals": [

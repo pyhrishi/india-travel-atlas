@@ -164,8 +164,8 @@
    "district": "Lakshadweep",
    "category": "Island",
    "g": "coast",
-   "lat": 11.22,
-   "lng": 72.78,
+   "lat": 11.223,
+   "lng": 72.776,
    "why": "Long lagoon famous for diving",
    "tier": "top",
    "months": [
@@ -287,8 +287,8 @@
    "district": "Lakshadweep",
    "category": "Island",
    "g": "coast",
-   "lat": 11.69,
-   "lng": 72.71,
+   "lat": 11.6833,
+   "lng": 72.7,
    "why": "Coir craft island",
    "tier": "gem",
    "months": [
@@ -360,6 +360,102 @@
     5
    ],
    "time": "Full day"
+  },
+  {
+   "n": 19,
+   "name": "Kalpitti Island, Agatti",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 10.814,
+   "lng": 72.166,
+   "why": "Uninhabited islet at the south end of Agatti, reached on foot at low tide or by boat",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 20,
+   "name": "Tilakkam & Pitti Islets, Kalpeni",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 10.063,
+   "lng": 73.633,
+   "why": "Small islets inside Kalpeni's lagoon, visited for kayaking and snorkelling",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 21,
+   "name": "Cheriyam Island",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 10.137,
+   "lng": 73.661,
+   "why": "Uninhabited island north of Kalpeni, across the same lagoon chain",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 22,
+   "name": "Parali Islets",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 10.952,
+   "lng": 72.33,
+   "why": "Uninhabited islets on the Bangaram atoll, close to Thinnakara",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 23,
+   "name": "Suheli Par",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 10.08,
+   "lng": 72.28,
+   "why": "Uninhabited atoll with two islets, used seasonally by fishermen; permits needed",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 24,
+   "name": "Viringili, Minicoy",
+   "district": "Lakshadweep",
+   "category": "Island",
+   "g": "coast",
+   "lat": 8.262,
+   "lng": 73.018,
+   "why": "Small uninhabited islet beside Minicoy, once used to isolate leprosy patients",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
   }
  ],
  "festivals": [

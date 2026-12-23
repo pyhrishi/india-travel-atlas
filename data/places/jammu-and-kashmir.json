@@ -111,7 +111,7 @@
    "district": "Srinagar",
    "category": "Lake",
    "g": "water",
-   "lat": 34.11,
+   "lat": 34.12,
    "lng": 74.87,
    "why": "Shikara rides past floating gardens and houseboats",
    "tier": "icon",
@@ -147,8 +147,8 @@
    "district": "Srinagar",
    "category": "Lake",
    "g": "water",
-   "lat": 34.13,
-   "lng": 74.83,
+   "lat": 34.1139,
+   "lng": 74.8322,
    "why": "Quieter lake for houseboat stays",
    "tier": "top",
    "months": [
@@ -179,8 +179,8 @@
    "district": "Srinagar",
    "category": "Garden",
    "g": "heritage",
-   "lat": 34.14,
-   "lng": 74.87,
+   "lat": 34.1424,
+   "lng": 74.8629,
    "why": "Jahangir's terraced Mughal garden",
    "tier": "icon",
    "months": [
@@ -211,8 +211,8 @@
    "district": "Srinagar",
    "category": "Garden",
    "g": "heritage",
-   "lat": 34.088,
-   "lng": 74.879,
+   "lat": 34.0862,
+   "lng": 74.8872,
    "why": "Spring-fed Mughal garden",
    "tier": "top",
    "months": [
@@ -227,8 +227,8 @@
    "district": "Srinagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 34.09,
-   "lng": 74.871,
+   "lat": 34.081,
+   "lng": 74.8771,
    "why": "Ruined palace-garden above the lake",
    "tier": "top",
    "months": [
@@ -259,8 +259,8 @@
    "district": "Srinagar",
    "category": "Heritage",
    "g": "temple",
-   "lat": 34.129,
-   "lng": 74.838,
+   "lat": 34.1292,
+   "lng": 74.8422,
    "why": "White marble shrine on the lake",
    "tier": "top",
    "months": [
@@ -307,8 +307,8 @@
    "district": "Srinagar",
    "category": "Temple",
    "g": "temple",
-   "lat": 34.079,
-   "lng": 74.837,
+   "lat": 34.0789,
+   "lng": 74.8436,
    "why": "Hilltop temple over the city",
    "tier": "top",
    "months": [
@@ -323,8 +323,8 @@
    "district": "Srinagar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 34.11,
-   "lng": 74.81,
+   "lat": 34.1058,
+   "lng": 74.8161,
    "why": "Hill fort with shrines of three faiths",
    "tier": "gem",
    "months": [
@@ -407,8 +407,8 @@
    "district": "Srinagar",
    "category": "Museum",
    "g": "culture",
-   "lat": 34.07,
-   "lng": 74.82,
+   "lat": 34.0668,
+   "lng": 74.8131,
    "why": "State museum of Kashmiri art",
    "tier": "gem",
    "months": [
@@ -492,8 +492,8 @@
    "district": "Baramulla",
    "category": "Ropeway",
    "g": "hills",
-   "lat": 34.04,
-   "lng": 74.37,
+   "lat": 34.0453,
+   "lng": 74.3844,
    "why": "One of the world's highest cable cars to Apharwat. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "icon",
    "months": [
@@ -508,8 +508,8 @@
    "district": "Baramulla",
    "category": "Meadow",
    "g": "hills",
-   "lat": 34.03,
-   "lng": 74.36,
+   "lat": 34.048,
+   "lng": 74.385,
    "why": "Meadow walk above Gulmarg. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -590,8 +590,8 @@
    "district": "Ganderbal",
    "category": "Lake",
    "g": "water",
-   "lat": 34.26,
-   "lng": 74.67,
+   "lat": 34.25,
+   "lng": 74.6667,
    "why": "Lotus lake with a Mughal garden. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -629,7 +629,7 @@
    "category": "Glacier",
    "g": "hills",
    "lat": 34.28,
-   "lng": 75.3,
+   "lng": 75.28,
    "why": "Pony ride to a glacier from Sonamarg. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -672,8 +672,8 @@
    "district": "Ganderbal",
    "category": "Lake",
    "g": "water",
-   "lat": 34.43,
-   "lng": 74.93,
+   "lat": 34.4319,
+   "lng": 74.9258,
    "why": "Sacred lake below Harmukh. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -716,8 +716,8 @@
    "district": "Ganderbal",
    "category": "Temple",
    "g": "temple",
-   "lat": 34.21,
-   "lng": 74.78,
+   "lat": 34.2211,
+   "lng": 74.73,
    "why": "Spring temple of the Kashmiri Pandits",
    "tier": "top",
    "months": [
@@ -732,8 +732,8 @@
    "district": "Ganderbal",
    "category": "Pass",
    "g": "hills",
-   "lat": 34.2528,
-   "lng": 75.4539,
+   "lat": 34.2789,
+   "lng": 75.4719,
    "why": "High pass to Ladakh. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -792,8 +792,8 @@
    "district": "Anantnag",
    "category": "Valley",
    "g": "hills",
-   "lat": 34.05,
-   "lng": 75.36,
+   "lat": 34.0504,
+   "lng": 75.3638,
    "why": "Film-famous valley on the Lidder. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -862,8 +862,8 @@
    "district": "Anantnag",
    "category": "Garden",
    "g": "heritage",
-   "lat": 33.68,
-   "lng": 75.22,
+   "lat": 33.6831,
+   "lng": 75.2222,
    "why": "Nur Jahan's spring garden",
    "tier": "top",
    "months": [
@@ -878,8 +878,8 @@
    "district": "Anantnag",
    "category": "Garden",
    "g": "water",
-   "lat": 33.58,
-   "lng": 75.3,
+   "lat": 33.5847,
+   "lng": 75.3086,
    "why": "Springs and trout garden. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -894,7 +894,7 @@
    "district": "Anantnag",
    "category": "Heritage",
    "g": "water",
-   "lat": 33.54,
+   "lat": 33.55,
    "lng": 75.25,
    "why": "Source of the Jhelum in a Mughal tank. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
@@ -911,7 +911,7 @@
    "category": "Forest",
    "g": "hills",
    "lat": 33.61,
-   "lng": 75.44,
+   "lng": 75.43,
    "why": "Forest glade by a stream. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -926,8 +926,8 @@
    "district": "Anantnag",
    "category": "Pass",
    "g": "hills",
-   "lat": 33.58,
-   "lng": 75.5,
+   "lat": 33.5814,
+   "lng": 75.5108,
    "why": "Snowy pass to Kishtwar. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -979,8 +979,8 @@
    "district": "Anantnag",
    "category": "Temple",
    "g": "temple",
-   "lat": 33.78,
-   "lng": 75.24,
+   "lat": 33.7622,
+   "lng": 75.2097,
    "why": "Spring temple and caves",
    "tier": "gem",
    "months": [
@@ -1027,8 +1027,8 @@
    "district": "Budgam",
    "category": "Meadow",
    "g": "hills",
-   "lat": 33.9,
-   "lng": 74.45,
+   "lat": 33.9178,
+   "lng": 74.4992,
    "why": "Vast meadow reopened after decades. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -1043,8 +1043,8 @@
    "district": "Budgam",
    "category": "Dargah",
    "g": "temple",
-   "lat": 33.86,
-   "lng": 74.77,
+   "lat": 33.862,
+   "lng": 74.766,
    "why": "Shrine of Sheikh Noor-ud-din",
    "tier": "gem",
    "months": [
@@ -1190,8 +1190,8 @@
    "district": "Kupwara",
    "category": "Valley",
    "g": "hills",
-   "lat": 34.5,
-   "lng": 74.33,
+   "lat": 34.4972,
+   "lng": 74.4125,
    "why": "Valley of love of orchards. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -1206,8 +1206,8 @@
    "district": "Kupwara",
    "category": "Valley",
    "g": "hills",
-   "lat": 34.37,
-   "lng": 74.05,
+   "lat": 34.3811,
+   "lng": 74.07,
    "why": "Remote meadows (check if open). Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "gem",
    "months": [
@@ -1293,8 +1293,8 @@
    "district": "Reasi",
    "category": "Caves",
    "g": "temple",
-   "lat": 33.25,
-   "lng": 74.75,
+   "lat": 33.17,
+   "lng": 74.6,
    "why": "Cave shrine of Shiva",
    "tier": "top",
    "months": [
@@ -1356,8 +1356,8 @@
    "district": "Jammu",
    "category": "Fort",
    "g": "heritage",
-   "lat": 32.72,
-   "lng": 74.88,
+   "lat": 32.7261,
+   "lng": 74.8803,
    "why": "Fort temple and terraced garden",
    "tier": "top",
    "months": [
@@ -1372,8 +1372,8 @@
    "district": "Jammu",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 32.73,
-   "lng": 74.87,
+   "lat": 32.7389,
+   "lng": 74.8742,
    "why": "Dogra palace complex",
    "tier": "top",
    "months": [
@@ -1420,8 +1420,8 @@
    "district": "Samba",
    "category": "Lake",
    "g": "water",
-   "lat": 32.7,
-   "lng": 75.15,
+   "lat": 32.6961,
+   "lng": 75.1468,
    "why": "Sacred lake with boating",
    "tier": "top",
    "months": [
@@ -1450,8 +1450,8 @@
    "district": "Jammu",
    "category": "Lake",
    "g": "water",
-   "lat": 32.77,
-   "lng": 75.04,
+   "lat": 32.771,
+   "lng": 75.042,
    "why": "Forest lake",
    "tier": "gem",
    "months": [
@@ -1477,8 +1477,8 @@
    "district": "Samba",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.65,
-   "lng": 75.04,
+   "lat": 32.6958,
+   "lng": 75.0586,
    "why": "Chhota Kashi of temples",
    "tier": "gem",
    "months": [
@@ -1493,8 +1493,8 @@
    "district": "Udhampur",
    "category": "Hill station",
    "g": "hills",
-   "lat": 33.065,
-   "lng": 75.3174,
+   "lat": 33.0903,
+   "lng": 75.3264,
    "why": "Pine meadows on the old highway",
    "tier": "top",
    "months": [
@@ -1509,8 +1509,8 @@
    "district": "Ramban",
    "category": "Meadow",
    "g": "hills",
-   "lat": 33.15,
-   "lng": 75.27,
+   "lat": 33.125,
+   "lng": 75.26,
    "why": "Paragliding meadows",
    "tier": "gem",
    "months": [
@@ -1557,8 +1557,8 @@
    "district": "Udhampur",
    "category": "Temple",
    "g": "temple",
-   "lat": 32.95,
-   "lng": 75.16,
+   "lat": 32.9651,
+   "lng": 75.1196,
    "why": "Early medieval temples",
    "tier": "gem",
    "months": [
@@ -1574,7 +1574,7 @@
    "category": "Hill station",
    "g": "hills",
    "lat": 32.98,
-   "lng": 75.72,
+   "lng": 75.7137,
    "why": "Mini Kashmir of meadows",
    "tier": "top",
    "months": [
@@ -1605,8 +1605,8 @@
    "district": "Doda",
    "category": "Valley",
    "g": "hills",
-   "lat": 33.03,
-   "lng": 75.65,
+   "lat": 33.028,
+   "lng": 75.7728,
    "why": "Grassy valley",
    "tier": "gem",
    "months": [
@@ -1621,8 +1621,8 @@
    "district": "Kishtwar",
    "category": "National park",
    "g": "wildlife",
-   "lat": 33.55,
-   "lng": 75.9,
+   "lat": 33.6011,
+   "lng": 75.9928,
    "why": "Remote high park",
    "tier": "gem",
    "months": [
@@ -1669,8 +1669,8 @@
    "district": "Kishtwar",
    "category": "Meadow",
    "g": "hills",
-   "lat": 33.43,
-   "lng": 75.78,
+   "lat": 33.2318,
+   "lng": 75.8202,
    "why": "Hill meadow and shrine",
    "tier": "gem",
    "months": [
@@ -1797,8 +1797,8 @@
    "district": "Anantnag",
    "category": "Lake",
    "g": "water",
-   "lat": 34.1,
-   "lng": 75.49,
+   "lat": 34.0937,
+   "lng": 75.4967,
    "why": "Lake on the Amarnath route. Some Kashmir spots are still closed after 2025, so check before going",
    "tier": "top",
    "months": [
@@ -1841,8 +1841,8 @@
    "district": "Ganderbal",
    "category": "Peak",
    "g": "hills",
-   "lat": 34.39,
-   "lng": 74.77,
+   "lat": 34.4039,
+   "lng": 74.9019,
    "why": "Sacred peak above Gangabal lake, revered by Kashmiri Pandits",
    "tier": "top",
    "months": [
@@ -1862,8 +1862,8 @@
    "district": "Anantnag",
    "category": "Hike",
    "g": "hills",
-   "lat": 34.02,
-   "lng": 75.27,
+   "lat": 33.99,
+   "lng": 75.39,
    "why": "Glacial lake above Baisaran, often frozen into June",
    "tier": "gem",
    "months": [
@@ -1884,8 +1884,8 @@
    "district": "Kishtwar",
    "category": "Trek",
    "g": "hills",
-   "lat": 33.8,
-   "lng": 75.63,
+   "lat": 33.8642,
+   "lng": 75.5353,
    "why": "Remote valley of wooden villages, trekked from Kashmir to Kishtwar",
    "tier": "gem",
    "months": [
@@ -2016,8 +2016,8 @@
    "district": "Doda",
    "category": "Trek",
    "g": "hills",
-   "lat": 32.96,
-   "lng": 75.77,
+   "lat": 32.8708,
+   "lng": 75.6875,
    "why": "Lake of the Kailash yatra above Bhaderwah",
    "tier": "gem",
    "months": [
@@ -2103,8 +2103,8 @@
    "district": "Ramban",
    "category": "Pass",
    "g": "hills",
-   "lat": 33.47,
-   "lng": 75.2,
+   "lat": 33.507,
+   "lng": 75.2111,
    "why": "Old road pass over the Pir Panjal into the Kashmir valley",
    "tier": "gem",
    "months": [
@@ -2125,8 +2125,8 @@
    "district": "Shopian",
    "category": "Pass",
    "g": "hills",
-   "lat": 33.64,
-   "lng": 74.54,
+   "lat": 33.6299,
+   "lng": 74.52,
    "why": "Mughal Road pass where emperors crossed into Kashmir",
    "tier": "gem",
    "months": [
@@ -2190,8 +2190,8 @@
    "district": "Kulgam",
    "category": "Peak",
    "g": "hills",
-   "lat": 33.54,
-   "lng": 74.72,
+   "lat": 33.68,
+   "lng": 74.5408,
    "why": "Highest peak of the Pir Panjal range",
    "tier": "gem",
    "months": [
@@ -2255,8 +2255,8 @@
    "district": "Kishtwar",
    "category": "Trek",
    "g": "hills",
-   "lat": 33.43,
-   "lng": 76.23,
+   "lat": 33.4174,
+   "lng": 76.3445,
    "why": "Goddess shrine of the Paddar valley; big yatra in July–August",
    "tier": "gem",
    "months": [
@@ -2300,8 +2300,8 @@
    "district": "Baramulla",
    "category": "National park",
    "g": "wildlife",
-   "lat": 34.17,
-   "lng": 74.06,
+   "lat": 34.1667,
+   "lng": 74.0333,
    "why": "Forests and meadows above the Jhelum near Uri, home of the markhor",
    "tier": "gem",
    "months": [
@@ -3492,6 +3492,614 @@
     4
    ],
    "time": "45 min"
+  },
+  {
+   "n": 185,
+   "name": "Narastan Temple",
+   "district": "Pulwama",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0554,
+   "lng": 75.1005,
+   "why": "A 10th-century stone temple in the forest above Tral",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 186,
+   "name": "Shiva Temple, Billawar",
+   "district": "Kathua",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.6136,
+   "lng": 75.6033,
+   "why": "A 10th-century stone temple in the hill town of Billawar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 187,
+   "name": "Payar Temple",
+   "district": "Pulwama",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 33.8608,
+   "lng": 74.9402,
+   "why": "Tiny 11th-century stone temple carved from very few blocks",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 188,
+   "name": "Buniyar Temple",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.1443,
+   "lng": 74.1893,
+   "why": "Stone temple in a colonnaded court by the Jhelum road, 8th to 9th century",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 189,
+   "name": "Sugandhesa Temple, Pattan",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.153,
+   "lng": 74.5625,
+   "why": "Ruined 9th-century temple named after Sugandha, queen of Shankaravarman",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 190,
+   "name": "Datta Temple, Bandi",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0829,
+   "lng": 74.0586,
+   "why": "Small 9th–10th century stone temple beside the Jhelum at Bandi",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 191,
+   "name": "Rajparian Wildlife Sanctuary",
+   "district": "Anantnag",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 33.6594,
+   "lng": 75.4714,
+   "why": "A 20 sq km conifer sanctuary at Daksum, 42 km from Anantnag",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 192,
+   "name": "Razdan Pass",
+   "district": "Bandipora",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 34.5412,
+   "lng": 74.6367,
+   "why": "A 3,556 m pass on the road from Bandipora to Gurez, closed in winter",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 193,
+   "name": "Aasar-i-Shareef Pethmakhama",
+   "district": "Budgam",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.07,
+   "lng": 74.5947,
+   "why": "Shrine that holds a relic revered as a hair of the Prophet",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 194,
+   "name": "Chinta Valley",
+   "district": "Doda",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 33.0174,
+   "lng": 75.7272,
+   "why": "Conifer-lined valley with a stream, 20 km from Bhaderwah town",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 195,
+   "name": "Maharani Temple, Gulmarg",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0554,
+   "lng": 74.3974,
+   "why": "Red-roofed Shiva temple of 1915 on a knoll above Gulmarg's meadow",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 196,
+   "name": "Kol Kandoli Temple, Nagrota",
+   "district": "Jammu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.7967,
+   "lng": 74.9149,
+   "why": "Nagrota temple where many begin the Vaishno Devi pilgrimage",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 197,
+   "name": "Chattergala Pass",
+   "district": "Kathua",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 32.8767,
+   "lng": 75.7308,
+   "why": "A 3,200 m pass on the road between Bhaderwah and Basohli",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 198,
+   "name": "Sarthal Valley, Bani",
+   "district": "Kathua",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 32.8272,
+   "lng": 75.7263,
+   "why": "Snowbound for six months, a valley that borders Bhaderwah and Himachal",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 199,
+   "name": "Margan Top",
+   "district": "Kishtwar",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 33.7494,
+   "lng": 75.4881,
+   "why": "Pass that links the Warwan Valley with the Kashmir Valley",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 200,
+   "name": "Chiranbal",
+   "district": "Kulgam",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 33.5944,
+   "lng": 74.819,
+   "why": "One of Kashmir's largest sub-alpine meadows, 43 km from Aharbal",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 201,
+   "name": "Sadhna Pass (Sadhna Top)",
+   "district": "Kupwara",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 34.4,
+   "lng": 73.95,
+   "why": "Pass on the road from Kupwara to the Karnah valley near the Line of Control",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 202,
+   "name": "Gufkral",
+   "district": "Pulwama",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 33.925,
+   "lng": 75.1083,
+   "why": "Neolithic cave dwellings at Banmir near Tral, among the oldest in Kashmir",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 203,
+   "name": "Zero Bridge",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.0698,
+   "lng": 74.83,
+   "why": "Wooden arch bridge of the 1950s over the Jhelum, now kept for walkers",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 204,
+   "name": "Kalaroos Caves",
+   "district": "Kupwara",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 34.5747,
+   "lng": 74.3426,
+   "why": "Cave network in the Lolab hills with old rock inscriptions",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 205,
+   "name": "Jamia Masjid, Sopore",
+   "district": "Baramulla",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.2891,
+   "lng": 74.4727,
+   "why": "Large wooden-spired congregational mosque of Sopore",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 206,
+   "name": "Aliabad Sarai",
+   "district": "Kulgam",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 33.6418,
+   "lng": 74.5834,
+   "why": "Mughal travellers' inn below the Pir Panjal pass, on the old imperial road",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 207,
+   "name": "Shiva Temple, Kakapora",
+   "district": "Pulwama",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 33.9468,
+   "lng": 74.9292,
+   "why": "Ruins of a 10th-century temple by the Jhelum",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 208,
+   "name": "Pratapaswami Temple, Tapar",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.203,
+   "lng": 74.5075,
+   "why": "Ruins of an 11th-century temple at Tapar near Pattan",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 209,
+   "name": "Shiva Temple, Fatehgarh",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.1746,
+   "lng": 74.3221,
+   "why": "Ruins of a 9th-century Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 210,
+   "name": "Ahansar Lake",
+   "district": "Bandipora",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.3,
+   "lng": 74.65,
+   "why": "Oxbow lake close to Manasbal, about 26 km from Srinagar",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 211,
+   "name": "Langmarg",
+   "district": "Bandipora",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 34.3474,
+   "lng": 74.733,
+   "why": "Meadow at 3,299 m used as a base for walks to Larmarg and Moonmarg",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 212,
+   "name": "Parihaspora Stupa & Monastery",
+   "district": "Baramulla",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 34.1595,
+   "lng": 74.6529,
+   "why": "Base of Lalitaditya's great stupa and monastery at Parihaspora",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 213,
+   "name": "Waskura Lake",
+   "district": "Ganderbal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.2191,
+   "lng": 74.6624,
+   "why": "Rural freshwater lake 13 km west of Ganderbal town",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 214,
+   "name": "St. Mary's Cathedral, Jammu",
+   "district": "Jammu",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 32.7011,
+   "lng": 74.8536,
+   "why": "Mother church of the Jammu–Srinagar diocese, also called the Garrison Church",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 215,
+   "name": "Gandhari Valley",
+   "district": "Kishtwar",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 33.19,
+   "lng": 76.369,
+   "why": "Remote extension of the Paddar valley with six Hindu and Buddhist villages",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 days"
+  },
+  {
+   "n": 216,
+   "name": "Jamia Masjid Kishtwar",
+   "district": "Kishtwar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 33.3122,
+   "lng": 75.7681,
+   "why": "Kishtwar's central mosque and one of the largest in the region",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 217,
+   "name": "Sickle Moon Peak",
+   "district": "Kishtwar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 33.6025,
+   "lng": 76.1317,
+   "why": "Highest summit of the Kishtwar Himalaya, 12 km north of the Brammah massif",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 218,
+   "name": "Tral Wildlife Sanctuary",
+   "district": "Pulwama",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 33.995,
+   "lng": 75.115,
+   "why": "Forest sanctuary notified in 2019, home to the Kashmir stag",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 219,
+   "name": "All Saints Church, Srinagar",
+   "district": "Srinagar",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 34.0723,
+   "lng": 74.8323,
+   "why": "Late 19th-century Protestant church near the Jhelum",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 220,
+   "name": "Amira Kadal",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.0697,
+   "lng": 74.807,
+   "why": "Bridge near Lal Chowk first built by an Afghan governor in 1774–77",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 221,
+   "name": "Sangeen Darwaza",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1093,
+   "lng": 74.8119,
+   "why": "Gateway in the 16th-century wall Akbar built around Hari Parbat",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 222,
+   "name": "Yamsar Lake",
+   "district": "Bandipora",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.4132,
+   "lng": 75.0727,
+   "why": "High meadow lake on the Kashmir Great Lakes side trails",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Multi-day trek"
   }
  ],
  "festivals": [

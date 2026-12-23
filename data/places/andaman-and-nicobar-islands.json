@@ -89,8 +89,8 @@
    "district": "South Andaman",
    "category": "Beach",
    "g": "coast",
-   "lat": 11.984,
-   "lng": 92.951,
+   "lat": 11.982,
+   "lng": 92.964,
    "why": "One of Asia's finest beaches, on Swaraj Dweep (Havelock)",
    "tier": "icon",
    "months": [
@@ -112,8 +112,8 @@
    "district": "South Andaman",
    "category": "Beach",
    "g": "coast",
-   "lat": 12.0528,
-   "lng": 92.7549,
+   "lat": 12.008,
+   "lng": 92.947,
    "why": "Snorkelling over coral off Swaraj Dweep",
    "tier": "top",
    "months": [
@@ -159,8 +159,8 @@
    "district": "South Andaman",
    "category": "Diving",
    "g": "coast",
-   "lat": 12.0528,
-   "lng": 92.7549,
+   "lat": 12.033,
+   "lng": 92.988,
    "why": "India's best-known dive sites",
    "tier": "icon",
    "months": [
@@ -353,8 +353,8 @@
    "district": "South Andaman",
    "category": "Museum",
    "g": "culture",
-   "lat": 11.665,
-   "lng": 92.735,
+   "lat": 11.672,
+   "lng": 92.726,
    "why": "Museum of the islands' marine life",
    "tier": "gem",
    "months": [
@@ -401,8 +401,8 @@
    "district": "South Andaman",
    "category": "National park",
    "g": "hills",
-   "lat": 11.71,
-   "lng": 92.73,
+   "lat": 11.7164,
+   "lng": 92.7339,
    "why": "Hill whose view is on the ₹20 note",
    "tier": "top",
    "months": [
@@ -603,8 +603,8 @@
    "district": "North and Middle Andaman",
    "category": "Town",
    "g": "culture",
-   "lat": 12.93,
-   "lng": 92.9,
+   "lat": 12.9333,
+   "lng": 92.9333,
    "why": "Karen village town",
    "tier": "gem",
    "months": [
@@ -635,8 +635,8 @@
    "district": "North and Middle Andaman",
    "category": "Town",
    "g": "culture",
-   "lat": 13.27,
-   "lng": 92.98,
+   "lat": 13.2667,
+   "lng": 93,
    "why": "Northern town of turtles and peaks",
    "tier": "top",
    "months": [
@@ -651,8 +651,8 @@
    "district": "North and Middle Andaman",
    "category": "Island",
    "g": "coast",
-   "lat": 13.31,
-   "lng": 93.07,
+   "lat": 13.34,
+   "lng": 93.05,
    "why": "Twin islands joined by a sandbar",
    "tier": "icon",
    "months": [
@@ -667,8 +667,8 @@
    "district": "North and Middle Andaman",
    "category": "National park",
    "g": "hills",
-   "lat": 13.17,
-   "lng": 93.01,
+   "lat": 13.1586,
+   "lng": 93.0056,
    "why": "Trek to the islands' highest point",
    "tier": "top",
    "months": [
@@ -842,8 +842,8 @@
    "district": "Nicobar",
    "category": "Viewpoint",
    "g": "coast",
-   "lat": 6.75,
-   "lng": 93.84,
+   "lat": 6.7542,
+   "lng": 93.8283,
    "why": "India's southernmost point (restricted)",
    "tier": "gem",
    "months": [
@@ -1067,6 +1067,38 @@
     4
    ],
    "time": "Full day"
+  },
+  {
+   "n": 53,
+   "name": "Kondul Island",
+   "district": "Nicobar",
+   "category": "Island",
+   "g": "coast",
+   "lat": 7.215,
+   "lng": 93.715,
+   "why": "Small inhabited island between Little Nicobar and Great Nicobar; permits needed",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 54,
+   "name": "Mount Thullier",
+   "district": "Nicobar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 7.1511,
+   "lng": 93.8264,
+   "why": "Highest point of Great Nicobar and the Nicobar Islands at 642 m; permits needed",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

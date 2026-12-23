@@ -240,8 +240,8 @@
    "district": "Kamrup Metropolitan",
    "category": "Museum",
    "g": "culture",
-   "lat": 26.1846,
-   "lng": 91.748,
+   "lat": 26.1853,
+   "lng": 91.7519,
    "why": "Sculpture, manuscripts and tribal life from across Assam",
    "tier": "top",
    "months": [
@@ -256,8 +256,8 @@
    "district": "Kamrup Metropolitan",
    "category": "Culture",
    "g": "culture",
-   "lat": 26.135,
-   "lng": 91.806,
+   "lat": 26.1306,
+   "lng": 91.8224,
    "why": "Cultural complex with museums, a recreated Assamese village and an open-air theatre",
    "tier": "top",
    "months": [
@@ -320,8 +320,8 @@
    "district": "Kamrup Metropolitan",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.188,
-   "lng": 91.744,
+   "lat": 26.1878,
+   "lng": 91.741,
    "why": "Riverside Shiva temple with long ghats down to the Brahmaputra",
    "tier": "gem",
    "months": [
@@ -415,8 +415,8 @@
    "district": "Kamrup",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.205,
-   "lng": 91.695,
+   "lat": 26.2426,
+   "lng": 91.7494,
    "why": "Ahom-era hill temple with rock carvings on the north bank",
    "tier": "gem",
    "months": [
@@ -431,8 +431,8 @@
    "district": "Kamrup",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.2,
-   "lng": 91.73,
+   "lat": 26.1869,
+   "lng": 91.724,
    "why": "Riverside Vishnu temple looking across to Guwahati",
    "tier": "gem",
    "months": [
@@ -447,8 +447,8 @@
    "district": "Kamrup",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.2121,
-   "lng": 91.7349,
+   "lat": 26.2068,
+   "lng": 91.7417,
    "why": "Krishna temple across the river, busiest at Holi",
    "tier": "gem",
    "months": [
@@ -479,8 +479,8 @@
    "district": "Kamrup",
    "category": "Lake",
    "g": "water",
-   "lat": 25.883,
-   "lng": 91.425,
+   "lat": 25.8798,
+   "lng": 91.4196,
    "why": "Lake formed by the 1897 earthquake, with forest and boating",
    "tier": "top",
    "months": [
@@ -551,8 +551,8 @@
    "district": "Kamrup",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.317,
-   "lng": 91.724,
+   "lat": 26.3197,
+   "lng": 91.7408,
    "why": "Ruins of 10th–12th century temples rich in sculpture, the 'Khajuraho of Assam'",
    "tier": "top",
    "months": [
@@ -567,8 +567,8 @@
    "district": "Morigaon",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 26.23,
-   "lng": 92.05,
+   "lat": 26.2411,
+   "lng": 92.0583,
    "why": "One of the densest one-horned rhino populations anywhere, an hour from Guwahati",
    "tier": "top",
    "months": [
@@ -603,8 +603,8 @@
    "district": "Morigaon",
    "category": "Village",
    "g": "culture",
-   "lat": 26.27,
-   "lng": 92.02,
+   "lat": 26.2589,
+   "lng": 92.0408,
    "why": "Village steeped in magic and folklore, with a small museum",
    "tier": "top",
    "months": [
@@ -635,8 +635,8 @@
    "district": "Nalbari",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.4,
-   "lng": 91.38,
+   "lat": 26.3818,
+   "lng": 91.3526,
    "why": "Ancient Shiva temple, one of lower Assam's oldest shrines",
    "tier": "gem",
    "months": [
@@ -667,8 +667,8 @@
    "district": "Baksa",
    "category": "National park",
    "g": "wildlife",
-   "lat": 26.73,
-   "lng": 90.95,
+   "lat": 26.7167,
+   "lng": 90.9333,
    "why": "UNESCO World Heritage park of tigers, golden langurs and the pygmy hog",
    "tier": "icon",
    "months": [
@@ -715,8 +715,8 @@
    "district": "Goalpara",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.1139,
-   "lng": 90.7547,
+   "lat": 26.1086,
+   "lng": 90.7075,
    "why": "Hill scattered with Hindu, Buddhist and Jain rock-cut sculpture",
    "tier": "top",
    "months": [
@@ -731,8 +731,8 @@
    "district": "Goalpara",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 26.1,
-   "lng": 90.6,
+   "lat": 26.0906,
+   "lng": 90.5889,
    "why": "Wetland of lotuses and winter migratory birds",
    "tier": "gem",
    "months": [
@@ -747,8 +747,8 @@
    "district": "Dhubri",
    "category": "Spiritual",
    "g": "temple",
-   "lat": 26.02,
-   "lng": 89.98,
+   "lat": 26.0179,
+   "lng": 89.9943,
    "why": "Historic gurdwara linked to visits by Guru Nanak and Guru Tegh Bahadur",
    "tier": "top",
    "months": [
@@ -763,8 +763,8 @@
    "district": "Dhubri",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.07,
-   "lng": 90.1,
+   "lat": 26.155,
+   "lng": 90.0547,
    "why": "Old mosque believed to date from a 16th-century Bengal campaign",
    "tier": "gem",
    "months": [
@@ -811,8 +811,8 @@
    "district": "Kokrajhar",
    "category": "National park",
    "g": "wildlife",
-   "lat": 26.7,
-   "lng": 89.95,
+   "lat": 26.6597,
+   "lng": 89.9761,
    "why": "Young national park on the Bhutan border, home to golden langurs",
    "tier": "gem",
    "months": [
@@ -859,8 +859,8 @@
    "district": "Darrang",
    "category": "National park",
    "g": "wildlife",
-   "lat": 26.55,
-   "lng": 92.28,
+   "lat": 26.5568,
+   "lng": 92.3279,
    "why": "'Mini Kaziranga' on the north bank, with rhinos and tigers",
    "tier": "top",
    "months": [
@@ -898,8 +898,8 @@
    "district": "Udalguri",
    "category": "River",
    "g": "water",
-   "lat": 26.88,
-   "lng": 92.11,
+   "lat": 26.89,
+   "lng": 92.115,
    "why": "Riverside picnic spot where rivers meet at the Bhutan border",
    "tier": "gem",
    "months": [
@@ -914,8 +914,8 @@
    "district": "Sonitpur",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.62,
-   "lng": 92.8,
+   "lat": 26.6172,
+   "lng": 92.8022,
    "why": "Hill of the Usha–Aniruddha legend, with Brahmaputra views",
    "tier": "top",
    "months": [
@@ -978,8 +978,8 @@
    "district": "Sonitpur",
    "category": "Garden",
    "g": "hills",
-   "lat": 26.62,
-   "lng": 92.798,
+   "lat": 26.6183,
+   "lng": 92.7936,
    "why": "Lakeside park in Tezpur with ancient carved stone relics",
    "tier": "gem",
    "months": [
@@ -1049,8 +1049,8 @@
    "district": "Sonitpur",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 26.87,
-   "lng": 92.45,
+   "lat": 26.8942,
+   "lng": 92.3458,
    "why": "Foothill forest on the Arunachal border with elephants and hornbills",
    "tier": "gem",
    "months": [
@@ -1065,8 +1065,8 @@
    "district": "Sonitpur",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 26.59,
-   "lng": 92.6,
+   "lat": 26.5147,
+   "lng": 92.6928,
    "why": "Grassland sanctuary on the Brahmaputra floodplain",
    "tier": "gem",
    "months": [
@@ -1224,8 +1224,8 @@
    "district": "Golaghat",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.6108,
-   "lng": 93.7256,
+   "lat": 26.6022,
+   "lng": 93.7311,
    "why": "Hilltop ruins of a 9th–10th century temple near Numaligarh",
    "tier": "gem",
    "months": [
@@ -1272,8 +1272,8 @@
    "district": "Nagaon",
    "category": "Satra",
    "g": "temple",
-   "lat": 26.44,
-   "lng": 92.79,
+   "lat": 26.3504,
+   "lng": 92.6796,
    "why": "Birthplace of Srimanta Sankardeva, father of Assamese Vaishnavism",
    "tier": "top",
    "months": [
@@ -1288,8 +1288,8 @@
    "district": "Nagaon",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.5994,
-   "lng": 92.9238,
+   "lat": 26.6101,
+   "lng": 92.9959,
    "why": "18th-century Durga temple on the Brahmaputra at Silghat",
    "tier": "gem",
    "months": [
@@ -1320,8 +1320,8 @@
    "district": "Dima Hasao",
    "category": "Hill station",
    "g": "hills",
-   "lat": 25.17,
-   "lng": 93.02,
+   "lat": 25.169,
+   "lng": 93.016,
    "why": "Assam's only hill station, with a lake and rolling blue hills",
    "tier": "top",
    "months": [
@@ -1336,8 +1336,8 @@
    "district": "Dima Hasao",
    "category": "Village",
    "g": "wildlife",
-   "lat": 25.13,
-   "lng": 93.03,
+   "lat": 25.1149,
+   "lng": 92.9437,
    "why": "Ridge village known for its mysterious autumn bird phenomenon",
    "tier": "top",
    "months": [
@@ -1383,8 +1383,8 @@
    "district": "Dima Hasao",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 25.3,
-   "lng": 93.17,
+   "lat": 25.2953,
+   "lng": 93.1394,
    "why": "Old Dimasa Kachari capital with a stone house and Ramchandi temple",
    "tier": "gem",
    "months": [
@@ -1479,8 +1479,8 @@
    "district": "Cachar",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 25.05,
-   "lng": 93.0,
+   "lat": 25.082,
+   "lng": 92.678,
    "why": "Forest on the Borail range with hoolock gibbons",
    "tier": "gem",
    "months": [
@@ -1559,8 +1559,8 @@
    "district": "Majuli",
    "category": "Satra",
    "g": "temple",
-   "lat": 26.96,
-   "lng": 94.23,
+   "lat": 26.9402,
+   "lng": 94.1238,
    "why": "Old satra with a museum of royal Ahom relics",
    "tier": "top",
    "months": [
@@ -1575,8 +1575,8 @@
    "district": "Majuli",
    "category": "Craft",
    "g": "culture",
-   "lat": 26.97,
-   "lng": 94.2,
+   "lat": 26.9613,
+   "lng": 94.2642,
    "why": "Centre of Majuli's famous mask-making tradition",
    "tier": "top",
    "months": [
@@ -1614,8 +1614,8 @@
    "district": "Majuli",
    "category": "Satra",
    "g": "temple",
-   "lat": 26.91,
-   "lng": 94.26,
+   "lat": 26.918,
+   "lng": 94.2667,
    "why": "Satra famed for its Raas Leela festival",
    "tier": "gem",
    "months": [
@@ -1709,8 +1709,8 @@
    "district": "Jorhat",
    "category": "Satra",
    "g": "temple",
-   "lat": 26.79,
-   "lng": 94.1,
+   "lat": 26.47,
+   "lng": 94.19,
    "why": "Prayer hall where a lamp is said to have burned since 1528",
    "tier": "gem",
    "months": [
@@ -1741,8 +1741,8 @@
    "district": "Jorhat",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.755,
-   "lng": 94.21,
+   "lat": 26.7326,
+   "lng": 94.2223,
    "why": "Colonial-era club with one of Asia's oldest golf courses",
    "tier": "gem",
    "months": [
@@ -1773,8 +1773,8 @@
    "district": "Sivasagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.978,
-   "lng": 94.628,
+   "lat": 26.967,
+   "lng": 94.619,
    "why": "Two-storey Ahom royal pavilion, one of Asia's oldest amphitheatres",
    "tier": "icon",
    "months": [
@@ -1789,8 +1789,8 @@
    "district": "Sivasagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.97,
-   "lng": 94.62,
+   "lat": 26.9663,
+   "lng": 94.6247,
    "why": "Seven-storey Ahom palace with underground floors",
    "tier": "top",
    "months": [
@@ -1805,8 +1805,8 @@
    "district": "Sivasagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.95,
-   "lng": 94.73,
+   "lat": 26.9366,
+   "lng": 94.7452,
    "why": "Ahom royal palace at the old capital Garhgaon",
    "tier": "top",
    "months": [
@@ -1853,8 +1853,8 @@
    "district": "Sivasagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 26.96,
-   "lng": 94.66,
+   "lat": 26.9504,
+   "lng": 94.5452,
    "why": "18th-century bridge carved from a single rock, still carrying traffic",
    "tier": "gem",
    "months": [
@@ -1941,8 +1941,8 @@
    "district": "Tinsukia",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 27.57,
-   "lng": 95.39,
+   "lat": 27.5767,
+   "lng": 95.3953,
    "why": "Wetland beside Dibru-Saikhowa, superb for winter birds",
    "tier": "top",
    "months": [
@@ -1969,8 +1969,8 @@
    "district": "Tinsukia",
    "category": "National park",
    "g": "wildlife",
-   "lat": 27.33,
-   "lng": 95.5,
+   "lat": 27.331,
+   "lng": 95.526,
    "why": "Lowland rainforest called the 'Amazon of the East'",
    "tier": "top",
    "months": [
@@ -2001,8 +2001,8 @@
    "district": "Tinsukia",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 27.29,
-   "lng": 95.74,
+   "lat": 27.3,
+   "lng": 95.7333,
    "why": "Starting point of the WWII Stilwell Road to China",
    "tier": "gem",
    "months": [
@@ -2017,8 +2017,8 @@
    "district": "Tinsukia",
    "category": "Temple",
    "g": "temple",
-   "lat": 27.48,
-   "lng": 95.35,
+   "lat": 27.3933,
+   "lng": 95.3178,
    "why": "Shiva temple hung with thousands of bells left by devotees",
    "tier": "gem",
    "months": [
@@ -2049,8 +2049,8 @@
    "district": "Dibrugarh",
    "category": "Bridge",
    "g": "water",
-   "lat": 27.41,
-   "lng": 94.77,
+   "lat": 27.4086,
+   "lng": 94.7603,
    "why": "India's longest rail-cum-road bridge, spanning the Brahmaputra",
    "tier": "top",
    "months": [
@@ -2145,8 +2145,8 @@
    "district": "Bajali",
    "category": "Craft village",
    "g": "culture",
-   "lat": 26.3949,
-   "lng": 91.2171,
+   "lat": 26.35,
+   "lng": 91.22,
    "why": "Centre of Assam's bell-metal craft, from plates to xorai",
    "tier": "gem",
    "months": [
@@ -2193,8 +2193,8 @@
    "district": "Dhubri",
    "category": "Craft village",
    "g": "culture",
-   "lat": 26.1,
-   "lng": 90.0,
+   "lat": 26.1011,
+   "lng": 89.9872,
    "why": "Terracotta and pottery village famous for its hathima clay figures",
    "tier": "gem",
    "months": [
@@ -2209,8 +2209,8 @@
    "district": "Dhubri",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.25,
-   "lng": 90.13,
+   "lat": 26.2143,
+   "lng": 90.1185,
    "why": "Major goddess temple of western Assam",
    "tier": "gem",
    "months": [
@@ -2225,8 +2225,8 @@
    "district": "Goalpara",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.1,
-   "lng": 90.55,
+   "lat": 26.0496,
+   "lng": 90.6322,
    "why": "Hilltop goddess temple in Goalpara district",
    "tier": "gem",
    "months": [
@@ -2241,8 +2241,8 @@
    "district": "Udalguri",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 26.79,
-   "lng": 91.73,
+   "lat": 26.8058,
+   "lng": 91.7403,
    "why": "Foothill sanctuary created to protect the pygmy hog and hispid hare",
    "tier": "gem",
    "months": [
@@ -2257,8 +2257,8 @@
    "district": "Nagaon",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 26.5,
-   "lng": 92.7,
+   "lat": 26.5067,
+   "lng": 92.7106,
    "why": "Floodplain grassland reviving its rhino population",
    "tier": "gem",
    "months": [
@@ -2289,8 +2289,8 @@
    "district": "Sivasagar",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 27.0,
-   "lng": 94.55,
+   "lat": 27.1219,
+   "lng": 94.5964,
    "why": "Wetland where winter ducks and geese gather in thousands",
    "tier": "gem",
    "months": [
@@ -2321,7 +2321,7 @@
    "district": "Tinsukia",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 27.47,
+   "lat": 27.53,
    "lng": 95.37,
    "why": "Small forest patches holding five primate species",
    "tier": "gem",
@@ -2337,8 +2337,8 @@
    "district": "Sribhumi",
    "category": "Wetland",
    "g": "water",
-   "lat": 24.65,
-   "lng": 92.45,
+   "lat": 24.6874,
+   "lng": 92.4431,
    "why": "Assam's largest wetland, farmed in winter and a lake in the rains",
    "tier": "gem",
    "months": [
@@ -2384,8 +2384,8 @@
    "district": "Kamrup Metropolitan",
    "category": "Lake",
    "g": "water",
-   "lat": 26.186,
-   "lng": 91.754,
+   "lat": 26.188,
+   "lng": 91.751,
    "why": "Ahom-era tank in central Guwahati with boating",
    "tier": "gem",
    "n": 122,
@@ -2400,7 +2400,7 @@
    "district": "Kamrup Metropolitan",
    "category": "Museum",
    "g": "culture",
-   "lat": 26.184,
+   "lat": 26.1915,
    "lng": 91.752,
    "why": "Planetarium and science shows in the city centre",
    "tier": "gem",
@@ -2416,8 +2416,8 @@
    "district": "Kamrup Metropolitan",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.135,
-   "lng": 91.8,
+   "lat": 26.1164,
+   "lng": 91.725,
    "why": "South Indian-style Balaji temple at Betkuchi",
    "tier": "gem",
    "n": 124,
@@ -2448,8 +2448,8 @@
    "district": "Kamrup",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.24,
-   "lng": 91.525,
+   "lat": 26.2427,
+   "lng": 91.5265,
    "why": "Hajo's hill temple, sacred to Hindus and Buddhists",
    "tier": "top",
    "n": 126,
@@ -2496,8 +2496,8 @@
    "district": "Biswanath",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.74,
-   "lng": 93.09,
+   "lat": 26.7249,
+   "lng": 92.9945,
    "why": "Ancient temple whose tank shelters rare black softshell turtles",
    "tier": "top",
    "n": 129,
@@ -2656,8 +2656,8 @@
    "district": "Jorhat",
    "category": "Tea estate",
    "g": "culture",
-   "lat": 26.77,
-   "lng": 94.17,
+   "lat": 26.725,
+   "lng": 94.229,
    "why": "Where Maniram Dewan grew Assam's first Indian-owned tea",
    "tier": "gem",
    "n": 139,
@@ -2688,8 +2688,8 @@
    "district": "Golaghat",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.62,
-   "lng": 93.94,
+   "lat": 26.71,
+   "lng": 93.96,
    "why": "Hill temple with roaming deer near Dergaon",
    "tier": "gem",
    "n": 141,
@@ -2736,8 +2736,8 @@
    "district": "Sivasagar",
    "category": "Temple",
    "g": "temple",
-   "lat": 26.995,
-   "lng": 94.645,
+   "lat": 26.9555,
+   "lng": 94.6242,
    "why": "Temple built by Rudra Singha for his mother Joymoti",
    "tier": "gem",
    "n": 144,
@@ -2768,8 +2768,8 @@
    "district": "Tinsukia",
    "category": "Museum",
    "g": "culture",
-   "lat": 27.3,
-   "lng": 95.66,
+   "lat": 27.28,
+   "lng": 95.68,
    "why": "India's first coal heritage museum and park",
    "tier": "top",
    "n": 146,
@@ -2902,7 +2902,7 @@
    "district": "Darrang",
    "category": "Town",
    "g": "culture",
-   "lat": 26.44,
+   "lat": 26.43,
    "lng": 92.03,
    "why": "Darrang's town, gateway to Orang",
    "tier": "gem",
@@ -3047,8 +3047,8 @@
    "district": "Chirang",
    "category": "River",
    "g": "water",
-   "lat": 26.58,
-   "lng": 90.62,
+   "lat": 26.638,
+   "lng": 90.476,
    "why": "Clear Bhutan-fed river with sandbars, a local picnic and Bodo festival spot",
    "tier": "gem",
    "months": [
@@ -3705,6 +3705,806 @@
    "lat": 26.6488,
    "lng": 92.7804,
    "why": "Small temple with a very large linga",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 204,
+   "name": "Ambari Archaeological Site",
+   "district": "Kamrup Metropolitan",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.1855,
+   "lng": 91.7535,
+   "why": "Excavated remains of ancient Guwahati, from the Shunga to the Ahom period",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 205,
+   "name": "Biswanath Shivalinga",
+   "district": "Biswanath",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.6615,
+   "lng": 93.1753,
+   "why": "Rock-cut Shiva linga in the riverbed at Biswanath, under water in the monsoon",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 206,
+   "name": "Ghuguha Dol",
+   "district": "Dhemaji",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.37,
+   "lng": 94.47,
+   "why": "An 18th-century Ahom temple in Dhemaji district",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Kanai Barasi Bowa Inscription",
+   "district": "Kamrup",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.2105,
+   "lng": 91.7425,
+   "why": "Rock inscription in North Guwahati recording the defeat of Bakhtiyar Khilji's army in 1206",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 208,
+   "name": "Umachal rock inscription",
+   "district": "Kamrup Metropolitan",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.1692,
+   "lng": 91.7174,
+   "why": "A 5th-century rock inscription on Nilachal hill, among the oldest found in Assam",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 209,
+   "name": "Ultapani Reserve Forest",
+   "district": "Kokrajhar",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 26.7002,
+   "lng": 90.2771,
+   "why": "Forest in the Manas reserve, named after a river that flows west to east",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 210,
+   "name": "Champawati Falls, Chapanala",
+   "district": "Nagaon",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 26.319,
+   "lng": 92.9113,
+   "why": "Waterfall in the Karbi foothills near Chapanala, also called Champawati Kunda",
+   "tier": "top",
+   "months": [
+    6,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Basudev Devalaya",
+   "district": "Nalbari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.4341,
+   "lng": 91.4083,
+   "why": "Vasudeva temple at Balikaria built by the Ahom king Sutanphaa",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 212,
+   "name": "Vishnu Dol, Sivasagar",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.9888,
+   "lng": 94.6341,
+   "why": "Ahom temple to Vishnu on the Sivasagar tank, beside the Sivadol",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 213,
+   "name": "Ghanashyam House (Nati Gosain Dol)",
+   "district": "Sivasagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.9503,
+   "lng": 94.618,
+   "why": "Early 18th-century brick monument to Ghanashyam, architect to the Ahom king Rudra Singha",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 214,
+   "name": "Maghnowa Dol",
+   "district": "Lakhimpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.9585,
+   "lng": 93.7985,
+   "why": "Ahom temple in North Lakhimpur, protected by the state",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 215,
+   "name": "Ek Patthar Ghar, Maibong",
+   "district": "Dima Hasao",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.3185,
+   "lng": 93.1299,
+   "why": "Kachari temple at Maibong shaped from a single boulder, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 216,
+   "name": "Gandhi Mandap, Guwahati",
+   "district": "Kamrup Metropolitan",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 26.1778,
+   "lng": 91.768,
+   "why": "Hilltop memorial to Gandhi on Sarania hill with a view of Guwahati",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 217,
+   "name": "Swahid Smarak Kshetra",
+   "district": "Kamrup Metropolitan",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 26.1079,
+   "lng": 91.6834,
+   "why": "Memorial park at Boragaon to the martyrs of the Assam agitation",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 218,
+   "name": "Khaspur Kachari Ruins",
+   "district": "Cachar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.9396,
+   "lng": 92.9314,
+   "why": "Brick palace, gates and temples of the last Kachari capital, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 219,
+   "name": "Bordol Temple, Biswanath",
+   "district": "Biswanath",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.6597,
+   "lng": 93.172,
+   "why": "Large Ahom-period brick temple, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 220,
+   "name": "Devi Dol, Gaurisagar",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.9476,
+   "lng": 94.5382,
+   "why": "Ahom temple to Durga on the bank of Gaurisagar tank, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Devi Dol, Sivasagar",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.989,
+   "lng": 94.6323,
+   "why": "Ahom temple to the goddess on the Sivasagar tank, beside the Sivadol",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 222,
+   "name": "Ganesh Temple, Hajo",
+   "district": "Kamrup",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.2361,
+   "lng": 91.534,
+   "why": "Temple of 1744 built by Pramatta Singha beside a boulder shaped like an elephant",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 223,
+   "name": "Sasoni Merbeel",
+   "district": "Dibrugarh",
+   "category": "Lake",
+   "g": "water",
+   "lat": 27.3156,
+   "lng": 95.2058,
+   "why": "Wetland run by villagers for boating and birdwatching near Naharkatia",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2–3 hrs"
+  },
+  {
+   "n": 224,
+   "name": "Chandra Bharati Hills, North Guwahati",
+   "district": "Kamrup Metropolitan",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 26.192,
+   "lng": 91.708,
+   "why": "Low hills on the Brahmaputra's north bank opposite Guwahati",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 225,
+   "name": "Jayantipur Bor Mosque, Kuwaritol",
+   "district": "Nagaon",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 26.5554,
+   "lng": 92.9326,
+   "why": "One of Assam's oldest mosques, mixing Islamic and Assamese building styles",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 226,
+   "name": "Moinbari Satra",
+   "district": "Barpeta",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.255,
+   "lng": 90.737,
+   "why": "Vaishnavite satra founded by Narayan Das Thakur Ata",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 227,
+   "name": "Rajbari, Abhayapuri",
+   "district": "Bongaigaon",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 26.332,
+   "lng": 90.667,
+   "why": "Palace of the Bijni kings at their third capital",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 228,
+   "name": "Sacred Heart Cathedral, Dibrugarh",
+   "district": "Dibrugarh",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 27.4793,
+   "lng": 94.9207,
+   "why": "Cathedral of the Catholic diocese of Dibrugarh",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 229,
+   "name": "Bolosan Monoliths",
+   "district": "Dima Hasao",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.2192,
+   "lng": 92.9077,
+   "why": "Group of carved hollow stone jars and monoliths in the Dima Hasao hills",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 230,
+   "name": "Derebara Monoliths",
+   "district": "Dima Hasao",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.36,
+   "lng": 92.95,
+   "why": "ASI-protected group of prehistoric monoliths",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Khartong Monoliths",
+   "district": "Dima Hasao",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.2511,
+   "lng": 92.8145,
+   "why": "ASI-protected group of prehistoric monoliths",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 232,
+   "name": "Kobak Monoliths",
+   "district": "Dima Hasao",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.2802,
+   "lng": 92.8152,
+   "why": "ASI-protected group of prehistoric monoliths near Kobak village",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 233,
+   "name": "Nambor - Doigrung Wildlife Sanctuary",
+   "district": "Golaghat",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 26.4185,
+   "lng": 93.8728,
+   "why": "A 97 sq km forest sanctuary 25 km from Golaghat town",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 234,
+   "name": "Piyali Phukanar Doul",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.8132,
+   "lng": 94.7313,
+   "why": "State-protected Ahom temple named after the officer Piyali Phukan",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 235,
+   "name": "Gorokhiya Doul",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.9339,
+   "lng": 94.7267,
+   "why": "State-protected Ahom temple",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "Hara Gauri Doul, Joysagar",
+   "district": "Sivasagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.9605,
+   "lng": 94.6213,
+   "why": "State-protected Ahom temple close to the Rangnath Dol",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 237,
+   "name": "Podumoni Than",
+   "district": "Lakhimpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.4107,
+   "lng": 94.1951,
+   "why": "Assamese Vaishnavite shrine in Lakhimpur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 238,
+   "name": "Govinda Temple, Hojai",
+   "district": "Hojai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.9654,
+   "lng": 92.8724,
+   "why": "Jagannath Govinda temple at Gauranagar, set up in 1928",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 239,
+   "name": "Moinaporia Namghar",
+   "district": "Jorhat",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.8,
+   "lng": 94.3,
+   "why": "Community prayer hall of the Assamese Vaishnavite tradition",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 240,
+   "name": "Chatrakar Devalaya",
+   "district": "Kamrup Metropolitan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.1956,
+   "lng": 91.7585,
+   "why": "Temple in Guwahati's old Uzan Bazar quarter",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 241,
+   "name": "Duargarila Rock Inscription",
+   "district": "Kamrup Metropolitan",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.1612,
+   "lng": 91.7109,
+   "why": "ASI-protected rock inscription on the Nilachal hill path",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 242,
+   "name": "Nehru Park, Guwahati",
+   "district": "Kamrup Metropolitan",
+   "category": "Park",
+   "g": "culture",
+   "lat": 26.1886,
+   "lng": 91.7472,
+   "why": "City park in Pan Bazaar, a short walk from the Brahmaputra riverfront",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 243,
+   "name": "East Karbi-Anglong Wildlife Sanctuary",
+   "district": "Karbi Anglong",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 25.92,
+   "lng": 93.3829,
+   "why": "A 222 sq km hill forest sanctuary, 35 km from Diphu",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 244,
+   "name": "Marat Longri Wildlife Sanctuary",
+   "district": "Karbi Anglong",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 25.9006,
+   "lng": 93.2842,
+   "why": "Wildlife sanctuary in the Karbi Anglong hills",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 245,
+   "name": "Madhab Than",
+   "district": "Nagaon",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.2,
+   "lng": 92.63,
+   "why": "Krishna shrine and pilgrim centre at Kampur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 246,
+   "name": "Puranigudam Jame Masjid",
+   "district": "Nagaon",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 26.366,
+   "lng": 92.7859,
+   "why": "Heritage mosque at Puranigudam that villagers of both faiths have protected",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 247,
+   "name": "Thetha Gohain Than",
+   "district": "Nalbari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.3324,
+   "lng": 91.4902,
+   "why": "Late 19th-century temple to the child Krishna at Dokoha",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 248,
+   "name": "Borpatra Tank",
+   "district": "Sivasagar",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 26.9258,
+   "lng": 94.6245,
+   "why": "State-protected Ahom-period tank",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 249,
+   "name": "Singri Hill Ruins",
+   "district": "Sonitpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.625,
+   "lng": 92.4866,
+   "why": "Scattered stone ruins on Singri hill by the Brahmaputra, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 250,
+   "name": "Dhandi Temple",
+   "district": "Biswanath",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.8499,
+   "lng": 93.6987,
+   "why": "ASI-protected Ahom temple near Biswanath Chariali",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 251,
+   "name": "Rangamati Idgah",
+   "district": "Kokrajhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.1392,
+   "lng": 90.0377,
+   "why": "Mughal-period prayer ground near the Rangamati mosque, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 252,
+   "name": "Vasudeva Doul",
+   "district": "Biswanath",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.863,
+   "lng": 93.7541,
+   "why": "State-protected Vaishnavite temple of the Ahom period",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Kameswar Temple, Hajo",
+   "district": "Kamrup",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.2352,
+   "lng": 91.5346,
+   "why": "ASI-protected Shiva temple on Hajo's hill of shrines",
    "tier": "gem",
    "months": [
     10,

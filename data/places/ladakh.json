@@ -290,8 +290,8 @@
    "district": "Leh",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.98,
-   "lng": 77.69,
+   "lat": 34.005,
+   "lng": 77.6847,
    "why": "Monastery on a rock by the Indus",
    "tier": "gem",
    "months": [
@@ -306,8 +306,8 @@
    "district": "Leh",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.99,
-   "lng": 77.64,
+   "lat": 33.9989,
+   "lng": 77.6308,
    "why": "Monastery of oracle festivals",
    "tier": "gem",
    "months": [
@@ -322,7 +322,7 @@
    "district": "Leh",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.03,
+   "lat": 33.9667,
    "lng": 77.8,
    "why": "Monastery cascading down a hill",
    "tier": "gem",
@@ -521,11 +521,11 @@
   {
    "n": 22,
    "name": "Khardung La",
-   "district": "Nubra",
+   "district": "Leh",
    "category": "Pass",
    "g": "hills",
-   "lat": 34.3106,
-   "lng": 77.6463,
+   "lat": 34.2783,
+   "lng": 77.6042,
    "why": "Famous high motorable pass to Nubra",
    "tier": "icon",
    "months": [
@@ -593,8 +593,8 @@
    "district": "Nubra",
    "category": "Village",
    "g": "culture",
-   "lat": 34.85,
-   "lng": 76.83,
+   "lat": 34.847,
+   "lng": 76.827,
    "why": "Balti village of apricots near the LoC",
    "tier": "top",
    "months": [
@@ -697,8 +697,8 @@
    "district": "Sham",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.224,
-   "lng": 77.175,
+   "lat": 34.2167,
+   "lng": 77.1667,
    "why": "11th-century temples of extraordinary murals",
    "tier": "icon",
    "months": [
@@ -720,8 +720,8 @@
    "district": "Sham",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.28,
-   "lng": 77.22,
+   "lat": 34.2767,
+   "lng": 77.215,
    "why": "Monastery with a golden Maitreya",
    "tier": "top",
    "months": [
@@ -774,8 +774,8 @@
    "district": "Sham",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.28,
-   "lng": 77.07,
+   "lat": 34.2692,
+   "lng": 77.1072,
    "why": "Secluded monastery in a gorge",
    "tier": "gem",
    "months": [
@@ -791,7 +791,7 @@
    "category": "Village",
    "g": "culture",
    "lat": 34.6,
-   "lng": 76.4,
+   "lng": 76.5,
    "why": "Brokpa villages of flower-crowned people",
    "tier": "gem",
    "months": [
@@ -853,8 +853,8 @@
    "district": "Changthang",
    "category": "Pass",
    "g": "hills",
-   "lat": 34.0152,
-   "lng": 77.9285,
+   "lat": 34.047,
+   "lng": 77.9305,
    "why": "High pass on the Pangong road",
    "tier": "top",
    "months": [
@@ -938,7 +938,7 @@
    "category": "Lake",
    "g": "wildlife",
    "lat": 33.3,
-   "lng": 78.0,
+   "lng": 77.9833,
    "why": "Salt lake of black-necked cranes",
    "tier": "top",
    "months": [
@@ -1001,8 +1001,8 @@
    "district": "Changthang",
    "category": "Village",
    "g": "hills",
-   "lat": 33.78,
-   "lng": 78.62,
+   "lat": 33.7974,
+   "lng": 78.5912,
    "why": "Pangong village of solar-powered homestays",
    "tier": "gem",
    "months": [
@@ -1017,8 +1017,8 @@
    "district": "Changthang",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.7,
-   "lng": 79.25,
+   "lat": 32.6931,
+   "lng": 79.2715,
    "why": "One of the world's highest motorable roads",
    "tier": "top",
    "months": [
@@ -1040,8 +1040,8 @@
    "district": "Changthang",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 32.97,
-   "lng": 78.26,
+   "lat": 32.9658,
+   "lng": 78.2534,
    "why": "Monastery on Tso Moriri",
    "tier": "gem",
    "months": [
@@ -1056,8 +1056,8 @@
    "district": "Drass",
    "category": "Memorial",
    "g": "heritage",
-   "lat": 34.43,
-   "lng": 75.75,
+   "lat": 34.4332,
+   "lng": 75.8058,
    "why": "Memorial facing Tololing and Tiger Hill",
    "tier": "icon",
    "months": [
@@ -1088,8 +1088,8 @@
    "district": "Kargil",
    "category": "Town",
    "g": "culture",
-   "lat": 34.56,
-   "lng": 76.13,
+   "lat": 34.5594,
+   "lng": 76.1256,
    "why": "Town on the Suru with a Balti museum",
    "tier": "gem",
    "months": [
@@ -1104,8 +1104,8 @@
    "district": "Kargil",
    "category": "Museum",
    "g": "culture",
-   "lat": 34.56,
-   "lng": 76.13,
+   "lat": 34.562,
+   "lng": 76.123,
    "why": "Museum of Central Asian trade goods",
    "tier": "gem",
    "months": [
@@ -1152,8 +1152,8 @@
    "district": "Kargil",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.96,
-   "lng": 76.35,
+   "lat": 34.0366,
+   "lng": 76.3731,
    "why": "Lonely monastery in a vast valley",
    "tier": "top",
    "months": [
@@ -1184,8 +1184,8 @@
    "district": "Zanskar",
    "category": "Town",
    "g": "culture",
-   "lat": 33.47,
-   "lng": 76.88,
+   "lat": 33.4639,
+   "lng": 76.8786,
    "why": "Capital of Zanskar",
    "tier": "top",
    "months": [
@@ -1200,8 +1200,8 @@
    "district": "Zanskar",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.51,
-   "lng": 76.88,
+   "lat": 33.5344,
+   "lng": 76.907,
    "why": "Zanskar's largest monastery",
    "tier": "top",
    "months": [
@@ -1216,8 +1216,8 @@
    "district": "Zanskar",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.25,
-   "lng": 77.18,
+   "lat": 33.2684,
+   "lng": 77.1795,
    "why": "Cliff-cave monastery reached on foot",
    "tier": "icon",
    "months": [
@@ -1232,7 +1232,7 @@
    "district": "Zanskar",
    "category": "Village",
    "g": "heritage",
-   "lat": 33.66,
+   "lat": 33.67,
    "lng": 76.98,
    "why": "Old royal palace village",
    "tier": "gem",
@@ -1271,8 +1271,8 @@
    "district": "Zanskar",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 33.49,
-   "lng": 76.96,
+   "lat": 33.5208,
+   "lng": 76.9858,
    "why": "Monastery above the Padum plain",
    "tier": "gem",
    "months": [
@@ -1287,8 +1287,8 @@
    "district": "Leh",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.13,
-   "lng": 77.53,
+   "lat": 34.1255,
+   "lng": 77.5263,
    "why": "Monastery above the airport",
    "tier": "gem",
    "months": [
@@ -1303,8 +1303,8 @@
    "district": "Leh",
    "category": "Monastery",
    "g": "buddhist",
-   "lat": 34.19,
-   "lng": 77.48,
+   "lat": 34.1864,
+   "lng": 77.4894,
    "why": "Monastery of the Phyang festival",
    "tier": "gem",
    "months": [
@@ -1319,8 +1319,8 @@
    "district": "Leh",
    "category": "Fort",
    "g": "heritage",
-   "lat": 34.15,
-   "lng": 77.57,
+   "lat": 34.1581,
+   "lng": 77.5697,
    "why": "Dogra fort with a museum",
    "tier": "gem",
    "months": [
@@ -1332,7 +1332,7 @@
   {
    "n": 61,
    "name": "Saser Kangri",
-   "district": "Leh",
+   "district": "Nubra",
    "category": "Peak",
    "g": "hills",
    "lat": 34.867,
@@ -1440,11 +1440,11 @@
   {
    "n": 66,
    "name": "Mentok Kangri",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 32.9,
-   "lng": 78.3,
+   "lat": 32.8958,
+   "lng": 78.2251,
    "why": "Peak above Tso Moriri",
    "tier": "gem",
    "months": [
@@ -1463,7 +1463,7 @@
   {
    "n": 67,
    "name": "Lamayuru to Chilling",
-   "district": "Leh",
+   "district": "Sham",
    "category": "Trek",
    "g": "hills",
    "lat": 34.16,
@@ -1485,7 +1485,7 @@
   {
    "n": 68,
    "name": "Padum to Darcha",
-   "district": "Kargil",
+   "district": "Zanskar",
    "category": "Trek",
    "g": "hills",
    "lat": 33.2,
@@ -1507,11 +1507,11 @@
   {
    "n": 69,
    "name": "Phugtal Monastery",
-   "district": "Kargil",
+   "district": "Zanskar",
    "category": "Trek",
    "g": "hills",
-   "lat": 33.2,
-   "lng": 77.07,
+   "lat": 33.2684,
+   "lng": 77.1795,
    "why": "Monastery built into a cliff cave in Zanskar",
    "tier": "top",
    "months": [
@@ -1529,7 +1529,7 @@
   {
    "n": 70,
    "name": "Rumtse to Tso Moriri",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Trek",
    "g": "hills",
    "lat": 33.3,
@@ -1574,7 +1574,7 @@
   {
    "n": 72,
    "name": "Nubra Valley Trek",
-   "district": "Leh",
+   "district": "Nubra",
    "category": "Trek",
    "g": "hills",
    "lat": 34.6,
@@ -1597,7 +1597,7 @@
   {
    "n": 73,
    "name": "Zanskar Sumdo",
-   "district": "Kargil",
+   "district": "Zanskar",
    "category": "Trek",
    "g": "hills",
    "lat": 33.15,
@@ -1619,11 +1619,11 @@
   {
    "n": 74,
    "name": "Marsimik La",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Pass",
    "g": "hills",
-   "lat": 34.11,
-   "lng": 78.57,
+   "lat": 34.0933,
+   "lng": 78.6178,
    "why": "One of the world's highest motorable passes, near Pangong",
    "tier": "gem",
    "months": [
@@ -1642,7 +1642,7 @@
   {
    "n": 75,
    "name": "Wari La",
-   "district": "Leh",
+   "district": "Nubra",
    "category": "Pass",
    "g": "hills",
    "lat": 34.29,
@@ -1686,11 +1686,11 @@
   {
    "n": 77,
    "name": "Fotu La",
-   "district": "Leh",
+   "district": "Kargil",
    "category": "Pass",
    "g": "hills",
-   "lat": 34.26,
-   "lng": 76.52,
+   "lat": 34.2892,
+   "lng": 76.7015,
    "why": "Highest pass on the Srinagar–Leh road, above Lamayuru",
    "tier": "gem",
    "months": [
@@ -1730,11 +1730,11 @@
   {
    "n": 79,
    "name": "Shingo La",
-   "district": "Kargil",
+   "district": "Zanskar",
    "category": "Pass",
    "g": "hills",
-   "lat": 32.8,
-   "lng": 77.25,
+   "lat": 32.9089,
+   "lng": 77.1997,
    "why": "Pass on the Lahaul–Zanskar road, now with a tunnel being built",
    "tier": "top",
    "months": [
@@ -1752,7 +1752,7 @@
   {
    "n": 80,
    "name": "Changthang Wildlife Sanctuary",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Trek",
    "g": "hills",
    "lat": 33.5,
@@ -1775,7 +1775,7 @@
   {
    "n": 81,
    "name": "Zanskar Valley (Padum)",
-   "district": "Kargil",
+   "district": "Zanskar",
    "category": "Trek",
    "g": "hills",
    "lat": 33.47,
@@ -1797,11 +1797,11 @@
   {
    "n": 82,
    "name": "Lungser Kangri",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Summit trek",
    "g": "hills",
-   "lat": 32.87,
-   "lng": 78.13,
+   "lat": 32.9325,
+   "lng": 78.4571,
    "why": "Highest peak of the Rupshu, above Tso Moriri",
    "tier": "gem",
    "months": [
@@ -1820,7 +1820,7 @@
   {
    "n": 83,
    "name": "Chamser Kangri",
-   "district": "Leh",
+   "district": "Changthang",
    "category": "Summit trek",
    "g": "hills",
    "lat": 32.9,
@@ -1843,7 +1843,7 @@
   {
    "n": 84,
    "name": "Mamostong Kangri",
-   "district": "Leh",
+   "district": "Nubra",
    "category": "Peak",
    "g": "hills",
    "lat": 35.142,
@@ -1888,8 +1888,8 @@
    "district": "Leh",
    "category": "Pass",
    "g": "hills",
-   "lat": 33.98,
-   "lng": 77.3,
+   "lat": 34.0417,
+   "lng": 77.3625,
    "why": "Pass on the Markha valley route above Rumbak",
    "tier": "gem",
    "months": [
@@ -2297,6 +2297,278 @@
    "lat": 34.322,
    "lng": 76.988,
    "why": "Old royal village with a ruined fort and a self-arisen Avalokiteshvara",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 112,
+   "name": "Kanika Chorten, Sani",
+   "district": "Zanskar",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 33.5054,
+   "lng": 76.81,
+   "why": "Stupa at Sani dated by tradition to the Kushan king Kanishka",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 113,
+   "name": "Mig La",
+   "district": "Changthang",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 32.8661,
+   "lng": 79.0716,
+   "why": "Pass near Fukche crossed by the world's highest motorable road, finished by the BRO",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 114,
+   "name": "Mushkoh Valley",
+   "district": "Drass",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 34.43,
+   "lng": 75.66,
+   "why": "High valley west of Drass where wild tulips flower in summer",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 115,
+   "name": "Parkachik Glacier",
+   "district": "Kargil",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 34.0587,
+   "lng": 76.0008,
+   "why": "Ice-fall of the Nun-Kun massif that drops into the Suru River by the road",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 116,
+   "name": "Shafat Glacier",
+   "district": "Kargil",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 33.9984,
+   "lng": 76.1361,
+   "why": "A 14 km glacier flowing from the Nun-Kun massif",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 117,
+   "name": "Jama Masjid, Leh",
+   "district": "Leh",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.165,
+   "lng": 77.5855,
+   "why": "Sunni mosque of 1666–67 at the head of the main bazaar, since rebuilt",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 118,
+   "name": "Siachen Glacier",
+   "district": "Leh",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 35.1986,
+   "lng": 77.2014,
+   "why": "Among the longest glaciers outside the polar regions; entry is controlled by the Army",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 119,
+   "name": "Sumda Chun Monastery",
+   "district": "Sham",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.1337,
+   "lng": 77.1538,
+   "why": "Remote monastery with murals of the Alchi school, restored after a World Monuments listing",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 120,
+   "name": "Central Asian Museum, Leh",
+   "district": "Leh",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 34.1653,
+   "lng": 77.5848,
+   "why": "Four-storey museum on Leh's caravan trade, built in the old Tsas Soma garden",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 121,
+   "name": "Maitreya Statue, Diskit",
+   "district": "Nubra",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 34.543,
+   "lng": 77.564,
+   "why": "32 m statue of the future Buddha facing down the Shyok valley, below Diskit gompa",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 122,
+   "name": "Tisseru Stupa",
+   "district": "Leh",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 34.1816,
+   "lng": 77.584,
+   "why": "Ruined multi-storey mud stupa from about the 11th century, protected by the ASI",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 123,
+   "name": "Stakrimo Monastery",
+   "district": "Zanskar",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 33.4557,
+   "lng": 76.8691,
+   "why": "Small hillside monastery in Zanskar",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 124,
+   "name": "Kangju Kangri",
+   "district": "Changthang",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 33.7233,
+   "lng": 78.5283,
+   "why": "At 6,725 m, the highest peak of the Pangong range",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 125,
+   "name": "Mount Gya",
+   "district": "Changthang",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 32.5304,
+   "lng": 78.3951,
+   "why": "A 6,795 m peak where Ladakh, Himachal and Tibet meet",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 126,
+   "name": "Jama Masjid, Padum",
+   "district": "Zanskar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 33.4626,
+   "lng": 76.8796,
+   "why": "Main mosque of Padum, home of Zanskar's Muslim community",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 127,
+   "name": "Mulbekh Rock Sculptures",
+   "district": "Kargil",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.3784,
+   "lng": 76.3665,
+   "why": "ASI-protected rock carvings by the Kargil–Leh road",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 128,
+   "name": "Shila Waterfall",
+   "district": "Zanskar",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 33.4318,
+   "lng": 76.898,
+   "why": "Waterfall at Shila village near Padum",
    "tier": "gem",
    "months": [
     5,

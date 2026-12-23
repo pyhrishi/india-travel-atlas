@@ -113,8 +113,8 @@
    "district": "Puducherry",
    "category": "Church",
    "g": "heritage",
-   "lat": 11.936,
-   "lng": 79.834,
+   "lat": 11.933,
+   "lng": 79.8306,
    "why": "17th-century cathedral",
    "tier": "gem",
    "months": [
@@ -319,8 +319,8 @@
    "district": "Puducherry",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 11.95,
-   "lng": 79.74,
+   "lat": 11.955,
+   "lng": 79.745,
    "why": "Bird-rich lake",
    "tier": "gem",
    "months": [
@@ -391,8 +391,8 @@
    "district": "Karaikal",
    "category": "Temple",
    "g": "temple",
-   "lat": 10.92,
-   "lng": 79.84,
+   "lat": 10.9238,
+   "lng": 79.8322,
    "why": "Temple of the woman saint",
    "tier": "gem",
    "months": [
@@ -423,8 +423,8 @@
    "district": "Karaikal",
    "category": "Beach",
    "g": "coast",
-   "lat": 10.91,
-   "lng": 79.85,
+   "lat": 10.918,
+   "lng": 79.853,
    "why": "Quiet beach town",
    "tier": "gem",
    "months": [
@@ -455,8 +455,8 @@
    "district": "Mahe",
    "category": "Church",
    "g": "heritage",
-   "lat": 11.7,
-   "lng": 75.54,
+   "lat": 11.7011,
+   "lng": 75.5367,
    "why": "Shrine with a big October feast",
    "tier": "gem",
    "months": [
@@ -570,6 +570,262 @@
    "lat": 11.9408,
    "lng": 79.83,
    "why": "Old Vishnu temple of Puducherry's Tamil quarter",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 33,
+   "name": "Kailasanathar Temple, Karaikal",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9237,
+   "lng": 79.8328,
+   "why": "Shiva temple facing the shrine of the poet-saint Karaikal Ammaiyar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 34,
+   "name": "Our Lady of Angels Church, Karaikal",
+   "district": "Karaikal",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 10.9169,
+   "lng": 79.8342,
+   "why": "Karaikal's oldest church; the present Neo-Gothic building dates from 1822",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 35,
+   "name": "Eden Beach",
+   "district": "Puducherry",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 11.8747,
+   "lng": 79.8157,
+   "why": "Blue Flag beach at Chinna Veerampattinam, lined with coconut groves",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2–3 hrs"
+  },
+  {
+   "n": 36,
+   "name": "Sengazhuneer Amman Temple",
+   "district": "Puducherry",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.8942,
+   "lng": 79.8242,
+   "why": "Fishing-village temple known for its August car festival",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 37,
+   "name": "St. Andrew's Church, Puducherry",
+   "district": "Puducherry",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 11.9317,
+   "lng": 79.7944,
+   "why": "Reddiarpalayam church first built in Gothic style in 1745 by Kanakaraya Mudali",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 38,
+   "name": "Aayiram Kaliamman Temple",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9237,
+   "lng": 79.8299,
+   "why": "Old temple whose Kali image is carved from wood",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 39,
+   "name": "Nallambal Lake",
+   "district": "Karaikal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 10.944,
+   "lng": 79.736,
+   "why": "The only man-made lake in Karaikal district",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 40,
+   "name": "Nithyakalyana Perumal Temple, Karaikal",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9231,
+   "lng": 79.8324,
+   "why": "Vishnu temple across the Chandra Theertham tank from the Ammaiyar temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 41,
+   "name": "Rajacholeeswarar Temple",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.8709,
+   "lng": 79.8273,
+   "why": "Shiva temple at Thirumalairayanpattinam",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 42,
+   "name": "Thanthondreeswarar Temple, Nedungadu",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9676,
+   "lng": 79.7714,
+   "why": "Chola-built Shiva temple, a protected monument since 1971",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 43,
+   "name": "Puducherry Science Centre & Planetarium",
+   "district": "Puducherry",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 11.9517,
+   "lng": 79.8079,
+   "why": "Science galleries and a planetarium at Lawspet",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 44,
+   "name": "Romain Rolland Library",
+   "district": "Puducherry",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 11.9342,
+   "lng": 79.8351,
+   "why": "Public library founded by the French in 1827",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 45,
+   "name": "Velrampet Lake",
+   "district": "Puducherry",
+   "category": "Lake",
+   "g": "water",
+   "lat": 11.9111,
+   "lng": 79.7982,
+   "why": "City lake near Mudaliarpet",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 46,
+   "name": "Uppalam Harbour Beach",
+   "district": "Puducherry",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 11.9073,
+   "lng": 79.8308,
+   "why": "Beach by the harbour south of the old town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 47,
+   "name": "Ekambareswarar Temple, Karaikal",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9341,
+   "lng": 79.7432,
+   "why": "ASI-protected Shiva temple in Karaikal district",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 48,
+   "name": "Swayambunathaswamy Temple",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9681,
+   "lng": 79.7713,
+   "why": "ASI-protected Shiva temple in Karaikal district",
    "tier": "gem",
    "months": [
     10,

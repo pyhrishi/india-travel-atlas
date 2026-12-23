@@ -162,7 +162,7 @@
    "district": "Amritsar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 31.63,
+   "lat": 31.6269,
    "lng": 74.86,
    "why": "Restored fort with shows and food",
    "tier": "top",
@@ -234,8 +234,8 @@
    "district": "Amritsar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 31.635,
-   "lng": 74.825,
+   "lat": 31.6339,
+   "lng": 74.8356,
    "why": "Indo-Saracenic college campus",
    "tier": "gem",
    "months": [
@@ -326,8 +326,8 @@
    "district": "Tarn Taran",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 31.45,
-   "lng": 74.93,
+   "lat": 31.4554,
+   "lng": 74.9258,
    "why": "Gurdwara with the largest sarovar",
    "tier": "top",
    "months": [
@@ -402,8 +402,8 @@
    "district": "Rupnagar",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 31.23,
-   "lng": 76.5,
+   "lat": 31.235,
+   "lng": 76.4988,
    "why": "Birthplace of the Khalsa, home of Hola Mohalla",
    "tier": "icon",
    "months": [
@@ -421,8 +421,8 @@
    "district": "Rupnagar",
    "category": "Museum",
    "g": "culture",
-   "lat": 31.24,
-   "lng": 76.5,
+   "lat": 31.2319,
+   "lng": 76.5025,
    "why": "Moshe Safdie's museum of Sikh history",
    "tier": "icon",
    "months": [
@@ -437,8 +437,8 @@
    "district": "Rupnagar",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 31.18,
-   "lng": 76.57,
+   "lat": 31.1821,
+   "lng": 76.5635,
    "why": "Riverside gurdwara for ash immersion",
    "tier": "gem",
    "months": [
@@ -524,8 +524,8 @@
    "district": "Fatehgarh Sahib",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 30.65,
-   "lng": 76.39,
+   "lat": 30.6472,
+   "lng": 76.3931,
    "why": "Gurdwara of the martyrdom of the younger Sahibzadas",
    "tier": "top",
    "months": [
@@ -540,8 +540,8 @@
    "district": "Fatehgarh Sahib",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.63,
-   "lng": 76.38,
+   "lat": 30.6363,
+   "lng": 76.3972,
    "why": "Mughal garden and baths",
    "tier": "gem",
    "months": [
@@ -556,8 +556,8 @@
    "district": "Fatehgarh Sahib",
    "category": "Dargah",
    "g": "temple",
-   "lat": 30.64,
-   "lng": 76.4,
+   "lat": 30.655,
+   "lng": 76.3919,
    "why": "Shrine of Sheikh Ahmad Sirhindi",
    "tier": "gem",
    "months": [
@@ -572,8 +572,8 @@
    "district": "Fatehgarh Sahib",
    "category": "Heritage",
    "g": "buddhist",
-   "lat": 30.79,
-   "lng": 76.38,
+   "lat": 30.7839,
+   "lng": 76.3889,
    "why": "Buddhist stupa site and museum",
    "tier": "gem",
    "months": [
@@ -588,8 +588,8 @@
    "district": "Patiala",
    "category": "Fort",
    "g": "heritage",
-   "lat": 30.33,
-   "lng": 76.4,
+   "lat": 30.3243,
+   "lng": 76.4008,
    "why": "Fort palace of the Patiala royals",
    "tier": "top",
    "months": [
@@ -612,8 +612,8 @@
    "district": "Patiala",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.34,
-   "lng": 76.39,
+   "lat": 30.3065,
+   "lng": 76.3961,
    "why": "Mirror palace with a museum of medals",
    "tier": "top",
    "months": [
@@ -628,8 +628,8 @@
    "district": "Patiala",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 30.34,
-   "lng": 76.4,
+   "lat": 30.3471,
+   "lng": 76.3961,
    "why": "Patiala's main gurdwara",
    "tier": "gem",
    "months": [
@@ -692,8 +692,8 @@
    "district": "Patiala",
    "category": "Fort",
    "g": "heritage",
-   "lat": 30.36,
-   "lng": 76.46,
+   "lat": 30.3638,
+   "lng": 76.4708,
    "why": "Moated fort near Patiala",
    "tier": "gem",
    "months": [
@@ -772,8 +772,8 @@
    "district": "Jalandhar",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.33,
-   "lng": 75.58,
+   "lat": 31.3436,
+   "lng": 75.5831,
    "why": "Shakti Peetha with a tank",
    "tier": "gem",
    "months": [
@@ -820,8 +820,8 @@
    "district": "Kapurthala",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 31.38,
-   "lng": 75.38,
+   "lat": 31.3743,
+   "lng": 75.3919,
    "why": "French-style palace (Sainik School)",
    "tier": "top",
    "months": [
@@ -836,8 +836,8 @@
    "district": "Kapurthala",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 31.38,
-   "lng": 75.39,
+   "lat": 31.369,
+   "lng": 75.381,
    "why": "Mosque modelled on Marrakesh's Koutoubia",
    "tier": "top",
    "months": [
@@ -852,8 +852,8 @@
    "district": "Kapurthala",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 31.4,
-   "lng": 75.3,
+   "lat": 31.42,
+   "lng": 75.37,
    "why": "Ramsar wetland",
    "tier": "gem",
    "months": [
@@ -879,8 +879,8 @@
    "district": "Kapurthala",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 31.21,
-   "lng": 75.2,
+   "lat": 31.2132,
+   "lng": 75.1985,
    "why": "Where Guru Nanak received enlightenment",
    "tier": "top",
    "months": [
@@ -927,8 +927,8 @@
    "district": "Jalandhar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 31.02,
-   "lng": 75.79,
+   "lat": 31.0117,
+   "lng": 75.7898,
    "why": "Ranjit Singh's fort, now police academy",
    "tier": "gem",
    "months": [
@@ -975,8 +975,8 @@
    "district": "Bathinda",
    "category": "Fort",
    "g": "heritage",
-   "lat": 30.21,
-   "lng": 74.93,
+   "lat": 30.2081,
+   "lng": 74.9375,
    "why": "One of India's oldest forts",
    "tier": "top",
    "months": [
@@ -991,8 +991,8 @@
    "district": "Bathinda",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 29.98,
-   "lng": 75.08,
+   "lat": 29.9869,
+   "lng": 75.0786,
    "why": "One of the five Takhts at Talwandi Sabo",
    "tier": "top",
    "months": [
@@ -1090,8 +1090,8 @@
    "district": "Firozpur",
    "category": "Memorial",
    "g": "heritage",
-   "lat": 30.95,
-   "lng": 74.61,
+   "lat": 30.9336,
+   "lng": 74.6118,
    "why": "Gurdwara honouring the 21 of Saragarhi",
    "tier": "gem",
    "months": [
@@ -1106,8 +1106,8 @@
    "district": "Firozpur",
    "category": "Memorial",
    "g": "heritage",
-   "lat": 30.93,
-   "lng": 74.66,
+   "lat": 30.8628,
+   "lng": 74.8167,
    "why": "Museum of the 1845 battles",
    "tier": "gem",
    "months": [
@@ -1122,8 +1122,8 @@
    "district": "Ludhiana",
    "category": "Culture",
    "g": "culture",
-   "lat": 30.8,
-   "lng": 75.95,
+   "lat": 30.762,
+   "lng": 75.821,
    "why": "Home of the 'rural Olympics'",
    "tier": "gem",
    "months": [
@@ -1138,8 +1138,8 @@
    "district": "Malerkotla",
    "category": "Town",
    "g": "heritage",
-   "lat": 30.53,
-   "lng": 75.88,
+   "lat": 30.5167,
+   "lng": 75.8833,
    "why": "Town of the nawab who protested the Sahibzadas' execution",
    "tier": "gem",
    "months": [
@@ -1247,8 +1247,8 @@
    "district": "Pathankot",
    "category": "Lake",
    "g": "water",
-   "lat": 32.44,
-   "lng": 75.73,
+   "lat": 32.4425,
+   "lng": 75.7286,
    "why": "Large reservoir on the Ravi",
    "tier": "gem",
    "months": [
@@ -1279,8 +1279,8 @@
    "district": "Pathankot",
    "category": "Caves",
    "g": "temple",
-   "lat": 32.4,
-   "lng": 75.71,
+   "lat": 32.4251,
+   "lng": 75.733,
    "why": "Pandava cave temples on the Ravi",
    "tier": "gem",
    "months": [
@@ -1547,7 +1547,7 @@
    "district": "Jalandhar",
    "category": "Church",
    "g": "heritage",
-   "lat": 31.3,
+   "lat": 31.2879,
    "lng": 75.62,
    "why": "1847 cantonment cathedral, seat of the Jalandhar diocese",
    "tier": "gem",
@@ -1563,8 +1563,8 @@
    "district": "Jalandhar",
    "category": "Museum",
    "g": "heritage",
-   "lat": 31.44,
-   "lng": 75.5,
+   "lat": 31.4339,
+   "lng": 75.5058,
    "why": "Large freedom-struggle memorial and museum on the Jalandhar–Amritsar highway",
    "tier": "gem",
    "months": [
@@ -1595,8 +1595,8 @@
    "district": "Patiala",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.33,
-   "lng": 76.4,
+   "lat": 30.3362,
+   "lng": 76.3942,
    "why": "Maharaja Bhupinder Singh's 1936 temple to Kali on the Mall Road",
    "tier": "gem",
    "months": [
@@ -1627,8 +1627,8 @@
    "district": "Tarn Taran",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 31.41,
-   "lng": 75.1,
+   "lat": 31.4239,
+   "lng": 75.0977,
    "why": "Village of Guru Angad Dev, where Gurmukhi script was developed",
    "tier": "gem",
    "months": [
@@ -1767,8 +1767,8 @@
    "district": "Amritsar",
    "category": "Dhaba",
    "g": "culture",
-   "lat": 31.628,
-   "lng": 74.878,
+   "lat": 31.6306,
+   "lng": 74.8764,
    "why": "Dhaba in the old-city lanes, serving dal since 1916",
    "tier": "top",
    "months": [
@@ -2422,6 +2422,598 @@
     3
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 137,
+   "name": "Jahaz Haveli (Todar Mal), Fatehgarh Sahib",
+   "district": "Fatehgarh Sahib",
+   "category": "Haveli",
+   "g": "heritage",
+   "lat": 30.637,
+   "lng": 76.394,
+   "why": "17th-century house of Todar Mal, who arranged the cremation of Guru Gobind Singh's sons",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 138,
+   "name": "Maisar Khana Temple",
+   "district": "Bathinda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.032,
+   "lng": 75.24,
+   "why": "Temple to Durga and Jwala Ji, 29 km from Bathinda, with two large fairs each year",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 139,
+   "name": "Tombs of Ustad and Shagird, Talania",
+   "district": "Fatehgarh Sahib",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 30.63,
+   "lng": 76.39,
+   "why": "Two Mughal tombs near Sirhind known as the master's and the pupil's",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 140,
+   "name": "Gurdwara Sann Sahib, Basarke",
+   "district": "Amritsar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.5773,
+   "lng": 74.7727,
+   "why": "Basarke gurdwara where Guru Amar Das is said to have retreated",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 141,
+   "name": "Mata Lal Devi Mandir, Amritsar",
+   "district": "Amritsar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.6373,
+   "lng": 74.8611,
+   "why": "Temple whose tunnels and mirrored halls recreate the Vaishno Devi climb",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 142,
+   "name": "Clock Tower, Ludhiana",
+   "district": "Ludhiana",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 30.9166,
+   "lng": 75.8483,
+   "why": "Clock tower opened in 1906 for Queen Victoria's jubilee",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 143,
+   "name": "Gurudwara Jand Sahib",
+   "district": "Faridkot",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.6892,
+   "lng": 74.5272,
+   "why": "Gurdwara linked to Guru Gobind Singh, 25 km west of Faridkot",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 144,
+   "name": "Firozpur Headworks",
+   "district": "Firozpur",
+   "category": "Dam",
+   "g": "water",
+   "lat": 30.9915,
+   "lng": 74.5516,
+   "why": "Barrage of the 1920s on the Sutlej that fed canals now split by the border",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 145,
+   "name": "Chhota Ghallughara Memorial",
+   "district": "Gurdaspur",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 31.9697,
+   "lng": 75.4761,
+   "why": "Ten-acre memorial at Kahnuwan to the Sikhs killed in the massacre of 1746",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 146,
+   "name": "Gurdwara Nabha Sahib, Zirakpur",
+   "district": "SAS Nagar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.635,
+   "lng": 76.798,
+   "why": "Zirakpur gurdwara where Guru Tegh Bahadur's head was rested in 1675",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 147,
+   "name": "Gurdwara Kandh Sahib, Batala",
+   "district": "Gurdaspur",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.8068,
+   "lng": 75.204,
+   "why": "Holds a crooked mud wall that Guru Nanak sat beside at his wedding in 1487",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 148,
+   "name": "Bhai Vir Singh Memorial House",
+   "district": "Amritsar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 31.6439,
+   "lng": 74.8756,
+   "why": "House of the poet Bhai Vir Singh, with his books, belongings and garden",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 149,
+   "name": "Gurdwara Mehdiana Sahib",
+   "district": "Ludhiana",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.674,
+   "lng": 75.4266,
+   "why": "Gurdwara with life-size sculptures of episodes from Sikh history, near Jagraon",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 150,
+   "name": "Payal Fort",
+   "district": "Ludhiana",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.7233,
+   "lng": 76.0578,
+   "why": "Fort built in 1771 by Maharaja Amar Singh of Patiala",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 151,
+   "name": "Namdhari Shaheedi Smarak, Malerkotla",
+   "district": "Malerkotla",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 30.5284,
+   "lng": 75.899,
+   "why": "Museum and memorial to Namdhari Sikhs blown from cannons in 1872",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 152,
+   "name": "Lachhman Jhula, Patiala",
+   "district": "Patiala",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.3063,
+   "lng": 76.3967,
+   "why": "Suspension footbridge over the lake of the Sheesh Mahal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 153,
+   "name": "Baoli Sahib, Goindwal",
+   "district": "Tarn Taran",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.3642,
+   "lng": 75.1447,
+   "why": "Stepwell of 84 steps dug by Guru Amar Das, the first Sikh pilgrimage site",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 154,
+   "name": "Baradari, Batala",
+   "district": "Gurdaspur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.8142,
+   "lng": 75.2125,
+   "why": "Pavilion set in a large tank by Maharaja Sher Singh, also called Jal Mahal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 155,
+   "name": "Sunet Mound, Ludhiana",
+   "district": "Ludhiana",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.8837,
+   "lng": 75.806,
+   "why": "Mound that yielded thousands of Yaudheya seals and coins",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 156,
+   "name": "Gagan Ji Ka Tilla",
+   "district": "Hoshiarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.9264,
+   "lng": 75.7403,
+   "why": "Hill temple reached by several hundred steps in the Shivalik foothills",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "Tomb of Bahadur Khan, Behlolpur",
+   "district": "Ludhiana",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.9021,
+   "lng": 76.3006,
+   "why": "Mughal nobleman's tomb in a village with several of the period",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 158,
+   "name": "Gurdwara Mata Sunder Kaur, Mohali",
+   "district": "SAS Nagar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.7015,
+   "lng": 76.713,
+   "why": "Marks a halt of Mata Sundari on the way to Delhi after leaving Anandpur Sahib",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 159,
+   "name": "Julfa Mata Temple, Nangal",
+   "district": "Rupnagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.38,
+   "lng": 76.378,
+   "why": "Hindu goddess temple at Nangal with a Shiva shrine at its entrance",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Suraj Kund, Sunam",
+   "district": "Sangrur",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 30.13,
+   "lng": 75.817,
+   "why": "Ruined tank and site of a destroyed sun temple outside Sunam",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 161,
+   "name": "Gurdwara Nagiana Sahib, Udoke",
+   "district": "Amritsar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.735,
+   "lng": 75.1786,
+   "why": "Shrine at Udoke near Batala set up by Sant Chuggat Singh",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 162,
+   "name": "Gurdwara Naulakha Sahib",
+   "district": "Fatehgarh Sahib",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.53,
+   "lng": 76.4,
+   "why": "Gurdwara at Naulakha village on the Patiala–Sirhind road",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 163,
+   "name": "Noor Mosque, Qadian",
+   "district": "Gurdaspur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 31.8279,
+   "lng": 75.3779,
+   "why": "Ahmadiyya mosque of 1910 in the Darul Uloom quarter",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 164,
+   "name": "Damsal Dam",
+   "district": "Hoshiarpur",
+   "category": "Dam",
+   "g": "water",
+   "lat": 31.67,
+   "lng": 75.95,
+   "why": "Earth-fill dam at Mehingrowal in the Kandi hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 165,
+   "name": "Bir Bunerheri Wildlife Sanctuary",
+   "district": "Patiala",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 30.19,
+   "lng": 76.46,
+   "why": "One of the small \"bir\" forest reserves around Patiala, 662 hectares",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 166,
+   "name": "Masol Fossil Site",
+   "district": "SAS Nagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.8333,
+   "lng": 76.8333,
+   "why": "Shivalik site north of Chandigarh with fossils from the end of the Pliocene",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 167,
+   "name": "Bir Aishvan Wildlife Sanctuary",
+   "district": "Sangrur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 30.242,
+   "lng": 75.84,
+   "why": "A 264-hectare reserve 3 km from Sangrur, protected since 1952",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 168,
+   "name": "Gurdwara Guptsar Sahib, Chhattiana",
+   "district": "Sri Muktsar Sahib",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.3165,
+   "lng": 74.6755,
+   "why": "Gurdwara on the edge of Chhattiana village",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 169,
+   "name": "Mughal Bridge, Dakhni",
+   "district": "Jalandhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.1717,
+   "lng": 75.4163,
+   "why": "Mughal bridge on the old imperial road, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 170,
+   "name": "Ram Bagh Gate, Amritsar",
+   "district": "Amritsar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.6363,
+   "lng": 74.8788,
+   "why": "The one original gate left of Maharaja Ranjit Singh's city wall",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 171,
+   "name": "Sirhindi Gate, Patiala",
+   "district": "Patiala",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.335,
+   "lng": 76.4062,
+   "why": "One of the old gates of Patiala's walled city",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 172,
+   "name": "Kos Minar, Shampur",
+   "district": "Jalandhar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 31.0758,
+   "lng": 75.6497,
+   "why": "Mughal milestone tower on the old Delhi–Lahore road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 173,
+   "name": "Raj Rajeshwari Temple, Sangrur",
+   "district": "Sangrur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.2466,
+   "lng": 75.8483,
+   "why": "Goddess temple of the former Jind rulers' town",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

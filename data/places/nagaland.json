@@ -87,8 +87,8 @@
    "district": "Kohima",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 25.665,
-   "lng": 94.107,
+   "lat": 25.6676,
+   "lng": 94.1029,
    "why": "Graves on the tennis-court battlefield of 1944",
    "tier": "icon",
    "months": [
@@ -103,8 +103,8 @@
    "district": "Kohima",
    "category": "Village",
    "g": "culture",
-   "lat": 25.625,
-   "lng": 94.09,
+   "lat": 25.6162,
+   "lng": 94.1146,
    "why": "Morungs of every Naga tribe, home of the Hornbill Festival",
    "tier": "icon",
    "months": [
@@ -134,7 +134,7 @@
    "category": "Village",
    "g": "culture",
    "lat": 25.65,
-   "lng": 94.02,
+   "lng": 94.033,
    "why": "India's first green village, of terraced fields and stone gates",
    "tier": "icon",
    "months": [
@@ -161,8 +161,8 @@
    "district": "Kohima",
    "category": "Valley",
    "g": "hills",
-   "lat": 25.56,
-   "lng": 94.07,
+   "lat": 25.5533,
+   "lng": 94.0671,
    "why": "Rolling green valley of bamboo grass and summer lilies",
    "tier": "icon",
    "months": [
@@ -199,8 +199,8 @@
    "district": "Kohima",
    "category": "Museum",
    "g": "culture",
-   "lat": 25.68,
-   "lng": 94.11,
+   "lat": 25.685,
+   "lng": 94.1049,
    "why": "Naga ornaments, weapons and a log drum",
    "tier": "top",
    "months": [
@@ -215,8 +215,8 @@
    "district": "Kohima",
    "category": "Church",
    "g": "heritage",
-   "lat": 25.66,
-   "lng": 94.11,
+   "lat": 25.6525,
+   "lng": 94.1048,
    "why": "Large cathedral with a carved wooden crucifix",
    "tier": "gem",
    "months": [
@@ -263,8 +263,8 @@
    "district": "Kohima",
    "category": "Village",
    "g": "culture",
-   "lat": 25.66,
-   "lng": 94.06,
+   "lat": 25.6736,
+   "lng": 94.0625,
    "why": "Village with views of Kohima",
    "tier": "gem",
    "months": [
@@ -295,8 +295,8 @@
    "district": "Kohima",
    "category": "Village",
    "g": "culture",
-   "lat": 25.61,
-   "lng": 94.13,
+   "lat": 25.6063,
+   "lng": 94.1271,
    "why": "Old Angami village on the Dzukou road",
    "tier": "gem",
    "months": [
@@ -311,8 +311,8 @@
    "district": "Kohima",
    "category": "Viewpoint",
    "g": "hills",
-   "lat": 25.64,
-   "lng": 94.1,
+   "lat": 25.6481,
+   "lng": 94.0725,
    "why": "Forest walk to Kohima views",
    "tier": "gem",
    "months": [
@@ -333,8 +333,8 @@
    "district": "Kohima",
    "category": "Village",
    "g": "culture",
-   "lat": 25.58,
-   "lng": 94.15,
+   "lat": 25.5607,
+   "lng": 94.1463,
    "why": "Large Angami village and Dzukou trailhead",
    "tier": "gem",
    "months": [
@@ -349,8 +349,8 @@
    "district": "Mokokchung",
    "category": "Town",
    "g": "culture",
-   "lat": 26.33,
-   "lng": 94.52,
+   "lat": 26.32,
+   "lng": 94.5,
    "why": "Ao Naga cultural heart",
    "tier": "top",
    "months": [
@@ -365,8 +365,8 @@
    "district": "Mokokchung",
    "category": "Village",
    "g": "culture",
-   "lat": 26.26,
-   "lng": 94.48,
+   "lat": 26.2635,
+   "lng": 94.4123,
    "why": "Village of Ao legends and views",
    "tier": "gem",
    "months": [
@@ -381,8 +381,8 @@
    "district": "Mokokchung",
    "category": "Village",
    "g": "culture",
-   "lat": 26.3,
-   "lng": 94.53,
+   "lat": 26.3167,
+   "lng": 94.5333,
    "why": "Oldest and largest Ao village",
    "tier": "top",
    "months": [
@@ -397,8 +397,8 @@
    "district": "Mokokchung",
    "category": "Village",
    "g": "culture",
-   "lat": 26.28,
-   "lng": 94.45,
+   "lat": 26.3933,
+   "lng": 94.5364,
    "why": "Tourist village of Ao legends and a lake",
    "tier": "gem",
    "months": [
@@ -413,8 +413,8 @@
    "district": "Mokokchung",
    "category": "Village",
    "g": "culture",
-   "lat": 26.31,
-   "lng": 94.43,
+   "lat": 26.458,
+   "lng": 94.639,
    "why": "Village of the Moatsu festival",
    "tier": "gem",
    "months": [
@@ -494,7 +494,7 @@
    "category": "Town",
    "g": "culture",
    "lat": 26.1,
-   "lng": 94.26,
+   "lng": 94.27,
    "why": "Lotha Naga town and Mount Tiyi",
    "tier": "gem",
    "months": [
@@ -547,8 +547,8 @@
    "district": "Wokha",
    "category": "Village",
    "g": "wildlife",
-   "lat": 26.15,
-   "lng": 94.22,
+   "lat": 26.2595,
+   "lng": 94.321,
    "why": "Village that turned from hunters to falcon guardians",
    "tier": "top",
    "months": [
@@ -579,8 +579,8 @@
    "district": "Zunheboto",
    "category": "Town",
    "g": "culture",
-   "lat": 25.97,
-   "lng": 94.52,
+   "lat": 26.0146,
+   "lng": 94.5264,
    "why": "Sumi Naga hill town",
    "tier": "gem",
    "months": [
@@ -643,8 +643,8 @@
    "district": "Phek",
    "category": "Lake",
    "g": "water",
-   "lat": 25.6,
-   "lng": 94.8,
+   "lat": 25.5954,
+   "lng": 94.793,
    "why": "Foot-shaped lake in the Patkai hills",
    "tier": "top",
    "months": [
@@ -713,8 +713,8 @@
    "district": "Phek",
    "category": "Village",
    "g": "culture",
-   "lat": 25.53,
-   "lng": 94.34,
+   "lat": 25.5142,
+   "lng": 94.2083,
    "why": "Ancestral village of Naga migration legend",
    "tier": "gem",
    "months": [
@@ -752,8 +752,8 @@
    "district": "Kiphire",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 25.7,
-   "lng": 94.95,
+   "lat": 25.8255,
+   "lng": 94.9544,
    "why": "Remote forest below Saramati",
    "tier": "gem",
    "months": [
@@ -816,8 +816,8 @@
    "district": "Chumoukedima",
    "category": "Town",
    "g": "hills",
-   "lat": 25.79,
-   "lng": 93.78,
+   "lat": 25.8064,
+   "lng": 93.7786,
    "why": "Foothill town with views and old government seat",
    "tier": "gem",
    "months": [
@@ -864,8 +864,8 @@
    "district": "Peren",
    "category": "National park",
    "g": "wildlife",
-   "lat": 25.5,
-   "lng": 93.5,
+   "lat": 25.56,
+   "lng": 93.45,
    "why": "Forests of hoolock gibbons and hornbills",
    "tier": "top",
    "months": [
@@ -880,8 +880,8 @@
    "district": "Peren",
    "category": "Village",
    "g": "hills",
-   "lat": 25.5,
-   "lng": 93.73,
+   "lat": 25.554,
+   "lng": 93.7406,
    "why": "Zeliang village of misty hills",
    "tier": "gem",
    "months": [
@@ -928,8 +928,8 @@
    "district": "Tseminyu",
    "category": "Town",
    "g": "culture",
-   "lat": 25.93,
-   "lng": 94.21,
+   "lat": 25.9247,
+   "lng": 94.2149,
    "why": "Rengma Naga town",
    "tier": "gem",
    "months": [
@@ -1017,6 +1017,326 @@
     4
    ],
    "time": "Full day"
+  },
+  {
+   "n": 56,
+   "name": "Diezephe Craft Village",
+   "district": "Chumoukedima",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.821,
+   "lng": 93.704,
+   "why": "Village near Dimapur for wood carving, cane and bamboo work and handloom weaving",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 57,
+   "name": "Kikruma",
+   "district": "Phek",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.579,
+   "lng": 94.211,
+   "why": "Chakhesang village known for zabo farming, which harvests rain for terraced fields",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 58,
+   "name": "Kohima Village (Bara Basti)",
+   "district": "Kohima",
+   "category": "Village",
+   "g": "culture",
+   "lat": 25.677,
+   "lng": 94.112,
+   "why": "Large Angami village above the town, entered through a carved ceremonial gate",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 59,
+   "name": "Nagaland Zoological Park",
+   "district": "Chumoukedima",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 25.8534,
+   "lng": 93.7243,
+   "why": "The state's largest zoo, 176 hectares inside the Rangapahar forest",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 60,
+   "name": "Ministers' Hill Baptist Church",
+   "district": "Kohima",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 25.6566,
+   "lng": 94.0931,
+   "why": "One of the oldest Angami Baptist congregations; the present church opened in 2002",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 61,
+   "name": "Sanctuary Falls, Khonoma",
+   "district": "Kohima",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.5918,
+   "lng": 94.0133,
+   "why": "Waterfall inside the community-run Khonoma nature and tragopan sanctuary",
+   "tier": "top",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 62,
+   "name": "Damant Memorial, Khonoma",
+   "district": "Kohima",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.6541,
+   "lng": 94.0221,
+   "why": "Khonoma memorial to G. H. Damant, the British officer killed here in 1879",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 63,
+   "name": "Changtongya",
+   "district": "Mokokchung",
+   "category": "Village",
+   "g": "culture",
+   "lat": 26.57,
+   "lng": 94.7,
+   "why": "Ao town where migrating Amur falcons roost in October and November",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 64,
+   "name": "Hong Kong Market, Dimapur",
+   "district": "Dimapur",
+   "category": "Market",
+   "g": "culture",
+   "lat": 25.906,
+   "lng": 93.727,
+   "why": "Market for clothes and electronics brought in through the Myanmar border",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 65,
+   "name": "Impur",
+   "district": "Mokokchung",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 26.39,
+   "lng": 94.549,
+   "why": "Hilltop centre of the Ao Baptist mission, which moved here in 1894",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 66,
+   "name": "Kiphire",
+   "district": "Kiphire",
+   "category": "Town",
+   "g": "hills",
+   "lat": 25.899,
+   "lng": 94.781,
+   "why": "District town used as the base for Mount Saramati and Fakim",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 67,
+   "name": "Kohima Stone (Gambhir Singh's Stone)",
+   "district": "Kohima",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 25.669,
+   "lng": 94.107,
+   "why": "Stone inscription set up by the Manipuri king Gambhir Singh in 1833",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 68,
+   "name": "Langpangkong Range",
+   "district": "Mokokchung",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 26.48,
+   "lng": 94.66,
+   "why": "Ao Naga hill range between the Dikhu and Milak valleys",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 69,
+   "name": "Meluri",
+   "district": "Phek",
+   "category": "Town",
+   "g": "hills",
+   "lat": 25.684,
+   "lng": 94.626,
+   "why": "Main town of the Pochury Nagas, on the way to Shilloi Lake",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 70,
+   "name": "Teyozwü Hill, Viswema",
+   "district": "Kohima",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 25.5603,
+   "lng": 94.1253,
+   "why": "Hill west of Viswema that people climb before dawn for the sunrise",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 71,
+   "name": "Chathe Valley",
+   "district": "Chumoukedima",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 25.7069,
+   "lng": 93.8593,
+   "why": "Farmland and foothills drained by the Chathe River",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 72,
+   "name": "Centre for Music & Performing Arts, Jotsoma",
+   "district": "Kohima",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 25.6635,
+   "lng": 94.0751,
+   "why": "Music centre at Jotsoma with a hall and a gallery of Naga contemporary art",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 73,
+   "name": "Sakhrie Park",
+   "district": "Kohima",
+   "category": "Park",
+   "g": "culture",
+   "lat": 25.655,
+   "lng": 94.1058,
+   "why": "City park of 2016 on a reclaimed landslide-prone slope",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 74,
+   "name": "Loho Lake",
+   "district": "Phek",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.4968,
+   "lng": 94.2292,
+   "why": "Natural lake on the Manipur border, 4 km from Khezhakeno",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 75,
+   "name": "Grave of Lt H. Forbes, Sechuma",
+   "district": "Kohima",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 25.6937,
+   "lng": 94.0348,
+   "why": "ASI-protected grave of a British lieutenant from the Naga campaigns",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
   }
  ],
  "festivals": [

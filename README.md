@@ -1,6 +1,6 @@
 # India Travel Atlas
 
-The best places in every Indian state and union territory (7,800+ places, 235 trails), on one interactive map. Built with Claude.
+The best places in every Indian state and union territory (8,500+ places, 235 trails), on one interactive map. Built with Claude.
 
 **Install on iPhone:** open the site in Safari, tap Share, then **Add to Home Screen**. It opens full-screen and works offline.
 

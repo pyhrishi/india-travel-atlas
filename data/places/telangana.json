@@ -222,8 +222,8 @@
    "district": "Hyderabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 17.34,
-   "lng": 78.49,
+   "lat": 17.3439,
+   "lng": 78.5041,
    "why": "Lace-like stucco tombs of the nobles",
    "tier": "top",
    "months": [
@@ -370,8 +370,8 @@
    "district": "Rangareddy",
    "category": "Culture",
    "g": "culture",
-   "lat": 17.452,
-   "lng": 78.38,
+   "lat": 17.451,
+   "lng": 78.377,
    "why": "Crafts village",
    "tier": "gem",
    "months": [
@@ -440,8 +440,8 @@
    "district": "Hyderabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 17.38,
-   "lng": 78.38,
+   "lat": 17.3761,
+   "lng": 78.3781,
    "why": "Pavilion of the court dancer",
    "tier": "gem",
    "months": [
@@ -456,7 +456,7 @@
    "district": "Rangareddy",
    "category": "Lake",
    "g": "water",
-   "lat": 17.38,
+   "lat": 17.3833,
    "lng": 78.3,
    "why": "Old reservoir",
    "tier": "gem",
@@ -488,8 +488,8 @@
    "district": "Rangareddy",
    "category": "Monument",
    "g": "temple",
-   "lat": 17.2,
-   "lng": 78.26,
+   "lat": 17.186,
+   "lng": 78.3332,
    "why": "216-ft statue of Ramanuja",
    "tier": "top",
    "months": [
@@ -504,8 +504,8 @@
    "district": "Yadadri Bhuvanagiri",
    "category": "Fort",
    "g": "heritage",
-   "lat": 17.51,
-   "lng": 78.89,
+   "lat": 17.5157,
+   "lng": 78.8927,
    "why": "Fort on an egg-shaped monolith",
    "tier": "top",
    "months": [
@@ -526,8 +526,8 @@
    "district": "Yadadri Bhuvanagiri",
    "category": "Temple",
    "g": "temple",
-   "lat": 17.59,
-   "lng": 78.94,
+   "lat": 17.5864,
+   "lng": 78.9461,
    "why": "Rebuilt stone temple of Narasimha",
    "tier": "top",
    "months": [
@@ -598,8 +598,8 @@
    "district": "Mulugu",
    "category": "Lake",
    "g": "water",
-   "lat": 18.15,
-   "lng": 80.06,
+   "lat": 18.1483,
+   "lng": 80.0769,
    "why": "Lake with suspension bridges and islands",
    "tier": "top",
    "months": [
@@ -614,8 +614,8 @@
    "district": "Mulugu",
    "category": "Waterfall",
    "g": "water",
-   "lat": 18.31,
-   "lng": 80.68,
+   "lat": 18.4761,
+   "lng": 80.5,
    "why": "Telangana's Niagara",
    "tier": "top",
    "months": [
@@ -637,8 +637,8 @@
    "district": "Mulugu",
    "category": "Temple",
    "g": "culture",
-   "lat": 18.3,
-   "lng": 80.17,
+   "lat": 18.3192,
+   "lng": 80.2435,
    "why": "Site of Asia's largest tribal fair",
    "tier": "top",
    "months": [
@@ -669,8 +669,8 @@
    "district": "Mulugu",
    "category": "Lake",
    "g": "water",
-   "lat": 18.25,
-   "lng": 79.95,
+   "lat": 18.2385,
+   "lng": 79.9398,
    "why": "Kakatiya-era lake near the temple",
    "tier": "gem",
    "months": [
@@ -717,8 +717,8 @@
    "district": "Hanumakonda",
    "category": "Temple",
    "g": "temple",
-   "lat": 17.9943,
-   "lng": 79.5691,
+   "lat": 17.9949,
+   "lng": 79.5828,
    "why": "Lake temple of the goddess",
    "tier": "gem",
    "months": [
@@ -733,8 +733,8 @@
    "district": "Warangal",
    "category": "Lake",
    "g": "water",
-   "lat": 17.9498,
-   "lng": 79.9835,
+   "lat": 17.9528,
+   "lng": 80.0014,
    "why": "Kakatiya lake in forest",
    "tier": "top",
    "months": [
@@ -749,8 +749,8 @@
    "district": "Hanumakonda",
    "category": "Garden",
    "g": "culture",
-   "lat": 17.9943,
-   "lng": 79.5691,
+   "lat": 17.9909,
+   "lng": 79.5886,
    "why": "Garden with musical fountain",
    "tier": "gem",
    "months": [
@@ -765,8 +765,8 @@
    "district": "Jayashankar Bhupalpally",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.22,
-   "lng": 79.85,
+   "lat": 18.31,
+   "lng": 79.872,
    "why": "Kakatiya temple group",
    "tier": "gem",
    "months": [
@@ -781,8 +781,8 @@
    "district": "Bhadradri Kothagudem",
    "category": "Temple",
    "g": "temple",
-   "lat": 17.668,
-   "lng": 80.893,
+   "lat": 17.6669,
+   "lng": 80.8826,
    "why": "Rama temple on the Godavari",
    "tier": "top",
    "months": [
@@ -813,8 +813,8 @@
    "district": "Bhadradri Kothagudem",
    "category": "Temple",
    "g": "temple",
-   "lat": 17.8,
-   "lng": 80.8,
+   "lat": 17.932,
+   "lng": 80.896,
    "why": "Site of Sita's abduction legend",
    "tier": "gem",
    "months": [
@@ -829,8 +829,8 @@
    "district": "Khammam",
    "category": "Fort",
    "g": "heritage",
-   "lat": 17.25,
-   "lng": 80.15,
+   "lat": 17.245,
+   "lng": 80.1467,
    "why": "Hill fort of mixed styles",
    "tier": "gem",
    "months": [
@@ -861,8 +861,8 @@
    "district": "Nalgonda",
    "category": "Monument",
    "g": "buddhist",
-   "lat": 16.5776,
-   "lng": 79.3193,
+   "lat": 16.5756,
+   "lng": 79.3117,
    "why": "Buddhist heritage theme park",
    "tier": "gem",
    "months": [
@@ -986,8 +986,8 @@
    "district": "Nagarkurnool",
    "category": "Waterfall",
    "g": "water",
-   "lat": 16.32,
-   "lng": 78.86,
+   "lat": 16.2661,
+   "lng": 78.8564,
    "why": "Falls in the Nallamala",
    "tier": "gem",
    "months": [
@@ -1024,8 +1024,8 @@
    "district": "Nagarkurnool",
    "category": "Temple",
    "g": "temple",
-   "lat": 16.43,
-   "lng": 78.68,
+   "lat": 16.3701,
+   "lng": 78.7247,
    "why": "Hill temple",
    "tier": "gem",
    "months": [
@@ -1063,8 +1063,8 @@
    "district": "Adilabad",
    "category": "Waterfall",
    "g": "water",
-   "lat": 19.3,
-   "lng": 78.4,
+   "lat": 19.3431,
+   "lng": 78.3869,
    "why": "Falls near Kuntala",
    "tier": "gem",
    "months": [
@@ -1108,8 +1108,8 @@
    "district": "Nirmal",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.88,
-   "lng": 77.95,
+   "lat": 18.8778,
+   "lng": 77.9564,
    "why": "Temple of learning on the Godavari",
    "tier": "top",
    "months": [
@@ -1195,8 +1195,8 @@
    "district": "Mancherial",
    "category": "Fort",
    "g": "heritage",
-   "lat": 18.96,
-   "lng": 79.4,
+   "lat": 18.9503,
+   "lng": 79.4148,
    "why": "Forest fort",
    "tier": "gem",
    "months": [
@@ -1217,8 +1217,8 @@
    "district": "Jayashankar Bhupalpally",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.81,
-   "lng": 79.91,
+   "lat": 18.8114,
+   "lng": 79.9067,
    "why": "Temple at the Godavari–Pranahita confluence",
    "tier": "gem",
    "months": [
@@ -1233,8 +1233,8 @@
    "district": "Karimnagar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 18.47,
-   "lng": 79.09,
+   "lat": 18.4208,
+   "lng": 79.0426,
    "why": "Fort above the Manair",
    "tier": "gem",
    "months": [
@@ -1336,8 +1336,8 @@
    "district": "Medak",
    "category": "Church",
    "g": "heritage",
-   "lat": 18.034,
-   "lng": 78.27,
+   "lat": 18.0537,
+   "lng": 78.2671,
    "why": "One of Asia's largest cathedrals",
    "tier": "top",
    "months": [
@@ -1352,8 +1352,8 @@
    "district": "Medak",
    "category": "Fort",
    "g": "heritage",
-   "lat": 18.04,
-   "lng": 78.26,
+   "lat": 18.0436,
+   "lng": 78.255,
    "why": "Kakatiya hill fort",
    "tier": "gem",
    "months": [
@@ -1368,8 +1368,8 @@
    "district": "Medak",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 18.15,
-   "lng": 78.25,
+   "lat": 18.125,
+   "lng": 78.2,
    "why": "Lake and forest",
    "tier": "gem",
    "months": [
@@ -1400,8 +1400,8 @@
    "district": "Nizamabad",
    "category": "Temple",
    "g": "temple",
-   "lat": 18.66,
-   "lng": 78.1,
+   "lat": 18.5869,
+   "lng": 78.2063,
    "why": "Fort and the 'Khajuraho of Telangana' at Dichpally",
    "tier": "gem",
    "months": [
@@ -1416,8 +1416,8 @@
    "district": "Kamareddy",
    "category": "Lake",
    "g": "water",
-   "lat": 18.2,
-   "lng": 77.9,
+   "lat": 18.2025,
+   "lng": 77.9239,
    "why": "Nizam-era reservoir",
    "tier": "gem",
    "months": [
@@ -1464,8 +1464,8 @@
    "district": "Yadadri Bhuvanagiri",
    "category": "Fort",
    "g": "heritage",
-   "lat": 17.16,
-   "lng": 78.8,
+   "lat": 17.1822,
+   "lng": 78.8025,
    "why": "Hill fort ruins",
    "tier": "gem",
    "months": [
@@ -1534,8 +1534,8 @@
    "district": "Jangaon",
    "category": "Craft village",
    "g": "culture",
-   "lat": 17.78,
-   "lng": 79.25,
+   "lat": 17.689,
+   "lng": 79.118,
    "why": "Village of sheet-metal artisans known for embossed brass since Kakatiya times",
    "tier": "gem",
    "months": [
@@ -1573,8 +1573,8 @@
    "district": "Kumuram Bheem Asifabad",
    "category": "Dam",
    "g": "water",
-   "lat": 19.33,
-   "lng": 79.15,
+   "lat": 19.4333,
+   "lng": 79.2239,
    "why": "Forest-ringed reservoir near Asifabad",
    "tier": "gem",
    "months": [
@@ -1605,8 +1605,8 @@
    "district": "Medchal-Malkajgiri",
    "category": "Lake",
    "g": "water",
-   "lat": 17.6,
-   "lng": 78.57,
+   "lat": 17.61,
+   "lng": 78.563,
    "why": "Nizam-era lake with a deer park, popular for weekend drives",
    "tier": "gem",
    "months": [
@@ -1643,8 +1643,8 @@
    "district": "Peddapalli",
    "category": "Fort",
    "g": "heritage",
-   "lat": 18.6,
-   "lng": 79.55,
+   "lat": 18.583,
+   "lng": 79.533,
    "why": "Kakatiya-era hill fort with herb-rich forest trails",
    "tier": "gem",
    "months": [
@@ -1723,8 +1723,8 @@
    "district": "Suryapet",
    "category": "Buddhist site",
    "g": "buddhist",
-   "lat": 17.32,
-   "lng": 79.58,
+   "lat": 17.419,
+   "lng": 79.468,
    "why": "Hilltop stupa and monastery on a hill shaped like a serpent's hood, 1st c. BCE–4th c. CE",
    "tier": "top",
    "months": [
@@ -1739,8 +1739,8 @@
    "district": "Suryapet",
    "category": "Temple",
    "g": "heritage",
-   "lat": 17.11,
-   "lng": 79.63,
+   "lat": 17.1697,
+   "lng": 79.5822,
    "why": "Kakatiya-era Shiva temples with fine pillar carvings",
    "tier": "gem",
    "months": [
@@ -1819,8 +1819,8 @@
    "district": "Mahabubabad",
    "category": "Temple",
    "g": "temple",
-   "lat": 17.51,
-   "lng": 80.0,
+   "lat": 17.525,
+   "lng": 80.0014,
    "why": "9th-century temple to the fierce ten-armed Veerabhadra; huge Shivratri jatra",
    "tier": "gem",
    "months": [
@@ -1835,8 +1835,8 @@
    "district": "Mahabubnagar",
    "category": "Fort",
    "g": "heritage",
-   "lat": 16.77,
-   "lng": 77.85,
+   "lat": 16.7586,
+   "lng": 77.7888,
    "why": "Qutb Shahi hill fort with seven gates above the Koilsagar plains",
    "tier": "gem",
    "months": [
@@ -1921,8 +1921,8 @@
    "district": "Jogulamba Gadwal",
    "category": "Dam",
    "g": "water",
-   "lat": 16.33,
-   "lng": 77.7,
+   "lat": 16.3375,
+   "lng": 77.7044,
    "why": "Priyadarshini Jurala dam on the Krishna, Telangana's first big reservoir on it",
    "tier": "gem",
    "months": [
@@ -1937,8 +1937,8 @@
    "district": "Jayashankar Bhupalpally",
    "category": "Hike",
    "g": "hills",
-   "lat": 18.23,
-   "lng": 79.82,
+   "lat": 18.2564,
+   "lng": 79.8181,
    "why": "Rock shelters with prehistoric paintings",
    "tier": "gem",
    "months": [
@@ -1981,8 +1981,8 @@
    "district": "Rangareddy",
    "category": "National park",
    "g": "wildlife",
-   "lat": 17.35,
-   "lng": 78.33,
+   "lat": 17.3552,
+   "lng": 78.3382,
    "why": "Small deciduous forest on Hyderabad's western edge",
    "tier": "gem",
    "months": [
@@ -2909,8 +2909,8 @@
    "district": "Suryapet",
    "category": "Temple",
    "g": "temple",
-   "lat": 16.72,
-   "lng": 79.82,
+   "lat": 17.3278,
+   "lng": 79.5711,
    "why": "Old temple of a calm, seated Narasimha",
    "tier": "top",
    "months": [
@@ -3574,6 +3574,470 @@
     3
    ],
    "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Rudreshwara Temple, Kondapak",
+   "district": "Siddipet",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.9766,
+   "lng": 78.8582,
+   "why": "A 12th-century Kakatiya Shiva temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 208,
+   "name": "Utnur Fort",
+   "district": "Adilabad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.3781,
+   "lng": 78.7689,
+   "why": "Gond kings' mud-and-brick fort, protected by the state",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 209,
+   "name": "Jain Reliefs, Padmakshi Gutta",
+   "district": "Hanumakonda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.9933,
+   "lng": 79.5675,
+   "why": "Jain figures carved in the rock on Padmakshi hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 210,
+   "name": "Trikuta Temples, Katakshapur",
+   "district": "Hanumakonda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.0989,
+   "lng": 79.8072,
+   "why": "Kakatiya temples beside a village tank on the Mulugu road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 211,
+   "name": "Errum Manzil, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.4194,
+   "lng": 78.455,
+   "why": "Hilltop palace of about 1870, once with some 150 rooms",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 212,
+   "name": "Kotilingala",
+   "district": "Jagtial",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.8597,
+   "lng": 79.1975,
+   "why": "Satavahana town by the Godavari where the dynasty's earliest coins were found",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 213,
+   "name": "Khilashapur Fort",
+   "district": "Jangaon",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.7963,
+   "lng": 79.2279,
+   "why": "Fort linked to the 17th-century folk hero Sarvai Papanna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 214,
+   "name": "Zaffergadh Fort",
+   "district": "Jangaon",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.7742,
+   "lng": 79.4828,
+   "why": "Hill fort above Zaffergadh village, protected by the state",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 215,
+   "name": "Pratapagiri Fort",
+   "district": "Jayashankar Bhupalpally",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.6394,
+   "lng": 80.0073,
+   "why": "Kakatiya hill fort in the forest above the Godavari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 216,
+   "name": "Epiphany Cathedral, Dornakal",
+   "district": "Mahabubabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.4458,
+   "lng": 80.1569,
+   "why": "Cathedral of 1939 blending church, temple and mosque forms",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 217,
+   "name": "Papahareshwar Temple, Kadile",
+   "district": "Nirmal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1333,
+   "lng": 78.2072,
+   "why": "Shiva temple by a stream below a wooded hill, near Dilawarpur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 218,
+   "name": "Tomb of Mah Laqa Bai Chanda",
+   "district": "Medchal-Malkajgiri",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.4659,
+   "lng": 78.5597,
+   "why": "Garden tomb of the poet and courtesan Mah Laqa Bai, near Moula Ali hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 219,
+   "name": "Wonderla Hyderabad",
+   "district": "Rangareddy",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.217,
+   "lng": 78.529,
+   "why": "Amusement and water park off the Outer Ring Road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 220,
+   "name": "State Gallery of Art, Hyderabad",
+   "district": "Rangareddy",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.4366,
+   "lng": 78.3977,
+   "why": "Government gallery of modern Indian art at Madhapur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Sir Ronald Ross Building, Begumpet",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.4458,
+   "lng": 78.4722,
+   "why": "House where Ronald Ross found the malaria parasite in a mosquito in 1897",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 222,
+   "name": "Molangur Fort",
+   "district": "Karimnagar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.3025,
+   "lng": 79.3333,
+   "why": "Hill fort on a granite dome between Karimnagar and Warangal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 223,
+   "name": "Lakshmi Narasimha Temple, Bejjanki",
+   "district": "Siddipet",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.249,
+   "lng": 79.0131,
+   "why": "Narasimha temple built against a rock hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Mahadev Temple, Gudihathnur",
+   "district": "Adilabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.5306,
+   "lng": 78.515,
+   "why": "State-protected Shiva temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 225,
+   "name": "Mahadev Temple, Sadarpur",
+   "district": "Adilabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.6733,
+   "lng": 78.7931,
+   "why": "State-protected old temple near Bela",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Fateh Maidan Clock Tower",
+   "district": "Hyderabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.4001,
+   "lng": 78.471,
+   "why": "Clock tower at the Fateh Maidan ground",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "10 min"
+  },
+  {
+   "n": 227,
+   "name": "Central Gurdwara, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 17.3793,
+   "lng": 78.4794,
+   "why": "Main Sikh gurdwara of the old Gowliguda quarter",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 228,
+   "name": "Trikuta Temple, Kondaparthy",
+   "district": "Hanumakonda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.9217,
+   "lng": 79.5378,
+   "why": "Kakatiya triple-shrine temple, protected by the state",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 229,
+   "name": "Dabeerpura Gate, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.368,
+   "lng": 78.4852,
+   "why": "One of two surviving gates of Hyderabad's old city wall",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "10 min"
+  },
+  {
+   "n": 230,
+   "name": "Reddy Gudi",
+   "district": "Jayashankar Bhupalpally",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.3114,
+   "lng": 79.8763,
+   "why": "Kakatiya temple, protected by the state",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Pyramid Dhyana Ashram, Gottimukkala",
+   "district": "Medak",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 17.7452,
+   "lng": 78.3704,
+   "why": "Meditation campus with a large pyramid hall",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 232,
+   "name": "Diwan Devdi, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3688,
+   "lng": 78.4765,
+   "why": "Gateways that remain of the Salar Jungs' great palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 233,
+   "name": "Mir Alam Mandi, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Market",
+   "g": "culture",
+   "lat": 17.3653,
+   "lng": 78.4798,
+   "why": "Old-city vegetable market of the Nizams' time",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 234,
+   "name": "Ursu Gutta Inscriptions",
+   "district": "Warangal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.9642,
+   "lng": 79.5817,
+   "why": "Rock with two old inscriptions, protected by the state",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 235,
+   "name": "Karimnagar Archaeological Museum",
+   "district": "Karimnagar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.4333,
+   "lng": 79.1309,
+   "why": "Museum of sculpture, coins and Dhulikatta finds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
   }
  ],
  "festivals": [

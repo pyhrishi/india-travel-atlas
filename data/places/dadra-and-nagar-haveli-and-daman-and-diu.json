@@ -101,8 +101,8 @@
    "district": "Diu",
    "category": "Beach",
    "g": "coast",
-   "lat": 20.705,
-   "lng": 70.92,
+   "lat": 20.7053,
+   "lng": 70.9158,
    "why": "Horseshoe beach lined with hoka palms",
    "tier": "top",
    "months": [
@@ -127,8 +127,8 @@
    "district": "Diu",
    "category": "Beach",
    "g": "coast",
-   "lat": 20.727,
-   "lng": 71.02,
+   "lat": 20.7269,
+   "lng": 70.9883,
    "why": "Blue Flag beach",
    "tier": "top",
    "months": [
@@ -159,8 +159,8 @@
    "district": "Diu",
    "category": "Temple",
    "g": "temple",
-   "lat": 20.705,
-   "lng": 70.95,
+   "lat": 20.7054,
+   "lng": 70.9566,
    "why": "Sea-washed Shiva lingas in the rocks",
    "tier": "top",
    "months": [
@@ -303,8 +303,8 @@
    "district": "Daman",
    "category": "Beach",
    "g": "coast",
-   "lat": 20.38,
-   "lng": 72.81,
+   "lat": 20.397,
+   "lng": 72.832,
    "why": "Quiet beach south of Daman",
    "tier": "gem",
    "months": [
@@ -456,6 +456,198 @@
     3
    ],
    "time": "2 hrs"
+  },
+  {
+   "n": 26,
+   "name": "Gomtimata Beach",
+   "district": "Diu",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 20.7035,
+   "lng": 70.888,
+   "why": "Quiet white-sand beach near Vanakbara, away from Diu town",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 27,
+   "name": "Mirasol Lake Garden, Kadaiya",
+   "district": "Daman",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 20.465,
+   "lng": 72.852,
+   "why": "Lake garden near Daman with boating and islands joined by a bridge",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 28,
+   "name": "Vanakbara",
+   "district": "Diu",
+   "category": "Village",
+   "g": "culture",
+   "lat": 20.716,
+   "lng": 70.884,
+   "why": "Fishing port at the western end of Diu island, with boatyards and a morning market",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 29,
+   "name": "Zampa Gateway, Diu",
+   "district": "Diu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.7155,
+   "lng": 70.9868,
+   "why": "Red town gate carved with lions, angels and a priest, with a chapel image of 1702",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 30,
+   "name": "Our Lady of Rosary Chapel, Daman",
+   "district": "Daman",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 20.4058,
+   "lng": 72.8339,
+   "why": "Small 17th-century chapel in Moti Daman with carved and gilded woodwork",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 31,
+   "name": "Church of Our Lady of the Sea, Daman",
+   "district": "Daman",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 20.4135,
+   "lng": 72.8318,
+   "why": "Church inside Nani Daman fort, with a tall columned facade",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 32,
+   "name": "Church of Our Lady of Remedies, Fudam",
+   "district": "Diu",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 20.713,
+   "lng": 70.96,
+   "why": "Old village church on Diu island with a carved wooden altar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 33,
+   "name": "Dominican Monastery Ruins, Daman",
+   "district": "Daman",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.408,
+   "lng": 72.834,
+   "why": "Roofless remains of a 16th-century monastery inside Moti Daman Fort",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 34,
+   "name": "Simbor",
+   "district": "Diu",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.788,
+   "lng": 71.146,
+   "why": "Tiny Portuguese-era enclave east of Diu with a small sea fort off the coast",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 35,
+   "name": "Church of Our Lady of Remedies, Daman",
+   "district": "Daman",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 20.4029,
+   "lng": 72.832,
+   "why": "Portuguese church in Daman, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 36,
+   "name": "Jama Masjid, Diu",
+   "district": "Diu",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 20.7179,
+   "lng": 70.9849,
+   "why": "Diu's old congregational mosque, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 37,
+   "name": "Ruined Church, Moti Daman",
+   "district": "Daman",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.4075,
+   "lng": 72.8308,
+   "why": "Ruins of a Portuguese convent church inside Moti Daman fort",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
   }
  ],
  "festivals": [

@@ -160,8 +160,8 @@
    "district": "Kurukshetra",
    "category": "Sacred tank",
    "g": "temple",
-   "lat": 29.962,
-   "lng": 76.845,
+   "lat": 29.9667,
+   "lng": 76.8358,
    "why": "Holy tank thronged during solar eclipses",
    "tier": "top",
    "months": [
@@ -192,8 +192,8 @@
    "district": "Kurukshetra",
    "category": "Museum",
    "g": "culture",
-   "lat": 29.958,
-   "lng": 76.84,
+   "lat": 29.966,
+   "lng": 76.8341,
    "why": "Panorama of the Mahabharata battle",
    "tier": "gem",
    "months": [
@@ -224,8 +224,8 @@
    "district": "Kurukshetra",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.976,
-   "lng": 76.831,
+   "lat": 29.9771,
+   "lng": 76.8266,
    "why": "Mound of Harshavardhana's capital Thanesar",
    "tier": "gem",
    "months": [
@@ -288,8 +288,8 @@
    "district": "Kurukshetra",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 30.03,
-   "lng": 76.68,
+   "lat": 29.9368,
+   "lng": 76.6807,
    "why": "Wetland sanctuary for winter waterbirds",
    "tier": "gem",
    "months": [
@@ -352,8 +352,8 @@
    "district": "Kaithal",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 29.9,
-   "lng": 76.43,
+   "lat": 29.9928,
+   "lng": 76.3567,
    "why": "Riverine forest of nilgai and blackbuck",
    "tier": "gem",
    "months": [
@@ -400,8 +400,8 @@
    "district": "Panipat",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.41,
-   "lng": 76.98,
+   "lat": 29.3958,
+   "lng": 76.9891,
    "why": "Mosque built by Babur after the first battle of Panipat",
    "tier": "gem",
    "months": [
@@ -432,8 +432,8 @@
    "district": "Karnal",
    "category": "Lake",
    "g": "water",
-   "lat": 29.72,
-   "lng": 76.99,
+   "lat": 29.7439,
+   "lng": 76.9762,
    "why": "Lakeside stop on the old Grand Trunk Road",
    "tier": "gem",
    "months": [
@@ -472,8 +472,8 @@
    "district": "Rohtak",
    "category": "Lake",
    "g": "water",
-   "lat": 28.88,
-   "lng": 76.63,
+   "lat": 28.8789,
+   "lng": 76.6358,
    "why": "Lake with a zoo and gardens in Rohtak",
    "tier": "gem",
    "months": [
@@ -504,8 +504,8 @@
    "district": "Panchkula",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.798,
-   "lng": 76.92,
+   "lat": 30.7968,
+   "lng": 76.9145,
    "why": "Ruins and site museum of carved medieval temples at Pinjore",
    "tier": "gem",
    "months": [
@@ -558,8 +558,8 @@
    "district": "Panchkula",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.742,
-   "lng": 76.855,
+   "lat": 30.7653,
+   "lng": 76.8269,
    "why": "Major Shakti temple at the foot of the Shivaliks",
    "tier": "top",
    "months": [
@@ -574,8 +574,8 @@
    "district": "Panchkula",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 30.73,
-   "lng": 76.85,
+   "lat": 30.694,
+   "lng": 76.88,
    "why": "Gurdwara on the Ghaggar where Guru Gobind Singh rested",
    "tier": "gem",
    "months": [
@@ -590,8 +590,8 @@
    "district": "Panchkula",
    "category": "Garden",
    "g": "culture",
-   "lat": 30.695,
-   "lng": 76.86,
+   "lat": 30.6978,
+   "lng": 76.8511,
    "why": "One of Asia's largest cactus gardens",
    "tier": "gem",
    "months": [
@@ -606,8 +606,8 @@
    "district": "Yamunanagar",
    "category": "National park",
    "g": "wildlife",
-   "lat": 30.39,
-   "lng": 77.53,
+   "lat": 30.3667,
+   "lng": 77.5333,
    "why": "Sal forest of the Shivaliks with leopards and elephants",
    "tier": "top",
    "months": [
@@ -638,8 +638,8 @@
    "district": "Yamunanagar",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.328,
-   "lng": 77.485,
+   "lat": 30.3256,
+   "lng": 77.3175,
    "why": "Sacred tanks and a great November fair",
    "tier": "gem",
    "months": [
@@ -654,8 +654,8 @@
    "district": "Yamunanagar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.4445,
-   "lng": 77.3128,
+   "lat": 30.4287,
+   "lng": 77.407,
    "why": "Forest capital of Banda Singh Bahadur",
    "tier": "gem",
    "months": [
@@ -670,8 +670,8 @@
    "district": "Yamunanagar",
    "category": "River",
    "g": "water",
-   "lat": 30.3192,
-   "lng": 77.5712,
+   "lat": 30.3139,
+   "lng": 77.5844,
    "why": "Where the Yamuna leaves the hills, good for birds in winter",
    "tier": "gem",
    "months": [
@@ -686,8 +686,8 @@
    "district": "Gurugram",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 28.459,
-   "lng": 76.892,
+   "lat": 28.4623,
+   "lng": 76.8899,
    "why": "Bird park near Delhi with winter cranes, ducks and flamingos",
    "tier": "icon",
    "months": [
@@ -757,8 +757,8 @@
    "district": "Gurugram",
    "category": "Lake",
    "g": "water",
-   "lat": 28.3,
-   "lng": 77.13,
+   "lat": 28.304,
+   "lng": 77.129,
    "why": "Aravalli lake with kayaking and treks",
    "tier": "gem",
    "months": [
@@ -773,8 +773,8 @@
    "district": "Gurugram",
    "category": "Nature",
    "g": "wildlife",
-   "lat": 28.48,
-   "lng": 77.11,
+   "lat": 28.4832,
+   "lng": 77.1119,
    "why": "Old quarry turned into a native forest",
    "tier": "gem",
    "months": [
@@ -789,8 +789,8 @@
    "district": "Gurugram",
    "category": "Museum",
    "g": "culture",
-   "lat": 28.48,
-   "lng": 77.1,
+   "lat": 28.4697,
+   "lng": 77.0804,
    "why": "Museum of photography with a vast camera collection",
    "tier": "gem",
    "months": [
@@ -802,11 +802,11 @@
   {
    "n": 40,
    "name": "Heritage Transport Museum",
-   "district": "Gurugram",
+   "district": "Nuh",
    "category": "Museum",
    "g": "culture",
-   "lat": 28.36,
-   "lng": 76.92,
+   "lat": 28.253,
+   "lng": 76.9243,
    "why": "India's best museum of cars, trains, planes and carts",
    "tier": "top",
    "months": [
@@ -821,8 +821,8 @@
    "district": "Gurugram",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 28.326,
-   "lng": 76.78,
+   "lat": 28.322,
+   "lng": 76.783,
    "why": "Colonial-era palace of the Pataudi family",
    "tier": "gem",
    "months": [
@@ -869,8 +869,8 @@
    "district": "Jhajjar",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 28.53,
-   "lng": 76.55,
+   "lat": 28.5326,
+   "lng": 76.5515,
    "why": "Ramsar wetland for winter waterbirds",
    "tier": "top",
    "months": [
@@ -936,8 +936,8 @@
    "district": "Hisar",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.33,
-   "lng": 75.62,
+   "lat": 29.3317,
+   "lng": 75.6253,
    "why": "Temple complex and ancient mound of the Agrawal community",
    "tier": "top",
    "months": [
@@ -952,8 +952,8 @@
    "district": "Hisar",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.17,
-   "lng": 75.73,
+   "lat": 29.1663,
+   "lng": 75.7206,
    "why": "Tughlaq-era palace, mosque and lat in Hisar",
    "tier": "top",
    "months": [
@@ -968,8 +968,8 @@
    "district": "Hisar",
    "category": "Lake",
    "g": "water",
-   "lat": 29.145,
-   "lng": 75.735,
+   "lat": 29.1794,
+   "lng": 75.7186,
    "why": "Lake park in Hisar",
    "tier": "gem",
    "months": [
@@ -984,8 +984,8 @@
    "district": "Hansi",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.29,
-   "lng": 76.11,
+   "lat": 29.2931,
+   "lng": 76.1142,
    "why": "One of the largest Harappan sites, with a new museum",
    "tier": "icon",
    "months": [
@@ -1000,8 +1000,8 @@
    "district": "Hansi",
    "category": "Fort",
    "g": "heritage",
-   "lat": 29.1,
-   "lng": 75.97,
+   "lat": 29.1055,
+   "lng": 75.9632,
    "why": "Ancient fort with the Barsi Gate, linked to Prithviraj Chauhan",
    "tier": "top",
    "months": [
@@ -1016,8 +1016,8 @@
    "district": "Fatehabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.61,
-   "lng": 75.39,
+   "lat": 29.5983,
+   "lng": 75.3919,
    "why": "Harappan town site",
    "tier": "gem",
    "months": [
@@ -1032,8 +1032,8 @@
    "district": "Fatehabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.65,
-   "lng": 75.67,
+   "lat": 29.5,
+   "lng": 75.6833,
    "why": "Early Harappan site with a small museum",
    "tier": "gem",
    "months": [
@@ -1048,8 +1048,8 @@
    "district": "Sirsa",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 29.49,
-   "lng": 74.93,
+   "lat": 29.4892,
+   "lng": 74.9106,
    "why": "Ghaggar wetland for winter birds",
    "tier": "gem",
    "months": [
@@ -1112,8 +1112,8 @@
    "district": "Mahendragarh",
    "category": "Hill",
    "g": "hills",
-   "lat": 28.05,
-   "lng": 76.03,
+   "lat": 28.0611,
+   "lng": 76.0319,
    "why": "Extinct volcano linked to the sage Chyavana",
    "tier": "gem",
    "months": [
@@ -1134,8 +1134,8 @@
    "district": "Mahendragarh",
    "category": "Fort",
    "g": "heritage",
-   "lat": 28.28,
-   "lng": 76.24,
+   "lat": 28.2978,
+   "lng": 76.0331,
    "why": "Hilltop fort in the Aravallis",
    "tier": "gem",
    "months": [
@@ -1277,8 +1277,8 @@
    "district": "Nuh",
    "category": "Fort",
    "g": "heritage",
-   "lat": 28.23,
-   "lng": 77.05,
+   "lat": 28.1362,
+   "lng": 77.0766,
    "why": "Ruined Mewati fort near Nuh",
    "tier": "gem",
    "n": 68,
@@ -1293,8 +1293,8 @@
    "district": "Nuh",
    "category": "Fort",
    "g": "heritage",
-   "lat": 28.15,
-   "lng": 77.03,
+   "lat": 27.999,
+   "lng": 76.945,
    "why": "Hill fort of Raja Nahar Khan above a lake",
    "tier": "gem",
    "n": 69,
@@ -1341,8 +1341,8 @@
    "district": "Gurugram",
    "category": "Temple",
    "g": "temple",
-   "lat": 28.48,
-   "lng": 77.02,
+   "lat": 28.4783,
+   "lng": 77.0305,
    "why": "Gurugram's famous goddess temple",
    "tier": "gem",
    "n": 72,
@@ -1389,8 +1389,8 @@
    "district": "Rewari",
    "category": "Wetland",
    "g": "wildlife",
-   "lat": 28.22,
-   "lng": 76.57,
+   "lat": 28.2048,
+   "lng": 76.7292,
    "why": "Seasonal wetland on the Sahibi for birds",
    "tier": "gem",
    "n": 75,
@@ -1453,8 +1453,8 @@
    "district": "Bhiwani",
    "category": "Fort",
    "g": "heritage",
-   "lat": 28.4403,
-   "lng": 75.816,
+   "lat": 28.4303,
+   "lng": 75.8075,
    "why": "Fort of the Loharu nawabs, linked to Ghalib",
    "tier": "gem",
    "n": 79,
@@ -1549,8 +1549,8 @@
    "district": "Karnal",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.7,
-   "lng": 76.98,
+   "lat": 29.7062,
+   "lng": 76.9873,
    "why": "Lone tower of a demolished British church",
    "tier": "gem",
    "n": 85,
@@ -1581,8 +1581,8 @@
    "district": "Ambala",
    "category": "Gurdwara",
    "g": "temple",
-   "lat": 30.4217,
-   "lng": 76.8798,
+   "lat": 30.4084,
+   "lng": 76.8476,
    "why": "Gurdwara linked to Guru Har Krishan",
    "tier": "gem",
    "n": 87,
@@ -1597,8 +1597,8 @@
    "district": "Ambala",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 30.34,
-   "lng": 76.85,
+   "lat": 30.3454,
+   "lng": 76.8428,
    "why": "Colonial cemetery of the cantonment",
    "tier": "gem",
    "n": 88,
@@ -1613,8 +1613,8 @@
    "district": "Faridabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 28.46,
-   "lng": 77.27,
+   "lat": 28.4733,
+   "lng": 77.2761,
    "why": "8th-century Tomara masonry dam",
    "tier": "gem",
    "n": 89,
@@ -1629,8 +1629,8 @@
    "district": "Faridabad",
    "category": "Lake",
    "g": "water",
-   "lat": 28.41,
-   "lng": 77.26,
+   "lat": 28.415,
+   "lng": 77.276,
    "why": "Aravalli lake being restored after years dry",
    "tier": "gem",
    "n": 90,
@@ -1677,8 +1677,8 @@
    "district": "Rohtak",
    "category": "Temple",
    "g": "temple",
-   "lat": 28.91,
-   "lng": 76.62,
+   "lat": 28.873,
+   "lng": 76.642,
    "why": "Historic Nath math near Rohtak",
    "tier": "gem",
    "n": 93,
@@ -1693,8 +1693,8 @@
    "district": "Sonipat",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 28.99,
-   "lng": 77.02,
+   "lat": 29.0069,
+   "lng": 77.014,
    "why": "Lodi-era tomb in Sonipat",
    "tier": "gem",
    "n": 94,
@@ -1709,8 +1709,8 @@
    "district": "Hisar",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 29.15,
-   "lng": 75.7,
+   "lat": 29.1908,
+   "lng": 75.7589,
    "why": "Blackbuck and deer park in Hisar",
    "tier": "gem",
    "n": 95,
@@ -1741,8 +1741,8 @@
    "district": "Fatehabad",
    "category": "Heritage",
    "g": "heritage",
-   "lat": 29.55,
-   "lng": 75.56,
+   "lat": 29.5542,
+   "lng": 75.5653,
    "why": "Very early Harappan settlement",
    "tier": "gem",
    "n": 97,
@@ -1805,8 +1805,8 @@
    "district": "Panchkula",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.73,
-   "lng": 76.87,
+   "lat": 30.7443,
+   "lng": 76.9006,
    "why": "Goddess temple that gave Chandigarh its name",
    "tier": "gem",
    "n": 101,
@@ -1870,8 +1870,8 @@
    "district": "Charkhi Dadri",
    "category": "Temple",
    "g": "temple",
-   "lat": 28.62,
-   "lng": 76.19,
+   "lat": 28.713,
+   "lng": 76.291,
    "why": "Digambar Jain pilgrimage at Ranila village, listed by Haryana's tourism portal",
    "tier": "gem",
    "months": [
@@ -2429,6 +2429,454 @@
     3
    ],
    "time": "Half day"
+  },
+  {
+   "n": 140,
+   "name": "Morni Fort",
+   "district": "Panchkula",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.7,
+   "lng": 77.083,
+   "why": "Hill fort about 200 years old, now a nature museum and learning centre",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 141,
+   "name": "Lat of Firoz Shah, Fatehabad",
+   "district": "Fatehabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.5192,
+   "lng": 75.4581,
+   "why": "Pillar set up by Firoz Shah, thought to be part of an Ashokan column",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 142,
+   "name": "Dronacharya Temple, Gurugram",
+   "district": "Gurugram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.47,
+   "lng": 77.022,
+   "why": "One of the few temples in India to Dronacharya, teacher of the Pandavas",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 143,
+   "name": "Mughal Sarai Gateways, Gharaunda",
+   "district": "Karnal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.536,
+   "lng": 76.9718,
+   "why": "Two tall gateways left from a Mughal inn on the Grand Trunk Road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 144,
+   "name": "Amin Mound (Abhimanyu Khera)",
+   "district": "Kurukshetra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.8998,
+   "lng": 76.8647,
+   "why": "Mound tied to Abhimanyu; carved Shunga pillars were found here",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 145,
+   "name": "Raja Karna ka Qila, Thanesar",
+   "district": "Kurukshetra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.951,
+   "lng": 76.8033,
+   "why": "Mound with remains from the early centuries CE to the Mughal period",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 146,
+   "name": "Bir Shikargah Wildlife Sanctuary",
+   "district": "Panchkula",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 30.7689,
+   "lng": 76.9682,
+   "why": "A 7.7 sq km reserve that houses the vulture breeding centre at Pinjore",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 147,
+   "name": "Jarasandha ka Qila, Asandh",
+   "district": "Karnal",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 29.5224,
+   "lng": 76.6024,
+   "why": "Mound of a large Kushan-period stupa at Asandh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 148,
+   "name": "Khokhra Kot Mound, Rohtak",
+   "district": "Rohtak",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.9109,
+   "lng": 76.5775,
+   "why": "Mound where moulds for Yaudheya coins were found, protected by the ASI",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 149,
+   "name": "Ala Vardi Khan Mosque, Gurugram",
+   "district": "Gurugram",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 28.4994,
+   "lng": 77.0181,
+   "why": "Mughal mosque and sarai of a governor of Shah Jahan's time",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 150,
+   "name": "Humayun's Mosque, Fatehabad",
+   "district": "Fatehabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 29.5192,
+   "lng": 75.458,
+   "why": "Mosque linked to Humayun, by the old fort of Fatehabad",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 151,
+   "name": "Gurdwara Manji Sahib, Karnal",
+   "district": "Karnal",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 29.6825,
+   "lng": 76.9902,
+   "why": "Gurdwara marking Guru Nanak's visit to Karnal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 152,
+   "name": "Bodh Stupa, Kurukshetra",
+   "district": "Kurukshetra",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 29.9628,
+   "lng": 76.8208,
+   "why": "Remains of a brick stupa in the Kurukshetra University campus",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 153,
+   "name": "Chhapadeshwar Mahadev Temple, Kharkhoda",
+   "district": "Sonipat",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.879,
+   "lng": 76.911,
+   "why": "Shiva temple known for its Mahashivratri gathering",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 154,
+   "name": "Nahan Kothi, Panchkula",
+   "district": "Panchkula",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.686,
+   "lng": 76.846,
+   "why": "Red mansion built for princes of Sirmaur about 160 years ago",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 155,
+   "name": "Victoria Memorial Hall, Karnal",
+   "district": "Karnal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.687,
+   "lng": 76.991,
+   "why": "State-protected colonial hall in Karnal's main market",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 156,
+   "name": "Herbal Park & Chinkara Centre, Kairu",
+   "district": "Bhiwani",
+   "category": "Park",
+   "g": "culture",
+   "lat": 28.6981,
+   "lng": 75.8731,
+   "why": "Medicinal plant park at Kairu with a chinkara breeding centre alongside",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "Baba Ranadhir Temple, Bhuna",
+   "district": "Fatehabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.53,
+   "lng": 75.705,
+   "why": "Temple in the town of Bhuna",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 158,
+   "name": "Theh Polar Mound",
+   "district": "Kaithal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.9325,
+   "lng": 76.3593,
+   "why": "Harappan mound, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 159,
+   "name": "Tomb of Sheikh Tayyab",
+   "district": "Kaithal",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.791,
+   "lng": 76.387,
+   "why": "Tomb of the saint Sheikh Tayyab, built by Shah Sikander",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 160,
+   "name": "Immaculate Heart Church, Karnal",
+   "district": "Karnal",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 29.709,
+   "lng": 77.0105,
+   "why": "Catholic church on Kunjpura Road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 161,
+   "name": "Kos Minar, Taraori",
+   "district": "Karnal",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.7927,
+   "lng": 76.9227,
+   "why": "Mughal milestone tower on the old Delhi–Lahore road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 162,
+   "name": "Bhagwanpura Harappan Site",
+   "district": "Kurukshetra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.0667,
+   "lng": 76.95,
+   "why": "Excavated site where late Harappan and Painted Grey Ware layers overlap",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 163,
+   "name": "Pipli Mini Zoo",
+   "district": "Kurukshetra",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 29.9856,
+   "lng": 76.8936,
+   "why": "Small zoo on the Grand Trunk Road that breeds blackbuck",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 164,
+   "name": "Khol Hi-Raitan Wildlife Sanctuary",
+   "district": "Panchkula",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 30.7077,
+   "lng": 76.9405,
+   "why": "Shivalik forest beginning half a kilometre from Panchkula on the Morni road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 165,
+   "name": "Bab-e-Faiz Gate, Panipat",
+   "district": "Panipat",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.397,
+   "lng": 76.9731,
+   "why": "Old city gateway, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 166,
+   "name": "Baba Thakur Temple, Karoli",
+   "district": "Rewari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.38,
+   "lng": 76.33,
+   "why": "Krishna temple at Karoli village, said to be 150 years old",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Kos Minar, Sonipat",
+   "district": "Sonipat",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.0363,
+   "lng": 77.0143,
+   "why": "Mughal milestone tower on the old Delhi–Lahore road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "15 min"
   }
  ],
  "festivals": [

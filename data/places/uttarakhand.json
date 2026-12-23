@@ -242,8 +242,8 @@
    "district": "Uttarkashi",
    "category": "Temple",
    "g": "temple",
-   "lat": 31.014,
-   "lng": 78.46,
+   "lat": 31.0167,
+   "lng": 78.45,
    "why": "Char Dham shrine with hot springs",
    "tier": "top",
    "months": [
@@ -307,8 +307,8 @@
    "district": "Uttarkashi",
    "category": "Village",
    "g": "hills",
-   "lat": 31.04,
-   "lng": 78.74,
+   "lat": 31.0333,
+   "lng": 78.7333,
    "why": "Apple valley of the Bhagirathi",
    "tier": "top",
    "months": [
@@ -323,8 +323,8 @@
    "district": "Uttarkashi",
    "category": "Meadow",
    "g": "hills",
-   "lat": 30.85,
-   "lng": 78.57,
+   "lat": 30.8384,
+   "lng": 78.555,
    "why": "Vast alpine meadow trek",
    "tier": "top",
    "months": [
@@ -479,8 +479,8 @@
    "district": "Chamoli",
    "category": "National park",
    "g": "wildlife",
-   "lat": 30.728,
-   "lng": 79.605,
+   "lat": 30.73,
+   "lng": 79.6175,
    "why": "UNESCO alpine valley of flowers in the monsoon",
    "tier": "icon",
    "months": [
@@ -518,8 +518,8 @@
    "district": "Chamoli",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.528,
-   "lng": 79.566,
+   "lat": 30.5289,
+   "lng": 79.5703,
    "why": "Ski slopes with Nanda Devi views and a ropeway",
    "tier": "icon",
    "months": [
@@ -566,8 +566,8 @@
    "district": "Chamoli",
    "category": "Waterfall",
    "g": "water",
-   "lat": 30.78,
-   "lng": 79.46,
+   "lat": 30.7886,
+   "lng": 79.4526,
    "why": "Tall falls beyond Mana",
    "tier": "gem",
    "months": [
@@ -711,8 +711,8 @@
    "district": "Rudraprayag",
    "category": "Viewpoint",
    "g": "hills",
-   "lat": 30.5062,
-   "lng": 79.1969,
+   "lat": 30.4881,
+   "lng": 79.2214,
    "why": "Summit view of Nanda Devi to Kedar",
    "tier": "top",
    "months": [
@@ -727,8 +727,8 @@
    "district": "Rudraprayag",
    "category": "Lake",
    "g": "water",
-   "lat": 30.52,
-   "lng": 79.13,
+   "lat": 30.5222,
+   "lng": 79.1278,
    "why": "Lake reflecting Chaukhamba",
    "tier": "top",
    "months": [
@@ -765,8 +765,8 @@
    "district": "Rudraprayag",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.5,
-   "lng": 79.1,
+   "lat": 30.5183,
+   "lng": 79.0953,
    "why": "Winter seat of Kedarnath",
    "tier": "gem",
    "months": [
@@ -781,8 +781,8 @@
    "district": "Rudraprayag",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.64,
-   "lng": 79.21,
+   "lat": 30.6369,
+   "lng": 79.2161,
    "why": "Panch Kedar temple in meadows",
    "tier": "top",
    "months": [
@@ -800,8 +800,8 @@
    "district": "Chamoli",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.58,
-   "lng": 79.43,
+   "lat": 30.577,
+   "lng": 79.4229,
    "why": "Panch Kedar cave temple",
    "tier": "gem",
    "months": [
@@ -825,8 +825,8 @@
    "district": "Chamoli",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.5,
-   "lng": 79.34,
+   "lat": 30.5333,
+   "lng": 79.3333,
    "why": "Panch Kedar shrine in high meadows",
    "tier": "gem",
    "months": [
@@ -914,8 +914,8 @@
    "district": "Pauri Garhwal",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.25,
-   "lng": 78.88,
+   "lat": 30.2581,
+   "lng": 78.8774,
    "why": "Goddess temple on the Alaknanda",
    "tier": "gem",
    "months": [
@@ -930,8 +930,8 @@
    "district": "Dehradun",
    "category": "Town",
    "g": "temple",
-   "lat": 30.0869,
-   "lng": 78.2676,
+   "lat": 30.1083,
+   "lng": 78.2972,
    "why": "Yoga capital on the Ganga",
    "tier": "icon",
    "months": [
@@ -994,8 +994,8 @@
    "district": "Pauri Garhwal",
    "category": "Heritage",
    "g": "culture",
-   "lat": 30.113,
-   "lng": 78.317,
+   "lat": 30.1097,
+   "lng": 78.3128,
    "why": "Ruined ashram where the Beatles stayed",
    "tier": "top",
    "months": [
@@ -1173,8 +1173,8 @@
    "district": "Dehradun",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.4598,
-   "lng": 78.0644,
+   "lat": 30.45,
+   "lng": 78.08,
    "why": "Queen of hills and the Mall",
    "tier": "icon",
    "months": [
@@ -1189,8 +1189,8 @@
    "district": "Dehradun",
    "category": "Village",
    "g": "hills",
-   "lat": 30.46,
-   "lng": 78.09,
+   "lat": 30.47,
+   "lng": 78.1,
    "why": "Colonial cantonment of Ruskin Bond",
    "tier": "top",
    "months": [
@@ -1205,8 +1205,8 @@
    "district": "Tehri Garhwal",
    "category": "Waterfall",
    "g": "water",
-   "lat": 30.49,
-   "lng": 78.03,
+   "lat": 30.4873,
+   "lng": 78.0362,
    "why": "Popular falls near Mussoorie",
    "tier": "gem",
    "months": [
@@ -1265,8 +1265,8 @@
    "district": "Tehri Garhwal",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.43,
-   "lng": 78.24,
+   "lat": 30.45,
+   "lng": 78.25,
    "why": "Deodar eco park hill station",
    "tier": "gem",
    "months": [
@@ -1303,8 +1303,8 @@
    "district": "Dehradun",
    "category": "Hill station",
    "g": "hills",
-   "lat": 30.7,
-   "lng": 77.87,
+   "lat": 30.69,
+   "lng": 77.86,
    "why": "Cantonment with Tiger Falls",
    "tier": "gem",
    "months": [
@@ -1319,8 +1319,8 @@
    "district": "Dehradun",
    "category": "Waterfall",
    "g": "water",
-   "lat": 30.67,
-   "lng": 77.85,
+   "lat": 30.7049,
+   "lng": 77.8939,
    "why": "Tall falls near Chakrata",
    "tier": "gem",
    "months": [
@@ -1357,8 +1357,8 @@
    "district": "Dehradun",
    "category": "Caves",
    "g": "caves",
-   "lat": 30.38,
-   "lng": 78.06,
+   "lat": 30.3754,
+   "lng": 78.0598,
    "why": "Stream-filled cave walk",
    "tier": "gem",
    "months": [
@@ -1430,8 +1430,8 @@
    "district": "Dehradun",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.37,
-   "lng": 78.01,
+   "lat": 30.3573,
+   "lng": 78.0167,
    "why": "Cave Shiva temple",
    "tier": "gem",
    "months": [
@@ -1527,7 +1527,7 @@
    "category": "Lake",
    "g": "water",
    "lat": 29.35,
-   "lng": 79.56,
+   "lng": 79.5667,
    "why": "Lake with an island aquarium",
    "tier": "gem",
    "months": [
@@ -1559,7 +1559,7 @@
    "category": "Lake",
    "g": "water",
    "lat": 29.32,
-   "lng": 79.58,
+   "lng": 79.59,
    "why": "Nine-cornered lake",
    "tier": "gem",
    "months": [
@@ -1574,8 +1574,8 @@
    "district": "Nainital",
    "category": "Hill station",
    "g": "hills",
-   "lat": 29.47,
-   "lng": 79.65,
+   "lat": 29.4722,
+   "lng": 79.6479,
    "why": "Cliff temple and orchards",
    "tier": "top",
    "months": [
@@ -1590,8 +1590,8 @@
    "district": "Nainital",
    "category": "Village",
    "g": "wildlife",
-   "lat": 29.43,
-   "lng": 79.4,
+   "lat": 29.4236,
+   "lng": 79.4269,
    "why": "Birding village",
    "tier": "gem",
    "months": [
@@ -1620,8 +1620,8 @@
    "district": "Nainital",
    "category": "Ashram",
    "g": "temple",
-   "lat": 29.42,
-   "lng": 79.52,
+   "lat": 29.4225,
+   "lng": 79.5125,
    "why": "Neem Karoli Baba's ashram",
    "tier": "top",
    "months": [
@@ -1768,8 +1768,8 @@
    "district": "Almora",
    "category": "Temple",
    "g": "hills",
-   "lat": 29.63,
-   "lng": 79.66,
+   "lat": 29.6417,
+   "lng": 79.6618,
    "why": "Ridge of seekers and Himalayan views",
    "tier": "top",
    "months": [
@@ -1784,8 +1784,8 @@
    "district": "Almora",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.64,
-   "lng": 79.85,
+   "lat": 29.6373,
+   "lng": 79.8547,
    "why": "Cluster of 124 deodar-shaded temples",
    "tier": "icon",
    "months": [
@@ -1800,8 +1800,8 @@
    "district": "Almora",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 29.7,
-   "lng": 79.75,
+   "lat": 29.7064,
+   "lng": 79.7561,
    "why": "Forest with Zero Point Himalayan views",
    "tier": "top",
    "months": [
@@ -1846,7 +1846,7 @@
    "category": "Hill station",
    "g": "hills",
    "lat": 29.65,
-   "lng": 79.43,
+   "lng": 79.42,
    "why": "Cantonment with golf at Upat",
    "tier": "top",
    "months": [
@@ -1861,8 +1861,8 @@
    "district": "Almora",
    "category": "Village",
    "g": "hills",
-   "lat": 29.6,
-   "lng": 79.38,
+   "lat": 29.679,
+   "lng": 79.516,
    "why": "Views near Ranikhet",
    "tier": "gem",
    "months": [
@@ -1932,8 +1932,8 @@
    "district": "Bageshwar",
    "category": "Hill station",
    "g": "hills",
-   "lat": 29.86,
-   "lng": 79.608,
+   "lat": 29.84,
+   "lng": 79.6,
    "why": "Gandhi's 'Switzerland of India'",
    "tier": "top",
    "months": [
@@ -1964,7 +1964,7 @@
    "district": "Bageshwar",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.91,
+   "lat": 29.92,
    "lng": 79.62,
    "why": "Katyuri temples by a lake",
    "tier": "gem",
@@ -2085,8 +2085,8 @@
    "district": "Pithoragarh",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.43,
-   "lng": 80.13,
+   "lat": 30.48,
+   "lng": 80.1,
    "why": "Johar valley trek",
    "tier": "gem",
    "months": [
@@ -2108,8 +2108,8 @@
    "district": "Pithoragarh",
    "category": "Hill station",
    "g": "hills",
-   "lat": 29.85,
-   "lng": 80.02,
+   "lat": 29.8412,
+   "lng": 80.0306,
    "why": "Tea garden views of the snows",
    "tier": "top",
    "months": [
@@ -2167,8 +2167,8 @@
    "district": "Pithoragarh",
    "category": "Pilgrimage",
    "g": "temple",
-   "lat": 30.2,
-   "lng": 80.7,
+   "lat": 30.3191,
+   "lng": 80.6326,
    "why": "High road to sacred peaks near the Tibet border (permit)",
    "tier": "icon",
    "months": [
@@ -2183,8 +2183,8 @@
    "district": "Pithoragarh",
    "category": "Village",
    "g": "culture",
-   "lat": 30.19,
-   "lng": 80.86,
+   "lat": 30.1866,
+   "lng": 80.8508,
    "why": "Vyas valley village on the Adi Kailash road",
    "tier": "gem",
    "months": [
@@ -2279,8 +2279,8 @@
    "district": "Champawat",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.33,
-   "lng": 80.09,
+   "lat": 29.3366,
+   "lng": 80.0904,
    "why": "Carved Chand-era temple",
    "tier": "gem",
    "months": [
@@ -2359,8 +2359,8 @@
    "district": "Pauri Garhwal",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.8,
-   "lng": 78.76,
+   "lat": 29.8398,
+   "lng": 78.7932,
    "why": "Deodar forest temple",
    "tier": "gem",
    "months": [
@@ -2499,8 +2499,8 @@
    "district": "Tehri Garhwal",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.6432,
-   "lng": 78.8938,
+   "lat": 30.8278,
+   "lng": 78.9222,
    "why": "Remote glacier trek",
    "tier": "gem",
    "months": [
@@ -2522,7 +2522,7 @@
    "category": "Temple",
    "g": "temple",
    "lat": 30.65,
-   "lng": 79.03,
+   "lng": 79.0167,
    "why": "Hot spring base of Kedarnath",
    "tier": "gem",
    "months": [
@@ -2639,8 +2639,8 @@
    "district": "Chamoli",
    "category": "Temple",
    "g": "temple",
-   "lat": 30.41,
-   "lng": 79.32,
+   "lat": 30.4138,
+   "lng": 79.316,
    "why": "Old temple with a 5-m iron trident",
    "tier": "gem",
    "months": [
@@ -2687,8 +2687,8 @@
    "district": "Pithoragarh",
    "category": "Town",
    "g": "culture",
-   "lat": 29.85,
-   "lng": 80.54,
+   "lat": 29.8485,
+   "lng": 80.543,
    "why": "Border town on the Kali river",
    "tier": "gem",
    "months": [
@@ -2757,8 +2757,8 @@
    "district": "Pauri Garhwal",
    "category": "Temple",
    "g": "temple",
-   "lat": 29.93,
-   "lng": 79.05,
+   "lat": 30.0165,
+   "lng": 79.1621,
    "why": "Forest temple of Shiva",
    "tier": "gem",
    "months": [
@@ -3022,8 +3022,8 @@
    "district": "Uttarkashi",
    "category": "Peak",
    "g": "hills",
-   "lat": 31.088,
-   "lng": 78.545,
+   "lat": 31.0844,
+   "lng": 78.5161,
    "why": "Peak at the head of Har Ki Dun, the Pandavas' stairway to heaven",
    "tier": "gem",
    "months": [
@@ -3131,8 +3131,8 @@
    "district": "Uttarkashi",
    "category": "Pass",
    "g": "hills",
-   "lat": 31.23,
-   "lng": 78.4,
+   "lat": 31.2333,
+   "lng": 78.4833,
    "why": "Old shepherd pass from Har Ki Dun to Chitkul in Kinnaur",
    "tier": "gem",
    "months": [
@@ -3153,8 +3153,8 @@
    "district": "Uttarkashi",
    "category": "Pass",
    "g": "hills",
-   "lat": 30.9,
-   "lng": 79.24,
+   "lat": 30.9177,
+   "lng": 79.2822,
    "why": "High glacier pass from Gangotri to Badrinath, one of India's hardest treks",
    "tier": "gem",
    "months": [
@@ -3176,8 +3176,8 @@
    "district": "Uttarkashi",
    "category": "Pass",
    "g": "hills",
-   "lat": 30.85,
-   "lng": 78.92,
+   "lat": 30.8735,
+   "lng": 78.892,
    "why": "Glacier col between Rudugaira and the Khatling glacier",
    "tier": "gem",
    "months": [
@@ -3286,8 +3286,8 @@
    "district": "Uttarkashi",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.77,
-   "lng": 78.77,
+   "lat": 30.704,
+   "lng": 78.66,
    "why": "Meadow trek above the Bhilangana valley",
    "tier": "gem",
    "months": [
@@ -3528,8 +3528,8 @@
    "district": "Pithoragarh",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.33,
-   "lng": 80.2,
+   "lat": 30.3167,
+   "lng": 80.3,
    "why": "Remote valley of the Johar Bhotiya villages",
    "tier": "gem",
    "months": [
@@ -3573,8 +3573,8 @@
    "district": "Pithoragarh",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.23,
-   "lng": 80.05,
+   "lat": 30.2175,
+   "lng": 80.1175,
    "why": "Glacier below Nanda Kot, source of the Ramganga",
    "tier": "gem",
    "months": [
@@ -3702,8 +3702,8 @@
    "district": "Chamoli",
    "category": "Peak",
    "g": "hills",
-   "lat": 30.505,
-   "lng": 79.928,
+   "lat": 30.5,
+   "lng": 79.9256,
    "why": "Granite tooth on the Nanda Devi sanctuary wall, seen from the Bagini glacier",
    "tier": "gem",
    "months": [
@@ -3723,8 +3723,8 @@
    "district": "Bageshwar",
    "category": "Peak",
    "g": "hills",
-   "lat": 30.276,
-   "lng": 80.073,
+   "lat": 30.2817,
+   "lng": 80.0683,
    "why": "Peak shaped like Parvati's pillow, the backdrop to Munsiyari and the Pindari valley",
    "tier": "gem",
    "months": [
@@ -3744,8 +3744,8 @@
    "district": "Chamoli",
    "category": "Peak",
    "g": "hills",
-   "lat": 30.63,
-   "lng": 79.77,
+   "lat": 30.685,
+   "lng": 79.7058,
    "why": "Elephant-shaped massif seen from the Kuari Pass trail",
    "tier": "gem",
    "months": [
@@ -3786,8 +3786,8 @@
    "district": "Uttarkashi",
    "category": "Peak",
    "g": "hills",
-   "lat": 30.867,
-   "lng": 79.2,
+   "lat": 30.8411,
+   "lng": 79.2136,
    "why": "Highest peak of the Gangotri group",
    "tier": "gem",
    "months": [
@@ -3807,8 +3807,8 @@
    "district": "Uttarkashi",
    "category": "Trek",
    "g": "hills",
-   "lat": 30.868,
-   "lng": 79.006,
+   "lat": 30.9121,
+   "lng": 78.9576,
    "why": "Glacial lake below Thalay Sagar, a steep climb up the Kedar Ganga",
    "tier": "top",
    "months": [
@@ -4048,8 +4048,8 @@
    "district": "Dehradun",
    "category": "Ramsar wetland",
    "g": "water",
-   "lat": 30.43,
-   "lng": 77.67,
+   "lat": 30.4358,
+   "lng": 77.6656,
    "why": "Uttarakhand's first Ramsar site, where the Asan meets the Yamuna",
    "tier": "gem",
    "months": [
@@ -4469,8 +4469,8 @@
    "district": "Dehradun",
    "category": "Ghats",
    "g": "temple",
-   "lat": 29.9847,
-   "lng": 78.9155,
+   "lat": 30.1035,
+   "lng": 78.2985,
    "why": "Rishikesh's main bathing ghat with a large evening aarti",
    "tier": "top",
    "months": [
@@ -4830,6 +4830,678 @@
     6
    ],
    "time": "Half day"
+  },
+  {
+   "n": 249,
+   "name": "Gujjar Deval, Dwarahat",
+   "district": "Almora",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.7763,
+   "lng": 79.4309,
+   "why": "Remains of a finely carved temple of the 11th–12th century",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 250,
+   "name": "Jagatgram Ashvamedha Site",
+   "district": "Dehradun",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.4971,
+   "lng": 77.8268,
+   "why": "Brick altars of a king's 3rd-century horse sacrifices, above the Yamuna",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 251,
+   "name": "Yogadhyan Badri, Pandukeshwar",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.6333,
+   "lng": 79.5496,
+   "why": "Winter seat of Badrinath's Vishnu, one of the seven Badris",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 252,
+   "name": "Narayankoti Temples",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.5442,
+   "lng": 79.0728,
+   "why": "Old stone temples near Guptkashi, 9th–12th century",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 253,
+   "name": "Sitabani Forest Reserve",
+   "district": "Almora",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.7667,
+   "lng": 79.4333,
+   "why": "Tiger and leopard forest beside Corbett with over 500 kinds of birds",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 254,
+   "name": "Niti Valley",
+   "district": "Chamoli",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 30.778,
+   "lng": 79.841,
+   "why": "High valley near the Tibet border; Niti is its last village",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 255,
+   "name": "Dandeshwar Temples",
+   "district": "Almora",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.6292,
+   "lng": 79.8416,
+   "why": "Group of old stone temples in the deodars, a short walk from Jageshwar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 256,
+   "name": "Raja Birla Clock Tower, Haridwar",
+   "district": "Haridwar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.9565,
+   "lng": 78.1713,
+   "why": "Four-faced clock tower raised by Raja Baldev Das Birla in 1938",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "15 min"
+  },
+  {
+   "n": 257,
+   "name": "Anasuya Devi Temple",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.4799,
+   "lng": 79.2834,
+   "why": "Forest temple to Anasuya, a 5 km walk from Mandal village",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 258,
+   "name": "Bhimeshwar Mahadev Temple, Bhimtal",
+   "district": "Nainital",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.3428,
+   "lng": 79.5633,
+   "why": "Shiva temple of the 17th century beside Bhimtal lake",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 259,
+   "name": "Basukedar Temples",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.4379,
+   "lng": 79.0566,
+   "why": "Eighteen small stone temples on an old Kedarnath route",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 260,
+   "name": "Kulsari Temple",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.0906,
+   "lng": 79.459,
+   "why": "Kali temple on the Pindar road, a halt of the Nanda Devi Raj Jat",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 261,
+   "name": "Gurney House",
+   "district": "Nainital",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 29.3882,
+   "lng": 79.4506,
+   "why": "Jim Corbett's family home in Nainital, with his furniture and books; visit by request",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 262,
+   "name": "Nandhaur Wildlife Sanctuary",
+   "district": "Nainital",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.0333,
+   "lng": 79.8,
+   "why": "Terai tiger and elephant forest along the Nandhaur river, protected in 2012",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 263,
+   "name": "Tallihat Temples",
+   "district": "Bageshwar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.9067,
+   "lng": 79.6109,
+   "why": "Three 11th–13th century temples near Baijnath",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 264,
+   "name": "Deval Temples, Pauri",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.1463,
+   "lng": 78.7051,
+   "why": "Twelve Vaishnava temples built between the 11th and 19th centuries",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 265,
+   "name": "Purola Excavation Site",
+   "district": "Uttarkashi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.8846,
+   "lng": 78.0926,
+   "why": "Brick altar and pottery of about the 1st century BCE",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 266,
+   "name": "Drona Sagar & Govishana, Kashipur",
+   "district": "Udham Singh Nagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.2062,
+   "lng": 78.9767,
+   "why": "Excavated mound of ancient Govishana, a town visited by Xuanzang",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 267,
+   "name": "Chorabari Glacier",
+   "district": "Rudraprayag",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 30.7575,
+   "lng": 79.0575,
+   "why": "Glacier above Kedarnath that feeds the Mandakini",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 268,
+   "name": "Raj Rajeshwari Temples, Ranihat",
+   "district": "Tehri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.2278,
+   "lng": 78.7692,
+   "why": "Five temples of the 9th–11th century across the river from Srinagar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 269,
+   "name": "Paithani Temples",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.1481,
+   "lng": 78.9869,
+   "why": "Five old Shiva shrines close to a rare temple to Rahu",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 270,
+   "name": "Devalgarh Temples",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.2203,
+   "lng": 78.8603,
+   "why": "Stone temples of the 12th century at the old Garhwal capital",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 271,
+   "name": "Simli Temples",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.233,
+   "lng": 79.2578,
+   "why": "Six old temples by the Pindar, near Karnaprayag",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 272,
+   "name": "Kalinga (Khalanga) War Memorial",
+   "district": "Dehradun",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 30.3367,
+   "lng": 78.0676,
+   "why": "Twin obelisks to both sides in the Gurkha war battle of Khalanga, 1814",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 273,
+   "name": "Kyunkaleshwar Temple, Pauri",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.1578,
+   "lng": 78.7572,
+   "why": "Shiva temple in the oak woods above Pauri town",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 274,
+   "name": "Chandpur Garhi",
+   "district": "Chamoli",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.1755,
+   "lng": 79.214,
+   "why": "Ruined stone citadel of the early Garhwal kings, near Adi Badri",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 275,
+   "name": "Chalda Mahasu Temple, Mohna",
+   "district": "Dehradun",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.7322,
+   "lng": 77.8739,
+   "why": "Wooden Jaunsari temple of the travelling god Chalda Mahasu",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 276,
+   "name": "Lakshmi Narayan Temples, Sumari",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.2012,
+   "lng": 78.8136,
+   "why": "Temples of the 11th–12th century at Sumari",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 277,
+   "name": "Kacheri Temples, Dwarahat",
+   "district": "Almora",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.7784,
+   "lng": 79.4281,
+   "why": "Largest of the Dwarahat temple groups, 11th–13th century",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 278,
+   "name": "Ratan Dev Temples, Dwarahat",
+   "district": "Almora",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.7759,
+   "lng": 79.4292,
+   "why": "Temple group of the 11th–13th century",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 279,
+   "name": "Nanda Khat",
+   "district": "Bageshwar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.3017,
+   "lng": 79.9758,
+   "why": "A 6,611 m peak on the rim of the Nanda Devi Sanctuary, above Pindari Glacier",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Expedition"
+  },
+  {
+   "n": 280,
+   "name": "Abi Gamin",
+   "district": "Chamoli",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.93,
+   "lng": 79.6,
+   "why": "A 7,355 m peak beside Kamet on the Tibet border",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Expedition"
+  },
+  {
+   "n": 281,
+   "name": "Nilgiri Parbat",
+   "district": "Chamoli",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.783,
+   "lng": 79.6454,
+   "why": "A 6,474 m peak near the Valley of Flowers",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Expedition"
+  },
+  {
+   "n": 282,
+   "name": "Kasmanda Palace",
+   "district": "Dehradun",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 30.4598,
+   "lng": 78.0695,
+   "why": "Mussoorie house of 1836 built for the Christ Church estate, now a hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 283,
+   "name": "Suryadhar Lake",
+   "district": "Dehradun",
+   "category": "Lake",
+   "g": "water",
+   "lat": 30.2509,
+   "lng": 78.2565,
+   "why": "New reservoir at Doiwala, close to Dehradun",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 284,
+   "name": "Damyanti Temple, Hyun",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.5393,
+   "lng": 79.0817,
+   "why": "State-protected old temple",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 285,
+   "name": "Pines Cemetery, Nainital",
+   "district": "Nainital",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.3873,
+   "lng": 79.4763,
+   "why": "Colonial cemetery among pines on the edge of Nainital",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 286,
+   "name": "Vaitarani Kund, Gopeshwar",
+   "district": "Chamoli",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 30.416,
+   "lng": 79.3141,
+   "why": "Old spring and shrines, from before the 12th century",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 287,
+   "name": "Old Cemetery, Roorkee",
+   "district": "Haridwar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.8595,
+   "lng": 77.8814,
+   "why": "British cemetery, protected by the ASI",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 288,
+   "name": "Maniyan Temples, Dwarahat",
+   "district": "Almora",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.7777,
+   "lng": 79.427,
+   "why": "Temple group of the 11th–12th century",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "20 min"
+  },
+  {
+   "n": 289,
+   "name": "Jamadagni Temple, Than",
+   "district": "Uttarkashi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.8412,
+   "lng": 78.26,
+   "why": "Yamuna valley temple linked to the sage Jamadagni",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 290,
+   "name": "Mahasu Temple, Pujeli",
+   "district": "Uttarkashi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.8618,
+   "lng": 78.2005,
+   "why": "Wooden temple of the Mahasu gods in the Tons valley",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
   }
  ],
  "festivals": [
