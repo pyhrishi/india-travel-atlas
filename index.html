@@ -236,7 +236,7 @@ input[type=text],input[type=date],input[type=search]{height:44px;border-radius:1
 .legend b{font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.legend #lgS{color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
 .pic{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;background:color-mix(in srgb,var(--c) 15%,var(--bg))}
 .pic .pi{width:40%;height:40%;max-width:44px;max-height:44px;color:var(--c);opacity:.9}.hero-pic .pi{max-width:72px;max-height:72px}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;animation:fadein .35s ease-out}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;animation:fadein .35s ease-out}.pic img.wt{visibility:hidden}
 .pic .pb{position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:13px;background:var(--c);display:none;place-items:center}.pic.has .pb{display:grid}.pb svg{width:16px;height:16px;color:#fff}
 .pcr{position:absolute;right:10px;bottom:10px;width:28px;height:28px;border-radius:14px;border:0;background:rgba(0,0,0,.45);color:#fff;font:700 14px Georgia,serif;font-style:italic;z-index:2}
 .pic.has{cursor:zoom-in}.pic.has:focus-visible{outline:3px solid var(--pink);outline-offset:-3px;z-index:3}
@@ -786,9 +786,23 @@ function rng(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^
 const SKIES=[["#ffcf99","#ff8f6b","#fff1dc"],["#9fd6ff","#e8f6ff","#ffffff"],["#ffd9a8","#f7a6a1","#fff4e4"],["#2f4b7c","#f4a46b","#ffd8a8"],["#bfe7d7","#fff3cf","#ffffff"],["#a9c8ff","#ffe3c4","#fff8ec"]];
 function ridge(R,y,amp,col,op=1){let d="M0,200 L0,"+y.toFixed(1),yy=y;for(let x=0;x<=330;x+=22){yy=Math.max(y-amp,Math.min(y+amp,yy+(R()-.5)*amp));d+=` L${x},${yy.toFixed(1)}`}return`<path d="${d} L330,200Z" fill="${col}" opacity="${op}"/>`}
 /* pictures: a real photo where one is found, otherwise a clean icon tile */
-const phSize=(u,w)=>/upload\.wikimedia\.org|thumb\.wikimedia\.org/.test(u)?u.replace(/\/\d+px-/,"/"+w+"px-"):u;
+/* Wikimedia serves only these widths and refuses any other, so every photo address goes through phSize */
+const PHW=[120,250,330,500,960,1280,1920];
+const phSize=(u,w)=>{u=String(u||"");if(!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(u))return u;u=u.split("?")[0];const s=PHW.find(x=>x>=w)||1920;
+  if(u.includes("/thumb/"))return u.replace(/\/\d+px-([^/]+)$/,`/${s}px-$1`);
+  const m=/^(https:\/\/[a-z]+\.wikimedia\.org\/wikipedia\/[a-z-]+)\/([0-9a-f]\/[0-9a-f]{2})\/([^/]+\.(?:jpe?g|png|webp))$/i.exec(u);return m?`${m[1]}/thumb/${m[2]}/${m[3]}/${s}px-${m[3]}`:u};
+/* the same picture asked for by its file name, for when its address does not answer */
+const phByName=(u,w)=>{const m=/\/wikipedia\/([a-z-]+)\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?]+)/.exec(u);return m?`https://${m[1]==="commons"?"commons.wikimedia":m[1]+".wikipedia"}.org/wiki/Special:FilePath/${m[2]}?width=${PHW.find(x=>x>=w)||1920}`:""};
+/* what to try, and how long to wait first, when a picture does not arrive */
+const phTries=u=>{const w=+(/\/(\d+)px-[^/]+$/.exec(u)||[0,500])[1];return[[u,800],[phSize(u,w>500?500:330),400],[phByName(u,w),400],[u,4000]].filter(x=>x[0])};
+function phRetry(im){const el=im.parentNode;if(!el)return;im.classList.add("wt");const u=im.dataset.u||(im.dataset.u=im.getAttribute("src")),n=+(im.dataset.n||0),t=phTries(u)[n];
+  if(!t||!navigator.onLine){el.classList.remove("has");el.removeAttribute("role");el.removeAttribute("tabindex");im.remove();phAgainSoon();return}
+  im.dataset.n=n+1;im.onload=()=>im.classList.remove("wt");setTimeout(()=>{if(im.isConnected)im.src=t[0]},t[1]*(1+Math.random()))}
+/* pictures given up on are tried once more a little later, and whenever the signal or the app comes back */
+let phAg=0,phAgN=0;function phAgainSoon(){clearTimeout(phAg);if(phAgN<4)phAg=setTimeout(()=>{phAgN++;paintPics()},15e3*(phAgN+1))}
+addEventListener("online",()=>{phAgN=0;paintPics();scanPhotos()});document.addEventListener("visibilitychange",()=>{if(!document.hidden){phAgN=0;setTimeout(paintPics,300)}});
 function art(p,opt={}){const k=id(p),ph=photoOf(k),c=G[p.g][1];
-  return`<span class="pic${ph?" has":""}${opt.hero?" hero-pic":""}" data-pk="${k}"${ph?` role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open full-screen photo of ${esc(p.name)}"`:""} style="--c:${c}"><svg class="pi" aria-hidden="true"><use href="#i-${p.g}"/></svg>${ph?`<img src="${esc(phSize(ph.t,opt.hero||opt.big?960:500))}" alt="${esc(p.name)}" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has');this.remove()">`:""}${opt.badge?`<span class="pb"><svg aria-hidden="true"><use href="#i-${p.g}"/></svg></span>`:""}${opt.hero&&ph?`<button class="pcr" data-cr="${k}" aria-label="Photo credit">i</button>`:""}</span>`}
+  return`<span class="pic${ph?" has":""}${opt.hero?" hero-pic":""}" data-pk="${k}"${ph?` role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open full-screen photo of ${esc(p.name)}"`:""} style="--c:${c}"><svg class="pi" aria-hidden="true"><use href="#i-${p.g}"/></svg>${ph?`<img src="${esc(phSize(ph.t,opt.hero||opt.big?960:500))}" alt="${esc(p.name)}" loading="lazy" decoding="async" onerror="phRetry(this)">`:""}${opt.badge?`<span class="pb"><svg aria-hidden="true"><use href="#i-${p.g}"/></svg></span>`:""}${opt.hero&&ph?`<button class="pcr" data-cr="${k}" aria-label="Photo credit">i</button>`:""}</span>`}
 function artOld(p,opt={}){
   const R=rng((p.slug||"x").split("").reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)*97+p.n*7919);
   const k=++AID,sk=SKIES[Math.floor(R()*SKIES.length)],gc=G[p.g][1],c=p.category.toLowerCase();
@@ -825,12 +839,15 @@ function artOld(p,opt={}){
 const PH=(()=>{try{return JSON.parse(localStorage.getItem("ita-ph")||"{}")}catch(e){return{}}})();let phOff=false,phQ=new Set(),phT=0,phBusy=false;
 const photoOf=k=>{const r=PH[k];return r&&r.t?r:null};
 const phSave=()=>{try{localStorage.setItem("ita-ph",JSON.stringify(PH))}catch(e){}};
+/* "no photo found" is asked again after two weeks; a lookup that failed is never remembered as an answer */
+const phDay=Math.floor(Date.now()/864e5),phNone=()=>({z:phDay});let phMiss=new Set();
+const phAsk=k=>{const r=PH[k];return r===undefined||(!(r&&r.t)&&!phMiss.has(k)&&!(r&&r.z&&phDay-r.z<14))};
 const strip=h=>{const d=document.createElement("div");d.innerHTML=h||"";return(d.textContent||"").replace(/\s+/g," ").trim()};
-function needPhotos(keys){if(phOff)return;if(!phBundle){phReady.then(()=>needPhotos(keys));return}keys.forEach(k=>{if(!(k in PH))phQ.add(k)});clearTimeout(phT);if(phQ.size)phT=setTimeout(runPhotos,250)}
+function needPhotos(keys){if(phOff)return;if(!phBundle){phReady.then(()=>needPhotos(keys));return}keys.forEach(k=>{if(phAsk(k))phQ.add(k)});clearTimeout(phT);if(phQ.size)phT=setTimeout(runPhotos,250)}
 function scanPhotos(root){const ks=[...(root||document).querySelectorAll(".pic:not(.has)[data-pk]")].map(e=>e.dataset.pk);if(ks.length)needPhotos([...new Set(ks)])}
 const WAPI="https://en.wikipedia.org/w/api.php?format=json&origin=*&";
-async function runPhotos(){if(phBusy||phOff)return;phBusy=true;try{while(phQ.size&&!phOff){const ks=[...phQ].slice(0,40);ks.forEach(k=>phQ.delete(k));await photoBatch(ks)}}catch(e){phOff=true}phBusy=false}
-async function wj(u){const r=await fetch(u);if(!r.ok)throw 0;return r.json()}
+async function runPhotos(){if(phBusy||phOff)return;phBusy=true;try{while(phQ.size&&!phOff){const ks=[...phQ].slice(0,40);ks.forEach(k=>phQ.delete(k));await photoBatch(ks)}}catch(e){phOff=true;setTimeout(()=>{phOff=false;scanPhotos()},45e3)}phBusy=false}
+async function wj(u){for(let i=0;;i++){let r=null;try{r=await fetch(u)}catch(e){}if(r&&r.ok)return r.json();if(i>=2||!navigator.onLine||(r&&r.status!==429&&r.status<500))throw 0;await new Promise(z=>setTimeout(z,Math.min(20,+(r&&r.headers.get("retry-after"))||2*(i+1))*1e3))}}
 async function photoBatch(ks){const ps=ks.map(byId).filter(Boolean),byT={};
   ps.forEach(p=>{const t=p.name.replace(/\s*\(.*?\)\s*/g," ").trim();(byT[t]=byT[t]||[]).push(p)});
   const titles=Object.keys(byT);
@@ -843,26 +860,30 @@ async function photoBatch(ks){const ps=ks.map(byId).filter(Boolean),byT={};
   const miss=ps.filter(p=>PH[id(p)]===0).sort((a,b)=>tierW[b.tier]-tierW[a.tier]).slice(0,12);
   for(const p of miss){try{const s=await wj(WAPI+"action=query&generator=search&gsrlimit=3&gsrnamespace=0&prop=pageimages|coordinates|pageprops&piprop=thumbnail|name&pithumbsize=720&pilicense=free&ppprop=disambiguation&gsrsearch="+encodeURIComponent(p.name.replace(/&/g," ")+" "+stOf(p.slug).name));
     const cand=Object.values(s.query?.pages||{}).sort((a,b)=>(a.index||9)-(b.index||9)).find(pg=>pg.thumbnail&&pg.coordinates&&!(pg.pageprops&&"disambiguation"in pg.pageprops)&&km(p,{lat:pg.coordinates[0].lat,lng:pg.coordinates[0].lon})<=30);
-    PH[id(p)]=cand?{t:cand.thumbnail.source,f:cand.pageimage,w:cand.title}:-1;if(cand)files[cand.pageimage]=1}catch(e){PH[id(p)]=-1}}
+    PH[id(p)]=cand?{t:cand.thumbnail.source,f:cand.pageimage,w:cand.title}:phNone();if(cand)files[cand.pageimage]=1}catch(e){delete PH[id(p)]}}
+  ps.forEach(p=>{if(PH[id(p)]===0)PH[id(p)]={z:phDay-13}});   // not searched yet, there were too many at once: tomorrow
   const fl=Object.keys(files);if(fl.length){try{const m=await wj("https://commons.wikimedia.org/w/api.php?format=json&origin=*&action=query&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl&titles="+encodeURIComponent(fl.map(f=>"File:"+f).join("|")));
     const meta={};Object.values(m.query?.pages||{}).forEach(pg=>{const e=pg.imageinfo?.[0]?.extmetadata||{};meta[pg.title.replace(/^File:/,"").replace(/ /g,"_")]={a:strip(e.Artist?.value).slice(0,120),l:e.LicenseShortName?.value||"",lu:e.LicenseUrl?.value||""}});
     for(const k in PH){const r=PH[k];if(r&&r.f&&files[r.f]){const mm=meta[r.f.replace(/ /g,"_")];if(mm)Object.assign(r,mm)}}}catch(e){}}
   phSave();paintPics(ps.map(id))}
-function paintPic(el){const k=el.dataset.pk,r=photoOf(k);if(!r||el.classList.contains("has"))return;const p=byId(k);el.classList.add("has");el.setAttribute("role","button");el.setAttribute("tabindex","0");el.setAttribute("aria-haspopup","dialog");el.setAttribute("aria-label",`Open full-screen photo of ${p?p.name:"this place"}`);const im=new Image();im.alt=p?p.name:"Place photo";im.decoding="async";im.loading="lazy";im.src=phSize(r.t,el.classList.contains("hero-pic")||el.closest(".potd,.xhero,.thero,.cover,.issue-hero")?960:500);im.onerror=()=>{el.classList.remove("has");el.removeAttribute("role");el.removeAttribute("tabindex");im.remove()};el.insertBefore(im,el.querySelector(".pb"));if(el.classList.contains("hero-pic")&&!el.querySelector(".pcr"))el.insertAdjacentHTML("beforeend",`<button class="pcr" data-cr="${k}" aria-label="Photo credit">i</button>`)}
+function paintPic(el){const k=el.dataset.pk,r=photoOf(k);if(!r||el.classList.contains("has"))return;const p=byId(k);el.classList.add("has");el.setAttribute("role","button");el.setAttribute("tabindex","0");el.setAttribute("aria-haspopup","dialog");el.setAttribute("aria-label",`Open full-screen photo of ${p?p.name:"this place"}`);const im=new Image();im.alt=p?p.name:"Place photo";im.decoding="async";im.loading="lazy";im.src=phSize(r.t,el.classList.contains("hero-pic")||el.closest(".potd,.xhero,.thero,.cover,.issue-hero")?960:500);im.onerror=()=>phRetry(im);el.insertBefore(im,el.querySelector(".pb"));if(el.classList.contains("hero-pic")&&!el.querySelector(".pcr"))el.insertAdjacentHTML("beforeend",`<button class="pcr" data-cr="${k}" aria-label="Photo credit">i</button>`)}
 function paintPics(keys){const sel=keys?keys.map(k=>`.pic[data-pk="${CSS.escape(k)}"]:not(.has)`).join(","):".pic[data-pk]:not(.has)";if(sel)document.querySelectorAll(sel).forEach(paintPic)}
 /* photos found ahead of time by a GitHub job (data/photos.json); the on-device lookup fills any gaps */
 let phBundle=null;
 let phGo;const phGate=new Promise(r=>{phGo=r;setTimeout(r,4000)});const phReady=phGate.then(()=>fetch("data/photos.json",{cache:"no-cache"})).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.p){phBundle=j;
-    if(j.v===2){for(const k in j.p){const t=j.p[k],o=PH[k]&&PH[k].t?PH[k]:{};PH[k]=Object.assign(o,{t:/^https?:/.test(t)?t:j.base+t})}for(const k of j.miss||[])PH[k]=-1}
+    if(j.v===2){for(const k in j.p){const t=j.p[k],o=PH[k]&&PH[k].t?PH[k]:{};PH[k]=Object.assign(o,{t:/^https?:/.test(t)?t:j.base+t})}phMiss=new Set(j.miss||[]);for(const k of phMiss)PH[k]=-1}
     else{for(const k in j.p)PH[k]=j.p[k];for(const k in j.miss||{})if(!(k in PH))PH[k]=-1}paintPics()}else phBundle={}}).catch(()=>{phBundle={}});
 let phCred=null;function loadCredits(){if(!phCred)phCred=fetch("data/photo-credits.json").then(r=>r.ok?r.json():{}).then(c=>{for(const k in c)if(PH[k]&&PH[k].t)Object.assign(PH[k],c[k])}).catch(()=>{});return phCred}
+/* the address of a picture that has really loaded, or "" */
+async function phLoad(t,w){const a=phSize(t,w);for(const[u,ms]of[[a,0],[a,700],[phSize(t,960),200],[phByName(t,w),200]]){if(!u)continue;if(ms)await new Promise(z=>setTimeout(z,ms));if(await new Promise(z=>{const i=new Image();i.onload=()=>z(i.naturalWidth>1);i.onerror=()=>z(false);i.src=u}))return u;if(!navigator.onLine)return""}return""}
 let photoViewer=null,photoViewerReturn=null,photoViewerOverflow="";
 function closePhotoViewer(){if(!photoViewer)return;photoViewer.remove();photoViewer=null;document.body.style.overflow=photoViewerOverflow;document.removeEventListener("keydown",photoViewerKeys,true);if(photoViewerReturn&&photoViewerReturn.isConnected)photoViewerReturn.focus({preventScroll:true});photoViewerReturn=null}
 function photoViewerKeys(e){if(!photoViewer)return;if(e.key==="Escape"){e.preventDefault();e.stopPropagation();closePhotoViewer();return}if(e.key==="Tab"){const f=photoViewer.querySelectorAll('button:not([disabled]),a[href],[tabindex]:not([tabindex="-1"])');if(!f.length){e.preventDefault();return}const first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}
 async function openPhotoViewer(k,from){const r=photoOf(k),p=byId(k);if(!r||!p)return;closePhotoViewer();photoViewerReturn=from;photoViewerOverflow=document.body.style.overflow;document.body.style.overflow="hidden";
   const d=document.createElement("div");d.id="photoViewer";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label",`Photo of ${p.name}`);d.innerHTML=`<div class="pvh"><div class="pvt">${esc(p.name)}<span class="pvs">${esc(p.district)}, ${esc(stOf(p.slug).name)}</span></div><button class="pvc" type="button" id="pvClose" aria-label="Close full-screen photo">×</button></div><div class="pvim"><img id="pvImage" alt="${esc(p.name)}" decoding="async"></div><div class="pvf" id="pvCredit">Wikimedia Commons</div>`;
   document.body.appendChild(d);photoViewer=d;document.addEventListener("keydown",photoViewerKeys,true);d.querySelector("#pvClose").onclick=closePhotoViewer;d.addEventListener("click",e=>{if(e.target===d)closePhotoViewer()});
-  const im=d.querySelector("#pvImage");im.src=phSize(r.t,1600);im.onerror=()=>{if(im.dataset.fallback)return;im.dataset.fallback="1";im.src=phSize(r.t,960);im.onerror=()=>{im.remove();const er=document.createElement("p");er.className="pverr";er.textContent="This image could not be loaded.";d.querySelector(".pvim").appendChild(er)}};
+  const im=d.querySelector("#pvImage"),tile=from&&from.querySelector&&from.querySelector("img");im.onerror=()=>im.style.visibility="hidden";im.onload=()=>im.style.visibility="";im.src=tile&&tile.naturalWidth?tile.currentSrc:phSize(r.t,960);
+  phLoad(r.t,innerWidth*Math.min(3,devicePixelRatio||1)>1280?1920:1280).then(u=>{if(photoViewer!==d)return;if(u){im.src=u;return}if(im.naturalWidth&&!im.style.visibility)return;im.remove();const er=document.createElement("p");er.className="pverr";er.textContent="This image could not be loaded.";d.querySelector(".pvim").appendChild(er)});
   await loadCredits();if(photoViewer!==d)return;const rr=photoOf(k),credit=d.querySelector("#pvCredit");credit.innerHTML=`${esc(rr.a||"Wikimedia Commons contributor")}${rr.l?" · "+esc(rr.l):""}${rr.f?" · ":""}${rr.f?`<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(rr.f)}" target="_blank" rel="noopener">Image source ↗</a>`:""}`;d.querySelector("#pvClose").focus({preventScroll:true})
 }
 document.addEventListener("click",e=>{const el=e.target.closest(".pic.has[data-pk]");if(!el||e.target.closest(".pcr"))return;const r=photoOf(el.dataset.pk);if(!r)return;e.preventDefault();e.stopPropagation();openPhotoViewer(el.dataset.pk,el)},true);
@@ -2852,16 +2873,18 @@ function packUrls(slug){const L=(S.data[slug]||{}).places||[],u=[];L.forEach(p=>
 async function packState(slug,prog){await phReady.catch(()=>{});try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
   const urls=packUrls(slug),files=[`data/facts/${slug}.json`,`data/places/${slug}.json`,`data/districts/${slug}.json`];let done=0,ok=0;const tot=urls.length+files.length;
   for(const f of files){try{const r=await fetch(f,{cache:"no-cache"});if(r.ok)ok++}catch(e){}done++;prog&&prog(done,tot)}
-  let i=0;const worker=async()=>{while(i<urls.length){const u=urls[i++];try{await fetch(u,{mode:"no-cors"});ok++}catch(e){}done++;prog&&prog(done,tot)}};
-  await Promise.all([worker(),worker(),worker(),worker()]);
-  M.packs=M.packs||{};M.packs[slug]={t:Date.now(),n:urls.length,ok};save();return{ok,tot}}
-async function unpackState(slug){const urls=new Set(packUrls(slug));try{const c=await caches.open("ita-img");for(const r of await c.keys())if(urls.has(r.url))await c.delete(r)}catch(e){}
+  let i=0;const worker=async()=>{while(i<urls.length){const u=urls[i++];if(await packPhoto(u))ok++;done++;prog&&prog(done,tot)}};
+  await Promise.all([worker(),worker(),worker()]);
+  M.packs=M.packs||{};const got=Math.max(0,ok-files.length);M.packs[slug]={t:Date.now(),n:got,w:urls.length,ok};save();return{ok,tot,got,want:urls.length}}
+let packHold=0;async function packPhoto(u){try{const c=await caches.open("ita-photos");if(await c.match(u))return true;for(let i=0;i<5;i++){const w=packHold-Date.now();if(w>0)await new Promise(z=>setTimeout(z,w));let r=null;try{r=await fetch(u,{mode:"cors",credentials:"omit"})}catch(e){}
+    if(r&&r.ok&&/^image\//.test(r.headers.get("content-type")||"")){if(!(await c.match(u)))await c.put(u,r);return true}if(!navigator.onLine||(r&&r.status!==429&&r.status<500))return false;packHold=Date.now()+2e3*(i+1)}}catch(e){}return false}
+async function unpackState(slug){const urls=new Set(packUrls(slug));for(const n of["ita-photos","ita-img"])try{const c=await caches.open(n);for(const r of await c.keys())if(urls.has(r.url))await c.delete(r)}catch(e){}
   if(M.packs)delete M.packs[slug];save()}
 function packRow(s){const pk=(M.packs||{})[s.slug],n=((S.data[s.slug]||{}).places||[]).length;
-  return`<li class="pkr"><span><b class="blk">${esc(s.name)}</b><span class="blk m2" data-pkm="${s.slug}">${pk?`Saved ${fmtD(new Date(pk.t),{day:"numeric",month:"short"})} · ${pk.n} photos`:`${n} places · about ${Math.max(1,Math.round(packUrls(s.slug).length*.07))} MB`}</span></span>${pk?`<button class="act" data-unpk="${s.slug}">Remove</button>`:`<button class="act" data-pk="${s.slug}">Download</button>`}</li>`}
+  return`<li class="pkr"><span><b class="blk">${esc(s.name)}</b><span class="blk m2" data-pkm="${s.slug}">${pk?`Saved ${fmtD(new Date(pk.t),{day:"numeric",month:"short"})} · ${pk.w>pk.n?`${pk.n} of ${pk.w}`:pk.n} photos`:`${n} places · about ${Math.max(1,Math.round(packUrls(s.slug).length*.07))} MB`}</span></span>${pk?`${pk.w===undefined||pk.w>pk.n?`<button class="act" data-pk="${s.slug}">${pk.w===undefined?"Update":"Get the rest"}</button> `:""}<button class="act" data-unpk="${s.slug}">Remove</button>`:`<button class="act" data-pk="${s.slug}">Download</button>`}</li>`}
 function bindPacks(root){(root||V).querySelectorAll("[data-pk]").forEach(b=>b.onclick=async()=>{const sl=b.dataset.pk,m=V.querySelector(`[data-pkm="${sl}"]`);b.disabled=true;
     const r=await packState(sl,(d,t)=>{b.textContent=`${Math.round(d/t*100)}%`;if(m)m.textContent=`Downloading ${d} of ${t}…`});
-    toast(`${stOf(sl).name} saved for offline use`);say(`${stOf(sl).name} saved for offline use`);paint(false,V.scrollTop)});
+    const pm=r.got<r.want?`${stOf(sl).name} saved, but ${r.want-r.got} photos did not arrive. Tap Get the rest to try again.`:`${stOf(sl).name} saved for offline use`;toast(pm);say(pm);paint(false,V.scrollTop)});
   (root||V).querySelectorAll("[data-unpk]").forEach(b=>b.onclick=async()=>{await unpackState(b.dataset.unpk);toast(`Removed the ${stOf(b.dataset.unpk).name} pack`);paint(false,V.scrollTop)})}
 function packsBlock(){const ready=S.states.filter(s=>S.data[s.slug]),saved=ready.filter(s=>(M.packs||{})[s.slug]),tripS=[...new Set(M.trip.map(byId).filter(Boolean).map(p=>p.slug))].map(stOf).filter(Boolean),hp=home()?allPlaces().reduce((b,p)=>{const d=km(home(),p);return!b||d<b[1]?[p,d]:b},null):null,hS=hp?[stOf(hp[0].slug)]:[];
   const show=[...new Map([...saved,...tripS,...hS].map(s=>[s.slug,s])).values()];

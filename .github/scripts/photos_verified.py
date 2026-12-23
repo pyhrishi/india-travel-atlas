@@ -3,7 +3,7 @@
 The older photo job matched loosely (any article within 50 km), so a few cards showed the wrong place.
 A verified article's lead image is retained only after Commons confirms the file, raster dimensions and free-use licence.
 Author and licence metadata are stored with every published image."""
-import json, os, glob, re, urllib.parse, urllib.request, html, time
+import hashlib, json, os, glob, re, urllib.parse, urllib.request, html, time
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'data', 'photos.json'); CRED = os.path.join(ROOT, 'data', 'photo-credits.json')
 ph = json.load(open(OUT)); base = ph['base']
@@ -132,8 +132,17 @@ for k, new, filename, title in candidates:
     if prev.get('f') == filename: same += 1
     elif prev: changed += 1
     else: added += 1
-# A photo is published only when it is the lead image of that place's own verified article.
-# Unverified places deliberately show the illustrated fallback rather than a nearby/wrong photo.
+# A place's own verified article comes first. For the rest, keep the photos that photos_fallback.py has already found and
+# confirmed (same name, close to the pin): this script runs after every place check, and used to drop them until the next weekly run.
+STATE = os.path.join(ROOT, '.github', 'photos-fallback-state.json')
+kept = 0
+for k, st in (json.load(open(STATE)) if os.path.exists(STATE) else {}).items():
+    if not st.get('f') or k in P or k not in all_keys or k in MANUAL_PHOTO_EXCLUSIONS: continue
+    name = st['f'].replace(' ', '_'); h = hashlib.md5(name.encode('utf-8')).hexdigest(); q = urllib.parse.quote(name)
+    P[k] = f'{h[0]}/{h[:2]}/{q}/1600px-{q}'
+    cred[k] = {'f': name, 'w': st.get('src', ''), **st.get('m', {})}
+    kept += 1
+print(f'{kept} photos kept from the second lookup')
 ph['p'] = dict(sorted(P.items()))
 ph['miss'] = sorted(all_keys - set(P))
 ph['updated'] = int(time.time())

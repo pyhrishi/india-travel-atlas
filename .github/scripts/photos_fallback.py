@@ -3,8 +3,8 @@
 Two strict routes, tried in order:
   1. Wikidata: an item found by the place's own name whose coordinates (P625) lie close to our pin
      and that has a main image (P18).
-  2. Commons geosearch: a photo taken within 1 km of our pin whose file name contains a distinctive
-     word of the place's name (not a generic word like "temple" or "falls").
+  2. Commons geosearch: a photo taken within 1 km of our pin whose file name carries every distinctive
+     word of the place's name, and does not name another kind of place (see fits).
 Every file is confirmed on Commons (raster image, free licence, minimum size) before it is published.
 Results are cached in .github/photos-fallback-state.json so weekly runs only re-check old misses."""
 import ast, glob, hashlib, html, json, math, os, re, time, urllib.parse, urllib.request
@@ -25,7 +25,7 @@ src = open(os.path.join(ROOT, '.github', 'scripts', 'photos_verified.py')).read(
 m = re.search(r'MANUAL_PHOTO_EXCLUSIONS\s*=\s*(\{.*?\n\})', src, re.S)
 EXCL = ast.literal_eval(m.group(1)) if m else {}
 
-BAD_FILE = re.compile(r'\.svg|\.pdf|\.tif|\.webm|\.ogv|\.gif|\bmap\b|_map|map_|locator|location|flag|logo|emblem|seal|coat_of_arms|diagram|plan_of|bust|portrait|signboard|sign_board|board|stamp|poster|ticket', re.I)
+BAD_FILE = re.compile(r'constituenc|\.svg|\.pdf|\.tif|\.webm|\.ogv|\.gif|\bmap\b|_map|map_|locator|location|flag|logo|emblem|seal|coat_of_arms|diagram|plan_of|bust|portrait|signboard|sign_board|board|stamp|poster|ticket', re.I)
 GENERIC = set('''temple temples fort forts beach beaches lake lakes falls fall waterfall waterfalls national park parks hill hills sanctuary
 wildlife river rivers valley museum palace church mosque dargah cave caves point view viewpoint garden gardens dam island islands the of and
 sri shri shree at near trek peak pass market street food trail village town city old new great big little small north south east west upper
@@ -60,6 +60,22 @@ def norm(s):
 def tokens(name):
     name = re.sub(r'\(.*?\)', ' ', name)
     return [t for t in norm(name).split() if len(t) >= 4 and t not in GENERIC]
+
+# words for the same kind of place; a photo that names another kind ("... temple" for a waterfall) is not of ours
+KINDS = [set(x.split()) for x in ('temple temples mandir kovil koil devasthanam math mutt', 'fort forts fortress qila kila durg garh', 'beach beaches',
+    'lake lakes sarovar tal taal talab jheel tank pond kund kunda reservoir sagar', 'fall falls waterfall waterfalls jharna', 'museum museums gallery',
+    'palace mahal haveli wada', 'church cathedral basilica chapel', 'mosque masjid', 'dargah tomb mausoleum maqbara shrine', 'gurudwara gurdwara', 'cave caves',
+    'dam barrage weir', 'garden gardens bagh', 'park sanctuary reserve wildlife safari zoo', 'stupa monastery gompa vihara', 'bridge', 'railway train locomotive',
+    'market bazaar bazar chowk', 'peak pass trek hill hills', 'island islands', 'school college university office hospital hostel bank constituency constituencies assembly vendor engineer station')]
+def fits(name, title):
+    """Is this file name about this very place? A shared town name alone is not enough."""
+    tk = tokens(name)
+    if not tk: return False
+    words = norm(re.sub(r'\.[a-z]+$', '', title, flags=re.I)).split(); joined = ''.join(words)
+    if not all(t in joined or any(len(w) >= 5 and t.startswith(w) for w in words) for t in tk): return False
+    mine = set(norm(re.sub(r'\(.*?\)', ' ', name)).split()); have = set(words)
+    ours = [k for k in KINDS if k & mine]; theirs = [k for k in KINDS if k & have]
+    return not theirs or any(k in ours for k in theirs)
 
 def thumb(fname):
     fname = fname.replace(' ', '_')
@@ -103,15 +119,13 @@ def via_wikidata(p):
     return best and (best[1], 'wikidata:' + best[2])
 
 def via_geosearch(p):
-    tk = tokens(p['name'])
-    if not tk: return None
+    if not tokens(p['name']): return None
     r = get('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'list': 'geosearch', 'gscoord': f"{p['lat']}|{p['lng']}",
         'gsradius': 1000, 'gsnamespace': 6, 'gslimit': 100, 'format': 'json'})
     for g in sorted((r.get('query') or {}).get('geosearch', []), key=lambda x: x.get('dist', 9e9)):
         title = g['title'].removeprefix('File:')
         if BAD_FILE.search(title): continue
-        words = set(norm(title).split())
-        if any(t in words for t in tk):
+        if fits(p['name'], title):
             return title, 'geo'
     return None
 
@@ -126,6 +140,8 @@ now = int(time.time()); added = cached = tried = 0
 for k, p in places:
     if k in P or k in EXCL: continue
     s = state.get(k)
+    # nothing was found, but the pin has moved since: worth another look
+    if s and not s.get('f') and s.get('at') and km(s['at'][0], s['at'][1], p['lat'], p['lng']) > 1: s = None
     if s and s.get('f'):
         P[k] = thumb(s['f']); cred[k] = {'f': s['f'].replace(' ', '_'), 'w': s.get('src', ''), **s.get('m', {})}; cached += 1; continue
     if s and now - s.get('t', 0) < RETRY_DAYS * 86400: continue
@@ -145,9 +161,9 @@ for k, p in places:
     if hit:
         f, srcname, meta = hit
         P[k] = thumb(f); cred[k] = {'f': f.replace(' ', '_'), 'w': srcname, **meta}
-        state[k] = {'f': f, 'src': srcname, 'm': meta, 't': now}; added += 1
+        state[k] = {'f': f, 'src': srcname, 'm': meta, 't': now, 'at': [p['lat'], p['lng']]}; added += 1
     else:
-        state[k] = {'f': None, 't': now}
+        state[k] = {'f': None, 't': now, 'at': [p['lat'], p['lng']]}
     if tried % 100 == 0: print(f'{tried} looked up, {added} found', flush=True)
 
 ph['p'] = dict(sorted(P.items()))
