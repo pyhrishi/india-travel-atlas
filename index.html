@@ -1111,15 +1111,18 @@ function backBtn(){return S.stack.length>1?`<button class="back" id="bk">‹ Bac
 function crumbBtn(){return S.stack.length>1?`<button class="crumb" id="bk">‹ Back</button>`:""}
 /* history: the phone's back gesture steps back through the panel, then out of the state */
 let navD=0,ignHashT=0;const depth=()=>S.stack.length-1+(S.slug?1:0);
+try{history.replaceState({ita:0},"",location.href)}catch(e){}
 function syncNav(){try{const d=depth();if(d>navD){while(navD<d){navD++;history.pushState({ita:navD},"",location.href)}}else if(d<navD){const n=navD-d;navD=d;ignHashT=Date.now();history.go(-n)}}catch(e){}}
-addEventListener("popstate",e=>{const d=(e.state&&e.state.ita)||0;ignHashT=Date.now();if(d>=depth()){navD=d;setHash();return}navD=d;let guard=20;while(depth()>d&&guard--){if(S.stack.length>1)doBack();else if(S.slug){goIndia();break}else break}navD=depth();setHash()});
+/* no state = a link opened in this tab, not a Back press: the hashchange handler opens it. The same link again only needs its mark back */
+addEventListener("popstate",e=>{if(!e.state){if(location.hash.slice(1)===wantHash())try{history.replaceState({ita:navD},"",location.href)}catch(x){}return}const d=e.state.ita||0;ignHashT=Date.now();if(d>=depth()){navD=d;setHash();return}navD=d;let guard=20;while(depth()>d&&guard--){if(S.stack.length>1)doBack();else if(S.slug){goIndia();break}else break}navD=depth();setHash()});
 function goBack(){if(navD>0&&history.state&&history.state.ita===depth()&&S.stack.length>1){try{history.back();return}catch(e){}}doBack()}
 function doBack(){if(S.stack.length<2)return;S.stack.pop();S.hl=null;const top=S.stack[S.stack.length-1];if(top.v!=="place"){S.sel=null}else S.sel=byId(top.a);if(top.v==="trail")S.trail=curD().trails[top.a].ids.map(n=>curD().places.find(p=>p.n===n));else S.trail=null;paint(false,top.y||0);drawPins();drawRoute()}
 function paint(focus,y=0){const top=S.stack[S.stack.length-1]||{v:"explore"};if(top.v!=="shared")unsubShared();if(top.v!=="onway")wayClr();
   const nc=top.v==="coll"?top.a:null;if(nc!==S.coll){S.coll=nc;classStates();setTimeout(()=>{drawPins();if(nc)focusPts(collPlaces(nc));else if(S.slug)focusState()},0)}
   ({explore:vExplore,list:vList,place:vPlace,trail:vTrail,trip:vTrip,passport:vPassport,states:vStates,search:vSearch,plan:vPlan,shared:vShared,fest:vFest,coll:vColl,near:vNear,nearnow:vNearNow,vote:vVote,ask:vAsk,bulk:vBulk,trails:vTrails,credits:vCredits,lists:vLists,listv:vListV,slist:vSList,getaway:vGetaway,onway:vOnWay,journal:vJournal,stats:vStats,breaks:vBreaks,region:vRegion,discover:vDiscover,shelf:vShelf,colls:vColls,mag:vMag,issue:vIssue,nature:vNature,nev:vNev,journeys:vJourneys,jrn:vJrn,h36:vH36,h36v:vH36v,curio:vCurio,exps:vExps,best:vBest,photo:vPhoto}[top.v]||vExplore)(top.a);
   const b=$("#bk");if(b)b.onclick=goBack;V.scrollTop=y;bind();hdr();setHash();drawChips();syncNav();updCar();scanPhotos(V);fillLocal(V);if(S.slug)chkDist();else S._ld=S.f.dist;if(focus){const h=V.querySelector("h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}
-function setHash(){const top=S.stack[S.stack.length-1];let h=S.slug||"";if(top&&top.v==="place"&&S.sel)h=S.sel.slug+"-"+S.sel.n;try{if(h&&location.hash.slice(1)!==h)history.replaceState(history.state,"","#"+h);else if(!h&&location.hash)history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}}
+function wantHash(){const top=S.stack[S.stack.length-1];return top&&top.v==="place"&&S.sel?S.sel.slug+"-"+S.sel.n:S.slug||""}
+function setHash(){const h=wantHash();try{if(h&&location.hash.slice(1)!==h)history.replaceState(history.state,"","#"+h);else if(!h&&location.hash)history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}}
 function bind(){V.querySelectorAll("[data-fz]").forEach(el=>el.onclick=()=>{const[la,ln]=el.dataset.fz.split(",").map(Number);if(mobile())snapTo(0);setTimeout(()=>{const[x,y]=P(ln,la);const v=vb();svg.transition().duration(dur(700)).call(zoom.transform,d3.zoomIdentity.translate(v.x,v.y).scale(6).translate(-x,-y))},mobile()?320:0)});
   V.querySelectorAll("[data-p]").forEach(el=>el.onclick=()=>{const p=byId(el.dataset.p);if(p){if(p.slug!==S.slug){S.slug=p.slug;classStates()}S.hl=null;openPlace(p,true)}});
   V.querySelectorAll("[data-t]").forEach(el=>el.onclick=()=>openTrail(+el.dataset.t));
@@ -3145,7 +3148,14 @@ function route(silent,h0){let h=h0!=null?h0:location.hash.slice(1),m=h.match(/^(
     requestAnimationFrame(()=>setTimeout(()=>phGo&&phGo(),50));
     {const L=allPlaces();let i=0;const idle=window.requestIdleCallback||(f=>setTimeout(()=>f({timeRemaining:()=>8}),60));const step=dl=>{const t0=performance.now();while(i<L.length&&(dl.timeRemaining()>2||performance.now()-t0<6)){hay(L[i]);L[i]._cn||(L[i]._cn=" "+canon(L[i].name)+" ");i++}if(i<L.length)idle(step)};setTimeout(()=>idle(step),2500)}
   }catch(e){phGo&&phGo();V.innerHTML=`<div class="empty">Couldn't load the atlas. Reload to try again.</div>`;console.error(e)}
-  addEventListener("hashchange",()=>{const h=location.hash.slice(1);/* links from friends are never set by the app itself */if(h.startsWith("go=")){remember();S.stack.push({v:"vote",a:h.slice(3)});paint(true);if(mobile())snapTo(2);return}if(h.startsWith("votes=")){takeVotes(h.slice(6));return}if(Date.now()-ignHashT<600)return;if(h.startsWith("list=")){remember();S.stack.push({v:"slist",a:h.slice(5)});paint(true);if(mobile())snapTo(2);return}const s=S.states.find(x=>x.slug===h);if(s&&s.status==="done"&&h!==S.slug)openState(s.slug,true);else if(/-\d+$/.test(h)&&!(S.sel&&h===S.sel.slug+"-"+S.sel.n))route(false)});
+  addEventListener("hashchange",async()=>{if(history.state)return;/* Back, forward and the app's own changes carry a state; a link opened in this tab does not */
+    const h=location.hash.slice(1);try{history.replaceState({ita:++navD},"",location.href)}catch(e){}
+    if(h.startsWith("go=")||h.startsWith("list=")){remember();S.stack.push(h[0]==="g"?{v:"vote",a:h.slice(3)}:{v:"slist",a:h.slice(5)});paint(true);if(mobile())snapTo(2)}
+    else if(h.startsWith("votes="))takeVotes(h.slice(6));
+    else{const m=h.match(/^(.*)-(\d+)$/),p=m&&byId(m[1]+":"+m[2]),s=S.states.find(x=>x.status==="done"&&(x.slug===h||m&&x.slug===m[1]));
+      if(p){S.f={...S.f,dist:null};S.tab="explore";setTabs("explore");clearQ();route(false,h);ensureFull(p.slug).catch(()=>{});drawHome()}
+      else if(s)await openState(s.slug,true)}
+    syncNav();setHash()});
 })();
 }
 </script>
