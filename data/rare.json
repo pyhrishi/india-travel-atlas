@@ -1,0 +1,347 @@
+{
+ "checked": "2026-12-23",
+ "events": [
+  {
+   "id": "ardh-kumbh-haridwar",
+   "name": "Haridwar Ardh Kumbh",
+   "ids": [
+    "uttarakhand:49",
+    "uttarakhand:221"
+   ],
+   "every": "Every 6 years",
+   "last": "2021 (full Kumbh)",
+   "start": "2027-01-14",
+   "end": "2027-04-20",
+   "sure": "set",
+   "kind": "faith",
+   "about": "Four months of bathing on the Ganga at Har Ki Pauri, with akhara processions on the main days.",
+   "days": [
+    [
+     "2027-01-14",
+     "Makar Sankranti"
+    ],
+    [
+     "2027-02-06",
+     "Mauni Amavasya"
+    ],
+    [
+     "2027-02-11",
+     "Basant Panchami"
+    ],
+    [
+     "2027-02-20",
+     "Magh Purnima"
+    ],
+    [
+     "2027-03-06",
+     "Amrit Snan, Maha Shivratri"
+    ],
+    [
+     "2027-03-08",
+     "Amrit Snan, Phalguna Amavasya"
+    ],
+    [
+     "2027-04-14",
+     "Amrit Snan, Mesh Sankranti"
+    ],
+    [
+     "2027-04-20",
+     "Chaitra Purnima"
+    ]
+   ],
+   "tip": "For a calmer visit, go two or three days after a main bathing day.",
+   "src": [
+    "Outlook Traveller",
+    "https://www.outlooktraveller.com/News/planning-a-trip-to-haridwar-kumbh-mela-2027-heres-everything-to-know"
+   ]
+  },
+  {
+   "id": "godavari-pushkaralu",
+   "name": "Godavari Pushkaralu",
+   "ids": [
+    "andhra-pradesh:32",
+    "telangana:40",
+    "telangana:58",
+    "telangana:64"
+   ],
+   "every": "Every 12 years",
+   "last": "2015",
+   "start": "2027-06-26",
+   "end": "2027-07-07",
+   "sure": "set",
+   "kind": "faith",
+   "about": "Twelve days of river bathing along the Godavari, from Basar and Kaleshwaram to Bhadrachalam and Rajahmundry.",
+   "tip": "Rajahmundry is the busiest. Smaller ghats upstream are easier with family.",
+   "src": [
+    "ThePrint (PTI)",
+    "https://theprint.in/india/godavari-pushkarams-to-commence-from-june-26-2027/2804981"
+   ]
+  },
+  {
+   "id": "solar-2027",
+   "name": "Partial solar eclipse",
+   "ids": [
+    "tamil-nadu:21",
+    "kerala:60"
+   ],
+   "every": "A deep partial eclipse is rare in any one place",
+   "last": "25 Oct 2022",
+   "start": "2027-08-02",
+   "end": "2027-08-02",
+   "sure": "set",
+   "kind": "sky",
+   "about": "About 60% of the Sun's width is covered at Kanniyakumari near 5 pm, less as you go north: about half at Bengaluru and under a fifth at Delhi.",
+   "tip": "Never look at the Sun without certified eclipse glasses, even when most of it is covered.",
+   "src": [
+    "timeanddate.com",
+    "https://www.timeanddate.com/eclipse/in/india"
+   ]
+  },
+  {
+   "id": "kumbh-nashik",
+   "name": "Nashik–Trimbakeshwar Simhastha Kumbh",
+   "ids": [
+    "maharashtra:105",
+    "maharashtra:106"
+   ],
+   "every": "Every 12 years",
+   "last": "2015",
+   "start": "2027-08-02",
+   "end": "2027-09-12",
+   "sure": "set",
+   "kind": "faith",
+   "about": "The Kumbh on the Godavari. It opened with flag hoisting on 31 October 2026 and runs to July 2028, with the three Amrit Snans between these dates.",
+   "days": [
+    [
+     "2027-08-02",
+     "First Amrit Snan"
+    ],
+    [
+     "2027-08-31",
+     "Second Amrit Snan"
+    ],
+    [
+     "2027-09-11",
+     "Third Amrit Snan, Nashik"
+    ],
+    [
+     "2027-09-12",
+     "Third Amrit Snan, Trimbakeshwar"
+    ]
+   ],
+   "tip": "It falls in the monsoon, so pack for rain and mud.",
+   "src": [
+    "Deccan Chronicle",
+    "https://deccanchronicle.com/nation/nashik-kumbh-mela-2027-to-begin-with-flag-hoisting-on-october-31-2026-1882836"
+   ]
+  },
+  {
+   "id": "raj-jat",
+   "name": "Nanda Devi Raj Jat",
+   "ids": [
+    "uttarakhand:26",
+    "uttarakhand:25",
+    "uttarakhand:212"
+   ],
+   "every": "Every 12 years or so",
+   "last": "2014",
+   "start": "2027-08",
+   "sure": "expected",
+   "kind": "walk",
+   "about": "A 280 km pilgrimage on foot behind a four-horned ram, over Bedni Bugyal and Roopkund to Homkund. It was put off from 2026 to 2027.",
+   "tip": "The dates are due to be announced on Basant Panchami, 11 February 2027. The upper stages are a serious high-altitude trek.",
+   "src": [
+    "ThePrint (PTI)",
+    "https://theprint.in/india/ukhand-nanda-devi-raj-jat-yatra-postponed-to-2027/2830531"
+   ]
+  },
+  {
+   "id": "medaram",
+   "name": "Medaram Sammakka–Saralamma Jatara",
+   "ids": [
+    "telangana:31"
+   ],
+   "every": "Every 2 years",
+   "last": "January 2026",
+   "start": "2028-02",
+   "sure": "expected",
+   "kind": "faith",
+   "about": "One of the world's largest tribal gatherings: four days in the forest at Medaram, honouring two Koya goddesses.",
+   "tip": "The priests announce the dates about seven months ahead. A smaller jatara runs 17–20 February 2027.",
+   "src": [
+    "Deccan Chronicle",
+    "https://www.deccanchronicle.com/southern-states/telangana/mulugu-medaram-mini-jatara-dates-finalised-for-february-1720-1991109"
+   ]
+  },
+  {
+   "id": "mahamaham",
+   "name": "Kumbakonam Mahamaham",
+   "ids": [
+    "tamil-nadu:271",
+    "tamil-nadu:69"
+   ],
+   "every": "Every 12 years",
+   "last": "22 February 2016",
+   "start": "2028-03-09",
+   "end": "2028-03-09",
+   "sure": "set",
+   "kind": "faith",
+   "about": "The bathing festival of the south, at the Mahamaham tank ringed by 16 pavilions. The main day closes a ten-day festival.",
+   "tip": "Stay in Thanjavur or Mayiladuthurai and come in by train.",
+   "src": [
+    "DT Next",
+    "https://www.dtnext.in/news/tamilnadu/mahamaham-festival-collector-drm-inspect-kumbakonam-railway-station"
+   ]
+  },
+  {
+   "id": "simhastha-ujjain",
+   "name": "Ujjain Simhastha",
+   "ids": [
+    "madhya-pradesh:33",
+    "madhya-pradesh:31"
+   ],
+   "every": "Every 12 years",
+   "last": "2016",
+   "start": "2028-03-27",
+   "end": "2028-05-27",
+   "sure": "set",
+   "kind": "faith",
+   "about": "The Kumbh on the Shipra, below Mahakaleshwar. The three royal baths fall between 9 April and 8 May.",
+   "days": [
+    [
+     "2028-04-09",
+     "First royal bath (proposed)"
+    ],
+    [
+     "2028-04-23",
+     "Second royal bath (proposed)"
+    ],
+    [
+     "2028-05-08",
+     "Third royal bath (proposed)"
+    ]
+   ],
+   "tip": "April and May pass 40°C here. Bathe and walk early in the morning.",
+   "src": [
+    "Deccan Chronicle",
+    "https://www.deccanchronicle.com/nation/madhya-pradesh-40-crore-devotees-expected-to-turn-up-in-simhastha-kumbh-mela-2028-infrastructure-being-developed-at-a-cost-of-rs-25000-crore-cm-yadav-1966718"
+   ]
+  },
+  {
+   "id": "naropa",
+   "name": "Naropa festival, Hemis",
+   "ids": [
+    "ladakh:8"
+   ],
+   "every": "Every 12 years",
+   "last": "September 2016",
+   "start": "2028",
+   "sure": "expected",
+   "kind": "faith",
+   "about": "Ladakh's largest Buddhist gathering, when the six bone ornaments of the saint Naropa are worn at Hemis.",
+   "tip": "The year follows from the 12-year cycle. The monastery hasn't announced dates yet.",
+   "src": [
+    "Business Standard (PTI)",
+    "https://www.business-standard.com/article/pti-stories/kumbh-mela-of-the-himalayas-begins-in-leh-116091601049_1.html"
+   ]
+  },
+  {
+   "id": "kurinji",
+   "name": "Neelakurinji in bloom, Munnar",
+   "ids": [
+    "kerala:45",
+    "kerala:167",
+    "kerala:44"
+   ],
+   "every": "Every 12 years",
+   "last": "2018",
+   "start": "2030-08",
+   "end": "2030-10",
+   "sure": "expected",
+   "kind": "nature",
+   "about": "The grass hills of Eravikulam turn blue-purple. Each plant flowers once, seeds and dies.",
+   "tip": "Peak bloom is usually August to October, and it needs dry spells. A separate patch near Chokramudi flowered in 2026.",
+   "src": [
+    "Kerala Tourism",
+    "https://www.keralatourism.org/neelakurinji"
+   ]
+  },
+  {
+   "id": "bahubali",
+   "name": "Mahamastakabhisheka, Shravanabelagola",
+   "ids": [
+    "karnataka:82"
+   ],
+   "every": "Every 12 years",
+   "last": "17–25 February 2018",
+   "start": "2030",
+   "sure": "expected",
+   "kind": "faith",
+   "about": "The 17-metre Bahubali is bathed in milk, sugarcane juice, saffron and flowers from scaffolding above his head.",
+   "tip": "Hotels nearby sell out fast. Hassan and Channarayapatna are the usual bases.",
+   "src": [
+    "Karnataka Tourism",
+    "https://karnatakatourism.org/experiences/shravanabelagola-mahamastakabhisheka"
+   ]
+  },
+  {
+   "id": "solar-2031",
+   "name": "Ring-of-fire solar eclipse",
+   "ids": [
+    "kerala:60",
+    "tamil-nadu:1",
+    "kerala:44"
+   ],
+   "every": "Last seen from the south in December 2019",
+   "last": "26 December 2019",
+   "start": "2031-05-21",
+   "end": "2031-05-21",
+   "sure": "set",
+   "kind": "sky",
+   "about": "The Moon leaves a thin ring of Sun over Kochi, Alappuzha, Munnar and Madurai, a little after 1 pm.",
+   "tip": "May brings pre-monsoon cloud to Kerala, so Madurai's side of the hills has better odds. Use certified eclipse glasses.",
+   "src": [
+    "timeanddate.com",
+    "https://www.timeanddate.com/eclipse/in/india"
+   ]
+  },
+  {
+   "id": "solar-2034",
+   "name": "Total solar eclipse",
+   "ids": [
+    "ladakh:1",
+    "ladakh:45"
+   ],
+   "every": "The first total eclipse over India since 2009",
+   "last": "22 July 2009",
+   "start": "2034-03-20",
+   "end": "2034-03-20",
+   "sure": "set",
+   "kind": "sky",
+   "about": "Day turns to dusk over Srinagar and Leh at about 5:20 pm, with the Sun low in the west.",
+   "tip": "Passes are usually shut in March, so plan on flying in. Pick a spot with a clear western horizon.",
+   "src": [
+    "timeanddate.com",
+    "https://www.timeanddate.com/eclipse/in/india"
+   ]
+  },
+  {
+   "id": "nabakalebara",
+   "name": "Nabakalebara, Puri",
+   "ids": [
+    "odisha:2"
+   ],
+   "every": "Every 8, 12 or 19 years",
+   "last": "2015",
+   "start": "2034-07",
+   "sure": "expected",
+   "kind": "faith",
+   "about": "The wooden Jagannath, Balabhadra, Subhadra and Sudarshan are carved anew and the old ones buried, before a vast Rath Yatra.",
+   "tip": "It follows the year with two Ashadha months, which is 2034.",
+   "src": [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Nabakalebara_2015"
+   ]
+  }
+ ]
+}
