@@ -43,7 +43,7 @@
   "slug": "bihar",
   "type": "State",
   "status": "done",
-  "count": 243,
+  "count": 241,
   "best": [
    [
     10,
@@ -82,7 +82,7 @@
   "slug": "gujarat",
   "type": "State",
   "status": "done",
-  "count": 323,
+  "count": 322,
   "best": [
    [
     10,
@@ -177,7 +177,7 @@
   "slug": "maharashtra",
   "type": "State",
   "status": "done",
-  "count": 727,
+  "count": 723,
   "best": [
    [
     10,
@@ -281,7 +281,7 @@
   "slug": "sikkim",
   "type": "State",
   "status": "done",
-  "count": 137,
+  "count": 136,
   "best": [
    [
     3,
@@ -298,7 +298,7 @@
   "slug": "tamil-nadu",
   "type": "State",
   "status": "done",
-  "count": 740,
+  "count": 739,
   "best": [
    [
     11,
@@ -350,7 +350,7 @@
   "slug": "uttarakhand",
   "type": "State",
   "status": "done",
-  "count": 290,
+  "count": 288,
   "best": [
    [
     3,
@@ -445,7 +445,7 @@
   "slug": "ladakh",
   "type": "UT",
   "status": "done",
-  "count": 128,
+  "count": 127,
   "best": [
    [
     6,

@@ -7280,8 +7280,8 @@
    "district": "The Nilgiris",
    "category": "Waterfall",
    "g": "water",
-   "lat": 11.33,
-   "lng": 76.77,
+   "lat": 11.338,
+   "lng": 76.7368,
    "why": "Falls below Coonoor's first hydro station",
    "tier": "gem",
    "months": [
@@ -9801,22 +9801,6 @@
     3
    ],
    "time": "1–2 hrs"
-  },
-  {
-   "n": 559,
-   "name": "Katary Falls",
-   "district": "The Nilgiris",
-   "category": "Waterfall",
-   "g": "water",
-   "lat": 11.338,
-   "lng": 76.7368,
-   "why": "55 m fall that fed India's early hydro plant",
-   "tier": "top",
-   "months": [
-    7,
-    12
-   ],
-   "time": "2 hrs"
   },
   {
    "n": 560,

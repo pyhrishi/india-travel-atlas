@@ -995,15 +995,21 @@
    "district": "Soreng",
    "category": "Wildlife",
    "g": "wildlife",
-   "lat": 27.16,
-   "lng": 88.13,
+   "lat": 27.1942,
+   "lng": 88.1183,
    "why": "Rhododendron forests in spring",
    "tier": "top",
    "months": [
     3,
     5
    ],
-   "time": "Full day"
+   "time": "Full day",
+   "trek": {
+    "kind": "Hike",
+    "el": 3200,
+    "diff": "Easy",
+    "base": "Hilley"
+   }
   },
   {
    "n": 50,
@@ -1579,28 +1585,6 @@
     "el": 4100,
     "diff": "Moderate",
     "base": "Lachung"
-   }
-  },
-  {
-   "n": 82,
-   "name": "Varsey Rhododendron Sanctuary",
-   "district": "Soreng",
-   "category": "Hike",
-   "g": "hills",
-   "lat": 27.1942,
-   "lng": 88.1183,
-   "why": "4 km walk through rhododendrons in bloom to the Varsey hut",
-   "tier": "top",
-   "months": [
-    3,
-    5
-   ],
-   "time": "1 day",
-   "trek": {
-    "kind": "Hike",
-    "el": 3200,
-    "diff": "Easy",
-    "base": "Hilley"
    }
   },
   {

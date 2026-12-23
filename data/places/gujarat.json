@@ -2532,22 +2532,6 @@
    "time": "1 hr"
   },
   {
-   "name": "Amul Dairy & Museum",
-   "district": "Anand",
-   "category": "Factory",
-   "g": "culture",
-   "lat": 22.55,
-   "lng": 72.95,
-   "why": "Home of India's milk revolution",
-   "tier": "gem",
-   "n": 124,
-   "months": [
-    10,
-    3
-   ],
-   "time": "1–2 hrs"
-  },
-  {
    "name": "Vadtal Swaminarayan Temple",
    "district": "Kheda",
    "category": "Temple",

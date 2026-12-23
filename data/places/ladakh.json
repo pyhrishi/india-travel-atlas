@@ -1224,7 +1224,13 @@
     5,
     9
    ],
-   "time": "2 days on foot"
+   "time": "2 days on foot",
+   "trek": {
+    "kind": "Trek",
+    "el": 3850,
+    "diff": "Moderate",
+    "base": "Cha"
+   }
   },
   {
    "n": 55,
@@ -1502,28 +1508,6 @@
     "el": 5091,
     "diff": "Difficult",
     "base": "Padum"
-   }
-  },
-  {
-   "n": 69,
-   "name": "Phugtal Monastery",
-   "district": "Zanskar",
-   "category": "Trek",
-   "g": "hills",
-   "lat": 33.2684,
-   "lng": 77.1795,
-   "why": "Monastery built into a cliff cave in Zanskar",
-   "tier": "top",
-   "months": [
-    6,
-    9
-   ],
-   "time": "3 days",
-   "trek": {
-    "kind": "Trek",
-    "el": 3850,
-    "diff": "Moderate",
-    "base": "Cha"
    }
   },
   {

@@ -735,7 +735,13 @@
     10,
     4
    ],
-   "time": "2 hrs"
+   "time": "2 hrs",
+   "trek": {
+    "kind": "Hike",
+    "el": 2438,
+    "diff": "Easy",
+    "base": "Sari"
+   }
   },
   {
    "n": 30,
@@ -789,10 +795,16 @@
     5,
     10
    ],
-   "time": "1–2 hrs",
+   "time": "3 days",
    "circ": [
     "panchkedar"
-   ]
+   ],
+   "trek": {
+    "kind": "Trek",
+    "el": 3497,
+    "diff": "Moderate",
+    "base": "Ransi"
+   }
   },
   {
    "n": 33,
@@ -3038,28 +3050,6 @@
    }
   },
   {
-   "n": 156,
-   "name": "Deoria Tal",
-   "district": "Rudraprayag",
-   "category": "Hike",
-   "g": "hills",
-   "lat": 30.522,
-   "lng": 79.128,
-   "why": "Lake that mirrors the Chaukhamba peaks, a 2.5 km walk from Sari",
-   "tier": "top",
-   "months": [
-    3,
-    12
-   ],
-   "time": "1 day",
-   "trek": {
-    "kind": "Hike",
-    "el": 2438,
-    "diff": "Easy",
-    "base": "Sari"
-   }
-  },
-  {
    "n": 157,
    "name": "Bali Pass",
    "district": "Uttarkashi",
@@ -3366,28 +3356,6 @@
     "el": 4135,
     "diff": "Difficult",
     "base": "Kedarnath"
-   }
-  },
-  {
-   "n": 171,
-   "name": "Madmaheshwar",
-   "district": "Rudraprayag",
-   "category": "Trek",
-   "g": "hills",
-   "lat": 30.636,
-   "lng": 79.216,
-   "why": "Panch Kedar temple in a meadow below Chaukhamba",
-   "tier": "top",
-   "months": [
-    5,
-    10
-   ],
-   "time": "3 days",
-   "trek": {
-    "kind": "Trek",
-    "el": 3497,
-    "diff": "Moderate",
-    "base": "Ransi"
    }
   },
   {

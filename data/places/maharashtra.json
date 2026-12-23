@@ -2351,7 +2351,13 @@
     10,
     3
    ],
-   "time": "1–2 hrs"
+   "time": "Half day",
+   "trek": {
+    "kind": "Hike",
+    "el": 1100,
+    "diff": "Easy",
+    "base": "Saputara"
+   }
   },
   {
    "n": 110,
@@ -3561,7 +3567,13 @@
     10,
     3
    ],
-   "time": "1–2 hrs"
+   "time": "Half day",
+   "trek": {
+    "kind": "Hike",
+    "el": 690,
+    "diff": "Easy",
+    "base": "Peth"
+   }
   },
   {
    "n": 176,
@@ -3577,7 +3589,13 @@
     10,
     3
    ],
-   "time": "Full day"
+   "time": "Full day",
+   "trek": {
+    "kind": "Hike",
+    "el": 701,
+    "diff": "Moderate",
+    "base": "Thakurwadi"
+   }
   },
   {
    "n": 177,
@@ -3936,28 +3954,6 @@
     "kind": "Hike",
     "el": 701,
     "diff": "Difficult",
-    "base": "Thakurwadi"
-   }
-  },
-  {
-   "n": 198,
-   "name": "Prabalgad",
-   "district": "Raigad",
-   "category": "Hike",
-   "g": "hills",
-   "lat": 18.9712,
-   "lng": 73.2253,
-   "why": "Forested plateau fort between Panvel and Matheran",
-   "tier": "gem",
-   "months": [
-    10,
-    2
-   ],
-   "time": "1 day",
-   "trek": {
-    "kind": "Hike",
-    "el": 701,
-    "diff": "Moderate",
     "base": "Thakurwadi"
    }
   },
@@ -4564,28 +4560,6 @@
    }
   },
   {
-   "n": 226,
-   "name": "Kothaligad",
-   "district": "Raigad",
-   "category": "Hike",
-   "g": "hills",
-   "lat": 18.9921,
-   "lng": 73.5124,
-   "why": "Pinnacle fort with a rock-cut inner staircase",
-   "tier": "gem",
-   "months": [
-    7,
-    2
-   ],
-   "time": "Half day",
-   "trek": {
-    "kind": "Hike",
-    "el": 690,
-    "diff": "Easy",
-    "base": "Peth"
-   }
-  },
-  {
    "n": 227,
    "name": "Hadsar",
    "district": "Pune",
@@ -4693,28 +4667,6 @@
     "el": 1200,
     "diff": "Moderate",
     "base": "Aundhewadi"
-   }
-  },
-  {
-   "n": 232,
-   "name": "Hatgad",
-   "district": "Nashik",
-   "category": "Hike",
-   "g": "hills",
-   "lat": 20.54,
-   "lng": 73.84,
-   "why": "Fort near Saputara with water tanks on top",
-   "tier": "gem",
-   "months": [
-    7,
-    2
-   ],
-   "time": "Half day",
-   "trek": {
-    "kind": "Hike",
-    "el": 1100,
-    "diff": "Easy",
-    "base": "Saputara"
    }
   },
   {
@@ -12390,22 +12342,6 @@
     3
    ],
    "time": "2 hrs"
-  },
-  {
-   "n": 700,
-   "name": "Shelarwadi Caves",
-   "district": "Pune",
-   "category": "Buddhist site",
-   "g": "buddhist",
-   "lat": 18.6923,
-   "lng": 73.7041,
-   "why": "1st-century caves with an inscription, near Talegaon",
-   "tier": "gem",
-   "months": [
-    10,
-    3
-   ],
-   "time": "1 hr"
   },
   {
    "n": 701,

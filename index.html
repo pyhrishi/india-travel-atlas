@@ -735,12 +735,20 @@ const say=m=>{const l=$("#live");l.textContent="";setTimeout(()=>l.textContent=m
 
 /* ---------- state ---------- */
 const S={states:[],data:{},full:{},slug:null,stack:[],tab:"explore",sel:null,hl:null,coll:null,trail:null,f:{cat:null,tier:null,mon:0,tm:null,dist:null,sort:"now"},q:"",feats:[],topo:null,fitK:1};
+/* places removed as duplicates -> the entry that stays: keeps saved marks, trips, lists and old links working */
+const MERGED={"ladakh:69":"ladakh:54","maharashtra:226":"maharashtra:175","maharashtra:198":"maharashtra:176","maharashtra:232":"maharashtra:109","maharashtra:700":"maharashtra:696","sikkim:82":"sikkim:49","uttarakhand:156":"uttarakhand:29","uttarakhand:171":"uttarakhand:32","gujarat:124":"gujarat:172","tamil-nadu:559":"tamil-nadu:401","bihar:180":"bihar:93","bihar:182":"bihar:7"};
+function remap(o){
+  if(Array.isArray(o)){let hit=0;for(let i=0;i<o.length;i++){if(typeof o[i]==="string"){if(MERGED[o[i]]){o[i]=MERGED[o[i]];hit=1}}else if(o[i]&&typeof o[i]==="object")remap(o[i])}if(hit){const s=new Set();for(let i=0;i<o.length;i++)if(typeof o[i]==="string"){if(s.has(o[i]))o.splice(i--,1);else s.add(o[i])}}return o}
+  if(o&&typeof o==="object")for(const k of Object.keys(o)){const v=o[k],n=MERGED[k];if(typeof v==="string"&&MERGED[v])o[k]=MERGED[v];else if(v&&typeof v==="object")remap(v);
+    if(n){const a=o[n],b=o[k];o[n]=a==null?b:Array.isArray(a)&&Array.isArray(b)?a.concat(b):typeof a==="string"&&typeof b==="string"&&a!==b?a+"\n"+b:a;delete o[k]}}
+  return o}
 const blankM=()=>({want:{},been:{},notes:{},trip:[],base:{},t:0,home:null,interests:[],onboarded:false,visits:{},photos:{},plans:[],trips:[],lists:[],skip:{},taste:{g:{},s:{}}});
 let M=blankM();
 try{const l=JSON.parse(localStorage.getItem("ita-v2")||"null");if(l)M=Object.assign(M,l);else if(window.__SEED)M=Object.assign(M,window.__SEED)}catch(e){if(window.__SEED)M=Object.assign(M,window.__SEED)}
+remap(M);
 const OFFLINE=!!window.__OFF,PWA=!!window.__PWA,STANDALONE=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 const id=p=>p.slug+":"+p.n;
-const byId=k=>{const[s,n]=k.split(":");return S.data[s]&&S.data[s].places.find(p=>p.n==n)};
+const byId=k=>{const[s,n]=(MERGED[k]||k).split(":");return S.data[s]&&S.data[s].places.find(p=>p.n==n)};
 const stOf=slug=>S.states.find(s=>s.slug===slug);
 const curD=()=>S.data[S.slug];
 /* v51 helpers: time needed, search aliases, collections, state notes */
@@ -768,7 +776,7 @@ let syncMsg="Saved on this device";const setSync=m=>{syncMsg=m;const el=$("#sync
 (async()=>{try{if(!window.claude||!window.claude.use)return;const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);if(!db||!user)return;
   const uid=await user.id();if(!uid)return;DB=db;UID=uid;REF=db.doc("data/users/"+uid+"/atlas");
   const snap=await REF.get();
-  if(snap.exists){const r=snap.data();if((r.t||0)>(M.t||0)){M=Object.assign(blankM(),JSON.parse(JSON.stringify(r)));if(M.onboarded&&$("#ob"))$("#ob").hidden=true;try{localStorage.setItem("ita-v2",JSON.stringify(M))}catch(e){}hdr();route(true);drawPins();drawRoute()}else if((M.t||0)>(r.t||0))push();setSync("Synced with your account");loadShared()}
+  if(snap.exists){const r=snap.data();if((r.t||0)>(M.t||0)){M=remap(Object.assign(blankM(),JSON.parse(JSON.stringify(r))));if(M.onboarded&&$("#ob"))$("#ob").hidden=true;try{localStorage.setItem("ita-v2",JSON.stringify(M))}catch(e){}hdr();route(true);drawPins();drawRoute()}else if((M.t||0)>(r.t||0))push();setSync("Synced with your account");loadShared()}
   else{if(M.t)push();setSync("Synced with your account");loadShared()}
 }catch(e){}})();
 
@@ -3113,7 +3121,7 @@ function drawFx(){if(!gFx)return;gFx.selectAll("*").remove();if(S.slug||S.coll||
   .on("keydown",(e,f)=>{if(e.key==="Enter")e.currentTarget.dispatchEvent(new MouseEvent("click"))});
  sizeFx()}
 function sizeFx(){if(!gFx)return;gFx.selectAll("g.fxp rect").attr("transform",`rotate(45) scale(${1/Math.max(1,K**.85)})`)}
-function route(silent,h0){const h=h0!=null?h0:location.hash.slice(1);const m=h.match(/^(.*)-(\d+)$/);
+function route(silent,h0){let h=h0!=null?h0:location.hash.slice(1),m=h.match(/^(.*)-(\d+)$/);if(m&&MERGED[m[1]+":"+m[2]]){h=MERGED[m[1]+":"+m[2]].replace(":","-");m=h.match(/^(.*)-(\d+)$/)}
   if(m&&S.data[m[1]]){const p=S.data[m[1]].places.find(x=>x.n==m[2]);if(p){S.slug=m[1];classStates();S.stack=[{v:"explore"}];openPlace(p,!silent);return}}
   paint()}
 (async()=>{

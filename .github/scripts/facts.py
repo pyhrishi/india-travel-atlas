@@ -179,6 +179,7 @@ RIGHT_ARTICLE = {
     'maharashtra:325': 'Kasba Ganapati',  # Kasba Ganpati
     'odisha:175': 'Baitala Deula',  # Baitala Deula
     'rajasthan:321': 'Varun Sagar Lake',  # Foy Sagar
+    'tamil-nadu:401': 'Katary Falls',  # Kattery Falls
     'uttar-pradesh:206': 'Muir Central College',  # Muir College
     'uttarakhand:50': 'Mansa Devi Temple, Haridwar',  # Mansa Devi & Chandi Devi
     'uttarakhand:151': 'Mount Shivling',  # Shivling (Garhwal)

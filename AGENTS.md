@@ -31,7 +31,7 @@ python3 tools/bump_sw.py
 - Write JSON with `ensure_ascii=False, indent=1` to keep diffs small.
 - Always `git pull --rebase` before you start and before you push: the GitHub Actions commit to `data/facts/` and `data/photos.json` often.
 - Every push to `main` triggers the "Verify places" workflow; a new waiting run replaces an older waiting one. Batch your changes into few pushes.
-- Never delete a place without the owner (Hrishikesh) approving the list first.
+- Never delete a place without the owner (Hrishikesh) approving the list first. When a duplicate goes, add `old -> kept` to `MERGED` in `index.html` so saved marks and old links follow it, and never reuse its number.
 - Facts must be checkable: when you change a description, base it on the matched Wikipedia article (`data/facts`) or another reliable source. No marketing words ("must-visit", "breathtaking", "hidden gem").
 - Indian English spelling; place names as commonly signposted.
 - Test by serving the folder (`python3 -m http.server`) and opening it in a browser; check the console for errors.

@@ -3220,22 +3220,6 @@
    "time": "1–2 hrs"
   },
   {
-   "n": 180,
-   "name": "Eco Park, Patna",
-   "district": "Patna",
-   "category": "Park",
-   "g": "culture",
-   "lat": 25.602,
-   "lng": 85.117,
-   "why": "Riverside park of theme gardens on Strand Road",
-   "tier": "top",
-   "months": [
-    10,
-    3
-   ],
-   "time": "1–2 hrs"
-  },
-  {
    "n": 181,
    "name": "ISKCON Temple, Patna",
    "district": "Patna",
@@ -3244,22 +3228,6 @@
    "lat": 25.6081,
    "lng": 85.1344,
    "why": "108-ft-high temple with 84 pillars, opened in 2022",
-   "tier": "top",
-   "months": [
-    10,
-    3
-   ],
-   "time": "1 hr"
-  },
-  {
-   "n": 182,
-   "name": "Shitala Mata Temple and Agam Kuan, Patna",
-   "district": "Patna",
-   "category": "Temple",
-   "g": "temple",
-   "lat": 25.5981,
-   "lng": 85.1967,
-   "why": "Goddess temple by the Agam Kuan, an Ashoka-era well",
    "tier": "top",
    "months": [
     10,
