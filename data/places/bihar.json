@@ -2962,6 +2962,710 @@
     "base": "Valmiki Nagar",
     "permit": "Forest permit"
    }
+  },
+  {
+   "n": 164,
+   "name": "Vajrasana, Bodh Gaya",
+   "district": "Gaya",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.696,
+   "lng": 84.9912,
+   "why": "Ashoka's stone seat marking where the Buddha sat",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 165,
+   "name": "Harsai Stupa",
+   "district": "Begusarai",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 25.55,
+   "lng": 86.28,
+   "why": "Remains of a large Buddhist stupa group by the Burhi Gandak",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 166,
+   "name": "Jaimangla Garh Temple",
+   "district": "Begusarai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.5922,
+   "lng": 86.1613,
+   "why": "Goddess temple by Kanwar Lake among monkeys",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Budhanath Temple",
+   "district": "Bhagalpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.2548,
+   "lng": 86.9749,
+   "why": "Shiva temple on the Ganga at Bhagalpur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 168,
+   "name": "Statue of Vasupujya, Champapur",
+   "district": "Bhagalpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.25,
+   "lng": 87,
+   "why": "31-ft statue at the Tirthankara's birthplace, Champapur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 169,
+   "name": "Jain Siddhant Bhawan",
+   "district": "Bhojpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.5622,
+   "lng": 84.6733,
+   "why": "1903 library of palm-leaf Jain books, at Arrah",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 170,
+   "name": "Ahalya Sthan",
+   "district": "Darbhanga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.3125,
+   "lng": 85.8145,
+   "why": "17th-century temple to Ahalya, freed by Rama in the epic",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 171,
+   "name": "Darbhanga Planetarium",
+   "district": "Darbhanga",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 26.1717,
+   "lng": 85.8944,
+   "why": "2023 planetarium and science museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 172,
+   "name": "Viraat Ramayan Mandir",
+   "district": "East Champaran",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.382,
+   "lng": 84.933,
+   "why": "Very tall temple complex being built near Kesaria",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 173,
+   "name": "Koncheshwar Mahadev Temple",
+   "district": "Gaya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.9337,
+   "lng": 84.7716,
+   "why": "Old brick Shiva temple at Konch",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 174,
+   "name": "Sitamarhi Cave",
+   "district": "Nawada",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 24.9,
+   "lng": 85.28,
+   "why": "Single polished Maurya cave in a lone boulder",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 175,
+   "name": "Tomb of Bakhtiyar Khan",
+   "district": "Kaimur",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 25.0308,
+   "lng": 83.4883,
+   "why": "Square domed tomb near Chainpur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 176,
+   "name": "Giriyak Stupa",
+   "district": "Nalanda",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 25.025,
+   "lng": 85.5131,
+   "why": "Cylinder-shaped brick stupa on a hill above the Panchane",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 177,
+   "name": "Jivakamravana (Jivakarama Vihara), Rajgir",
+   "district": "Nalanda",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.9953,
+   "lng": 85.4334,
+   "why": "Oval halls of a mango-grove monastery given by the Buddha's doctor",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 178,
+   "name": "Telhara Monastery",
+   "district": "Nalanda",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 25.2263,
+   "lng": 85.1816,
+   "why": "Monastery dug since 2009, older than Nalanda in parts",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 179,
+   "name": "Bharatiya Nritya Kala Mandir",
+   "district": "Patna",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.613,
+   "lng": 85.1402,
+   "why": "Dance masks, instruments and bronzes in central Patna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 180,
+   "name": "Eco Park, Patna",
+   "district": "Patna",
+   "category": "Park",
+   "g": "culture",
+   "lat": 25.3552,
+   "lng": 85.648,
+   "why": "Riverside park of theme gardens on Strand Road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 181,
+   "name": "ISKCON Temple, Patna",
+   "district": "Patna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.6081,
+   "lng": 85.1344,
+   "why": "108-ft-high temple with 84 pillars, opened in 2022",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 182,
+   "name": "Shitala Mata Temple and Agam Kuan, Patna",
+   "district": "Patna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.6222,
+   "lng": 85.1333,
+   "why": "Goddess temple by the Agam Kuan, an Ashoka-era well",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 183,
+   "name": "Jalalgarh Fort",
+   "district": "Purnia",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 25.941,
+   "lng": 87.545,
+   "why": "300-year-old fort that guarded the Nepal border",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 184,
+   "name": "Tomb of Hasan Khan Suri",
+   "district": "Rohtas",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 24.9487,
+   "lng": 84.0144,
+   "why": "16th-century tomb of Sher Shah's father",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 185,
+   "name": "Udaypur Wildlife Sanctuary",
+   "district": "West Champaran",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 26.8158,
+   "lng": 84.4325,
+   "why": "Ox-bow lake and swamp forest near Bettiah, a Ramsar site",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 186,
+   "name": "Deo Fort",
+   "district": "Aurangabad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 24.6589,
+   "lng": 84.4342,
+   "why": "Ruined palace-fort of the Deo rajas",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 187,
+   "name": "Tomb of Shamsher Khan (Shamshernagar)",
+   "district": "Aurangabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 25.0905,
+   "lng": 84.4595,
+   "why": "18th-century tomb of a Mughal governor by the Son",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 188,
+   "name": "Begusarai Museum",
+   "district": "Begusarai",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.4254,
+   "lng": 86.1387,
+   "why": "Pala-age stone figures and coins of the district",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 189,
+   "name": "Masarh",
+   "district": "Bhojpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.5578,
+   "lng": 84.578,
+   "why": "Village find-place of a Maurya-age stone lion",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Mitheshwarnath Shiva Temple",
+   "district": "Darbhanga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.1697,
+   "lng": 85.9091,
+   "why": "Village Shiva temple in Darbhanga",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Sringri Rishi Dham",
+   "district": "Lakhisarai",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.1269,
+   "lng": 86.2343,
+   "why": "Hill spring shrine to the sage of Rama's birth",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 192,
+   "name": "Kalyaneshwar Mahadev Mandir",
+   "district": "Madhubani",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.6019,
+   "lng": 85.9942,
+   "why": "Shiva temple of Mithila's yearly circuit, on the Nepal border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 193,
+   "name": "Odantapuri Site, Bihar Sharif",
+   "district": "Nalanda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.197,
+   "lng": 85.518,
+   "why": "Mound site of India's second-oldest great monastery",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 194,
+   "name": "Rajgir (Pant) Wildlife Sanctuary",
+   "district": "Nalanda",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.9928,
+   "lng": 85.4233,
+   "why": "Forest hills around Rajgir with nilgai and chital",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 195,
+   "name": "Gurdwara Gobind Ghat (Kangan Ghat side), Patna",
+   "district": "Patna",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 25.608,
+   "lng": 85.1675,
+   "why": "Riverside gurdwara where young Gobind Rai played",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 196,
+   "name": "Kamaldah Jain temple",
+   "district": "Patna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.5966,
+   "lng": 85.2031,
+   "why": "Patna's oldest Jain temples, by an old lotus lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 197,
+   "name": "Rajendra Setu",
+   "district": "Patna",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 25.3756,
+   "lng": 85.9983,
+   "why": "1959 bridge at Simaria, first to join north and south Bihar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 198,
+   "name": "Rajendra Smriti Sangrahalaya",
+   "district": "Patna",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.6325,
+   "lng": 85.1153,
+   "why": "Rajendra Prasad's home after retirement, at Sadaqat Ashram",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 199,
+   "name": "Vikramshila Setu",
+   "district": "Bhagalpur",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 25.278,
+   "lng": 87.028,
+   "why": "4.7 km Ganga bridge at Bhagalpur, over the dolphin sanctuary",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 200,
+   "name": "Indrapuri Barrage",
+   "district": "Rohtas",
+   "category": "Dam",
+   "g": "water",
+   "lat": 24.8369,
+   "lng": 84.1344,
+   "why": "1,407 m barrage on the Son",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 201,
+   "name": "Maa Vishhari Sthan Diwari",
+   "district": "Saharsa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.8315,
+   "lng": 86.5823,
+   "why": "Old village temple rich in black-stone images",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 202,
+   "name": "Mandana Bharati Dham, Mahishi",
+   "district": "Saharsa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.847,
+   "lng": 86.4717,
+   "why": "Village of the debate between Mandana Mishra and Shankara",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 203,
+   "name": "Matsyagandha Lake",
+   "district": "Saharsa",
+   "category": "Lake",
+   "g": "water",
+   "lat": 25.9042,
+   "lng": 86.5875,
+   "why": "Lake with a temple and boating at Saharsa",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 204,
+   "name": "Pandav Sthan",
+   "district": "Samastipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.6867,
+   "lng": 85.8009,
+   "why": "Mound with finds from the Kushan age",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 205,
+   "name": "Arrah–Chhapra Bridge",
+   "district": "Saran",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 25.7279,
+   "lng": 84.8144,
+   "why": "4 km Ganga bridge with extradosed cables",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 206,
+   "name": "Vishnu Temple, Ganpatganj",
+   "district": "Supaul",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.2839,
+   "lng": 86.8289,
+   "why": "South Indian-style Vishnu temple at Ganpatganj",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Ramchaura Mandir",
+   "district": "Vaishali",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.6667,
+   "lng": 85.2167,
+   "why": "Hajipur temple with footprints of Rama",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

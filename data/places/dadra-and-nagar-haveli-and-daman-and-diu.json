@@ -440,6 +440,22 @@
     3
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 25,
+   "name": "Fudam Bird Sanctuary, Diu",
+   "district": "Diu",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 20.7251,
+   "lng": 70.9544,
+   "why": "Wetland of flamingos and waders on Diu",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
   }
  ],
  "festivals": [

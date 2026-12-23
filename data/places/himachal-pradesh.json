@@ -4970,6 +4970,518 @@
     ],
     "warn": "Landslide-prone; check road status"
    }
+  },
+  {
+   "n": 252,
+   "name": "Chehni Kothi, Banjar",
+   "district": "Kullu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.6276,
+   "lng": 77.3581,
+   "why": "Tall fortified tower of stone and timber with a temple inside",
+   "tier": "icon",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Parvati Valley",
+   "district": "Kullu",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 31.9924,
+   "lng": 77.4818,
+   "why": "Valley of Kasol, Manikaran and Kheerganga",
+   "tier": "icon",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 254,
+   "name": "Jatoli Shiv Temple, Solan",
+   "district": "Solan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.8803,
+   "lng": 77.1269,
+   "why": "Very tall Shiva temple built over some 40 years",
+   "tier": "icon",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 255,
+   "name": "Banni Mata Temple, Chamba",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.541,
+   "lng": 76.461,
+   "why": "Goddess temple at 8,500 ft below Tundah",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 256,
+   "name": "Lakshana Devi Temple, Bharmour",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.4423,
+   "lng": 76.5374,
+   "why": "7th-century wooden temple with carved doorway and Meruvarman's Durga",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 257,
+   "name": "Lama Dal",
+   "district": "Chamba",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.3367,
+   "lng": 76.3308,
+   "why": "Sacred lakes at about 3,960 m in Chamba",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 258,
+   "name": "Mindhal Mata Temple, Pangi",
+   "district": "Chamba",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.9833,
+   "lng": 76.45,
+   "why": "Goddess temple on the Chenab across from Pangi's road",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 259,
+   "name": "Aadi Himani Chamunda",
+   "district": "Kangra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.1927,
+   "lng": 76.4506,
+   "why": "Original Chamunda shrine at 3,000 m, a stiff walk up",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 260,
+   "name": "Bagalamukhi Temple, Himachal Pradesh",
+   "district": "Kangra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.968,
+   "lng": 76.207,
+   "why": "Yellow temple of Bagalamukhi, visited for court cases, at Bankhandi",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 261,
+   "name": "Bathu Ki Ladi Temples",
+   "district": "Kangra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.0472,
+   "lng": 76.0036,
+   "why": "Temples under Pong Dam water for most of the year, seen March to June",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 262,
+   "name": "Gopalpur Zoo (Dhauladhar Nature Park)",
+   "district": "Kangra",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 32.1389,
+   "lng": 76.449,
+   "why": "Himalayan zoo with Asiatic lions and black bears near Palampur",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 263,
+   "name": "Jorkanden",
+   "district": "Kinnaur",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 31.4975,
+   "lng": 78.3747,
+   "why": "6,473 m peak of the Kinner Kailash range, seen from Kalpa",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 264,
+   "name": "Shipki La",
+   "district": "Kinnaur",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 31.8319,
+   "lng": 78.7339,
+   "why": "Border pass where the Sutlej enters India; permit rules apply",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 265,
+   "name": "Lug Valley",
+   "district": "Kullu",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 31.948,
+   "lng": 77.11,
+   "why": "Quiet side valley near Kullu town with cedar forest",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 266,
+   "name": "Gemur Monastery",
+   "district": "Lahaul and Spiti",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.6154,
+   "lng": 77.1469,
+   "why": "700-year-old gompa above Gemur, with a July devil dance",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 267,
+   "name": "Tayul Monastery",
+   "district": "Lahaul and Spiti",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 32.5617,
+   "lng": 77.0731,
+   "why": "17th-century monastery with a 12-ft Padmasambhava above Satingri",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 268,
+   "name": "Kamlah Fort",
+   "district": "Mandi",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 31.8081,
+   "lng": 76.6737,
+   "why": "1620s hill fort of the Mandi rajas, high on Sikandar Dhar",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 269,
+   "name": "Nargu Wildlife Sanctuary",
+   "district": "Mandi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 32.0139,
+   "lng": 76.8572,
+   "why": "Cedar and oak forest of the Uhl valley with monal and bears",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 270,
+   "name": "Trilokinath Temple, Mandi",
+   "district": "Mandi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.7069,
+   "lng": 76.9317,
+   "why": "1520 temple with a three-faced Shiva, on the Beas",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 271,
+   "name": "Army Heritage Museum, Annadale",
+   "district": "Shimla",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 31.1093,
+   "lng": 77.1592,
+   "why": "Army museum with gardens at Annadale",
+   "tier": "top",
+   "months": [
+    3,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 272,
+   "name": "Kali Bari, Shimla",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.106,
+   "lng": 77.1668,
+   "why": "1845 temple of Shyamala, who gave Shimla its name",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 273,
+   "name": "Kamna Devi Temple, Shimla",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.0961,
+   "lng": 77.1342,
+   "why": "Hill temple on Prospect Hill with a sunset view",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 274,
+   "name": "Rashtrapati Niwas, Mashobra",
+   "district": "Shimla",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.1139,
+   "lng": 77.2478,
+   "why": "President's summer retreat at Chharabra, open to visitors since 2023",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 275,
+   "name": "Rukmani Kund, Bilaspur",
+   "district": "Bilaspur",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 31.3636,
+   "lng": 76.7099,
+   "why": "Hill pool tied to a village bride's sacrifice",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 276,
+   "name": "Ghadhasaru Mahadev Lake",
+   "district": "Chamba",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.87,
+   "lng": 76.3356,
+   "why": "High lake in the Churah hills above Devi Kothi",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 277,
+   "name": "Dal Lake, Dharamshala",
+   "district": "Kangra",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.2471,
+   "lng": 76.3107,
+   "why": "Small deodar-ringed lake near Tota Rani, with an August fair",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 278,
+   "name": "Dehnasar Lake",
+   "district": "Kangra",
+   "category": "Lake",
+   "g": "water",
+   "lat": 32.1,
+   "lng": 76.93,
+   "why": "High lake with an August pilgrim bath, near Thamsar pass",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 279,
+   "name": "Bandli Wildlife Sanctuary",
+   "district": "Mandi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 31.45,
+   "lng": 76.905,
+   "why": "Oak and pine sanctuary near Sundarnagar",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 280,
+   "name": "Kamaksha Temple",
+   "district": "Mandi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.5006,
+   "lng": 76.9566,
+   "why": "Wood-and-stone goddess temple of the Suket rulers at Jaidevi",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 281,
+   "name": "Mata Kuan Rani Temple",
+   "district": "Mandi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.72,
+   "lng": 76.92,
+   "why": "Shrine to a queen who gave her life for water",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 282,
+   "name": "Dhingu Mata Temple",
+   "district": "Shimla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 31.1055,
+   "lng": 77.2003,
+   "why": "Hill temple over Sanjauli",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 283,
+   "name": "Jakhu Hanuman Statue",
+   "district": "Shimla",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.1012,
+   "lng": 77.184,
+   "why": "108-ft Hanuman above Shimla",
+   "tier": "gem",
+   "months": [
+    10,
+    6
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

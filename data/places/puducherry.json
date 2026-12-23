@@ -480,6 +480,102 @@
     3
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 27,
+   "name": "Parvatheeswarar Temple, Thiruthelicheri",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9328,
+   "lng": 79.8294,
+   "why": "Temple where Shiva came as a farmer to sow seeds",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 28,
+   "name": "Meerapalli",
+   "district": "Puducherry",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 11.928,
+   "lng": 79.83,
+   "why": "17th-century mosque, Puducherry's oldest",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 29,
+   "name": "Our Lady of Lourdes Shrine, Villianur",
+   "district": "Puducherry",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 11.9113,
+   "lng": 79.7607,
+   "why": "1877 Marian shrine with the only church tank in India",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 30,
+   "name": "Vedapureeswarar Temple, Puducherry",
+   "district": "Puducherry",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.9399,
+   "lng": 79.8298,
+   "why": "Temple rebuilt after the French razed it in 1748",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 31,
+   "name": "Yazhmoorinathar Temple, Dharmapuram",
+   "district": "Karaikal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 10.9192,
+   "lng": 79.8189,
+   "why": "Temple where a hymn broke the yazh player's string",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 32,
+   "name": "Varadharaja Perumal Temple, Puducherry",
+   "district": "Puducherry",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.9408,
+   "lng": 79.83,
+   "why": "Old Vishnu temple of Puducherry's Tamil quarter",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

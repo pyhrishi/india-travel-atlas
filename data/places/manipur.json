@@ -972,6 +972,214 @@
     "length": "Varies",
     "what": "Sword and spear duels and dances"
    }
+  },
+  {
+   "n": 52,
+   "name": "Imphal Peace Museum, Maibam Lokpa Ching",
+   "district": "Bishnupur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.7054,
+   "lng": 93.8175,
+   "why": "2019 museum on the Battle of Imphal at Red Hill",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 53,
+   "name": "Heingang Ching",
+   "district": "Imphal East",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 24.879,
+   "lng": 93.954,
+   "why": "Sacred hill with a Marjing polo-horse statue near Imphal",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 54,
+   "name": "Sanamahi Kiyong, Nongmaiching",
+   "district": "Imphal East",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.805,
+   "lng": 94.0354,
+   "why": "Hilltop shrine of the Sanamahi faith on Nongmaiching",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 55,
+   "name": "Sana Konung (Royal Palace), Imphal",
+   "district": "Imphal East",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 24.797,
+   "lng": 93.9475,
+   "why": "Home of Manipur's titular king, beside Govindajee temple",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 56,
+   "name": "Sekta Archaeological Living Museum",
+   "district": "Imphal East",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8956,
+   "lng": 94.0381,
+   "why": "Burial mound with secondary burials in pots, shown in place",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 57,
+   "name": "Willong Khullen Stones",
+   "district": "Senapati",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 25.4701,
+   "lng": 93.9731,
+   "why": "Hundreds of standing stones at Willong Khullen, up to 7 m",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 58,
+   "name": "Yangoupokpi-Lokchao Wildlife Sanctuary",
+   "district": "Tengnoupal",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.32,
+   "lng": 94.23,
+   "why": "Border forest near Moreh with hoolock gibbon and bears",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 59,
+   "name": "Phungyo Baptist Church",
+   "district": "Ukhrul",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 25.111,
+   "lng": 94.36,
+   "why": "1901 church, the first of the Tangkhul Nagas",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 60,
+   "name": "St. Joseph's Cathedral, Imphal",
+   "district": "Imphal East",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 24.8508,
+   "lng": 93.9325,
+   "why": "Cathedral that draws on Manipur's own building styles",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 61,
+   "name": "Heibok Ching",
+   "district": "Imphal West",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 24.735,
+   "lng": 93.9167,
+   "why": "Pine-covered hill south of Imphal",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 62,
+   "name": "Pakhangba Temple, Kangla",
+   "district": "Imphal West",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8082,
+   "lng": 93.942,
+   "why": "Shrine to the serpent god inside Kangla",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 63,
+   "name": "Statue of Meidingu Nara Singh, Imphal",
+   "district": "Imphal West",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8075,
+   "lng": 93.9387,
+   "why": "Bronze of the king who regained Manipur, at Kangla's west gate",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 64,
+   "name": "Pumlenpat",
+   "district": "Kakching",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 24.42,
+   "lng": 93.87,
+   "why": "Manipur's second-largest lake",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
   }
  ],
  "festivals": [

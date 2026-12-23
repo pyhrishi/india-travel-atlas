@@ -2842,6 +2842,1302 @@
     "veg": true,
     "when": "Morning and evening"
    }
+  },
+  {
+   "n": 151,
+   "name": "Padmasambhava Mahavihara, Jirang",
+   "district": "Gajapati",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 19.2733,
+   "lng": 84.2633,
+   "why": "Large Tibetan monastery in the hills of Chandragiri, opened 2010",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 152,
+   "name": "Tara Tarini Temple",
+   "district": "Ganjam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.4897,
+   "lng": 84.8998,
+   "why": "Hill shrine over the Rushikulya, by steps, road or ropeway",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 153,
+   "name": "Odisha Crafts Museum (Kala Bhoomi)",
+   "district": "Khordha",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 20.2516,
+   "lng": 85.8068,
+   "why": "Museum of Odisha's weaving, stone, metal and patta work",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 154,
+   "name": "Nilamadhav Temple, Kantilo",
+   "district": "Nayagarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.3646,
+   "lng": 85.1951,
+   "why": "Twin-hill temple by the Mahanadi, older home of Jagannath in legend",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 155,
+   "name": "Deulajhari Hot Springs",
+   "district": "Angul",
+   "category": "Hot spring",
+   "g": "water",
+   "lat": 20.7446,
+   "lng": 84.4977,
+   "why": "Hot springs in a kewda forest around a Shiva shrine",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 156,
+   "name": "Indralath Temple",
+   "district": "Balangir",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2871,
+   "lng": 82.9683,
+   "why": "10th-century brick temple, the tallest in Odisha, at Ranipur-Jharial",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "Baba Bhusandeswar Temple",
+   "district": "Balasore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.6242,
+   "lng": 87.4532,
+   "why": "12-ft-high linga in black granite, said to be Asia's largest",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 158,
+   "name": "Chandaneswar Temple",
+   "district": "Balasore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.6284,
+   "lng": 87.4577,
+   "why": "Shiva temple with a 13-day fair each April, near Talsari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 159,
+   "name": "Subarnameru Temple, Sonepur",
+   "district": "Subarnapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8337,
+   "lng": 83.9144,
+   "why": "Subarnapur's Shiva temple of the golden-rain legend",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Chateshwar Temple, Kisannagar",
+   "district": "Cuttack",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.5034,
+   "lng": 86.0486,
+   "why": "12th-century Shiva temple with an inscription",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 161,
+   "name": "Cuttack Chandi Temple",
+   "district": "Cuttack",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.4772,
+   "lng": 85.8626,
+   "why": "Temple of Cuttack's ruling goddess, busy at Durga Puja",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 162,
+   "name": "Madhabananda Temple, Madhaba",
+   "district": "Cuttack",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.5131,
+   "lng": 86.0378,
+   "why": "Old Vishnu temple said to help skin ailments",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 163,
+   "name": "Varahi Deula, Chaurasi",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0585,
+   "lng": 86.1185,
+   "why": "10th-century Varahi temple with Tantric panels",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 164,
+   "name": "Ananta Shayana, Saranga",
+   "district": "Dhenkanal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.9333,
+   "lng": 85.2833,
+   "why": "15 m reclining Vishnu cut in rock by the Brahmani",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 165,
+   "name": "Dhenkanal Palace",
+   "district": "Dhenkanal",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 20.6487,
+   "lng": 85.6077,
+   "why": "Hill-foot palace, now a heritage hotel",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 166,
+   "name": "Jaugada Rock Edict",
+   "district": "Ganjam",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.5226,
+   "lng": 84.8309,
+   "why": "Fort mound with Ashoka's separate Kalinga edicts",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Ajaikapada Bhairava Temple",
+   "district": "Jagatsinghpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.1647,
+   "lng": 86.2231,
+   "why": "Rare temple to the one-legged Bhairava",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 168,
+   "name": "Chhatia Bata",
+   "district": "Jajpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.85,
+   "lng": 86.3333,
+   "why": "Jagannath temple tied to Malika prophecies",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 169,
+   "name": "Mahavinayak Temple",
+   "district": "Jajpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.85,
+   "lng": 86.3333,
+   "why": "Hill temple with five gods in one stone, at Chandikhole",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 170,
+   "name": "Vikramkhol Rock Inscriptions",
+   "district": "Jharsuguda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 21.8267,
+   "lng": 83.7643,
+   "why": "Rock with marks thought older than Brahmi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 171,
+   "name": "Indravati Dam",
+   "district": "Kalahandi",
+   "category": "Dam",
+   "g": "water",
+   "lat": 19.2763,
+   "lng": 82.8284,
+   "why": "Reservoir behind one of eastern India's big dams",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 172,
+   "name": "Kotgarh Wildlife Sanctuary",
+   "district": "Kandhamal",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 19.8768,
+   "lng": 83.7531,
+   "why": "Kutia Kondh hill forest with elephants",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 173,
+   "name": "Lakhmi Varaha Temple, Aul",
+   "district": "Kendrapara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.6842,
+   "lng": 86.646,
+   "why": "500-year-old Varaha temple at Aul",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 174,
+   "name": "Ananta Vasudeva Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2406,
+   "lng": 85.8358,
+   "why": "13th-century temple whose kitchen feeds the old town",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 175,
+   "name": "Baitala Deula",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2424,
+   "lng": 85.8323,
+   "why": "8th-century temple with a barrel roof and Chamunda within",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 176,
+   "name": "Digambara Jain temple, Khandagiri",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2619,
+   "lng": 85.7861,
+   "why": "Hilltop Jain temple above the caves, with city views",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 177,
+   "name": "Hathigumpha Inscription",
+   "district": "Khordha",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.2631,
+   "lng": 85.7856,
+   "why": "Kharavela's 1st-century BCE record on an Udayagiri cave",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 178,
+   "name": "Kanjia Lake",
+   "district": "Khordha",
+   "category": "Lake",
+   "g": "water",
+   "lat": 20.4013,
+   "lng": 85.8197,
+   "why": "Lake beside Nandankanan with water lilies, birds and boats",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 179,
+   "name": "Pathani Samanta Planetarium",
+   "district": "Khordha",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 20.2981,
+   "lng": 85.8323,
+   "why": "Planetarium named after Odisha's naked-eye astronomer",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 180,
+   "name": "Rameshwar Deula, Bhubaneswar",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2535,
+   "lng": 85.8359,
+   "why": "9th-century temple where Lingaraj comes on Ashokashtami",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 181,
+   "name": "Regional Museum of Natural History, Bhubaneswar",
+   "district": "Khordha",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 20.2996,
+   "lng": 85.8321,
+   "why": "Museum with a whale skeleton and egg of the elephant bird",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 182,
+   "name": "Sisupalgarh",
+   "district": "Khordha",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.2266,
+   "lng": 85.8531,
+   "why": "Moated Kalinga city of the 7th century BCE onward",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 183,
+   "name": "Tribal Museum (SCSTRTI), Bhubaneswar",
+   "district": "Khordha",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 20.2562,
+   "lng": 85.8415,
+   "why": "Odisha's tribal houses, dress and tools",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 184,
+   "name": "Jalaput Dam",
+   "district": "Koraput",
+   "category": "Lake",
+   "g": "water",
+   "lat": 18.4592,
+   "lng": 82.5485,
+   "why": "Machkund river reservoir with many islands",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 185,
+   "name": "Subai Jain Temples",
+   "district": "Koraput",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.6064,
+   "lng": 82.7994,
+   "why": "8th-century Jain temples in a Koraput village",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 186,
+   "name": "Haripur Garh",
+   "district": "Mayurbhanj",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 21.8036,
+   "lng": 86.7158,
+   "why": "Brick temple and fort ruins of the old Bhanja capital",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 187,
+   "name": "Mayurbhanj Palace, Baripada",
+   "district": "Mayurbhanj",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 21.9339,
+   "lng": 86.7221,
+   "why": "1800s palace built in part to echo Buckingham, now a college",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 188,
+   "name": "Haribaldev Temple, Baripada",
+   "district": "Mayurbhanj",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9292,
+   "lng": 86.7233,
+   "why": "1575 temple of Baripada, where women alone pull Subhadra's car",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 189,
+   "name": "Bhattarika Temple",
+   "district": "Cuttack",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.3685,
+   "lng": 85.2717,
+   "why": "Riverside goddess temple at Badamba, busy in January",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Jagannath Temple, Nayagarh",
+   "district": "Nayagarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.1317,
+   "lng": 85.0924,
+   "why": "1788 Jagannath temple of the Nayagarh kings",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Alarnatha Temple, Brahmagiri",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.7949,
+   "lng": 85.6502,
+   "why": "Where pilgrims go when Puri's gods are ill and hidden",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 192,
+   "name": "Aruna Stambha, Puri",
+   "district": "Puri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.805,
+   "lng": 85.8179,
+   "why": "Chlorite pillar with Aruna, brought here from Konark",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 193,
+   "name": "Atharanala Bridge, Puri",
+   "district": "Puri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.8198,
+   "lng": 85.8317,
+   "why": "13th-century laterite bridge of eighteen arches",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 194,
+   "name": "Baladevjew Temple",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0333,
+   "lng": 86.0333,
+   "why": "18th-century temple with its own big Rath Yatra",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 195,
+   "name": "Beleswar Temple",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.8319,
+   "lng": 85.9428,
+   "why": "Shiva temple on the Puri–Konark beach road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 196,
+   "name": "Govardhan Math",
+   "district": "Puri",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 19.795,
+   "lng": 85.8168,
+   "why": "Eastern seat of Adi Shankara",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 197,
+   "name": "Lokanatha Temple",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.8035,
+   "lng": 85.8012,
+   "why": "Old Shiva temple whose linga stays under water",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 198,
+   "name": "Markandeshwar Temple, Puri",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.8104,
+   "lng": 85.8151,
+   "why": "13th-century temple by one of Puri's five sacred tanks",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 199,
+   "name": "Nalbana Bird Sanctuary, Chilika",
+   "district": "Puri",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 19.6942,
+   "lng": 85.3067,
+   "why": "Marshy Chilika island that fills with ducks and flamingos in winter",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 200,
+   "name": "Jagannath Heritage Corridor, Puri",
+   "district": "Puri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.8047,
+   "lng": 85.8183,
+   "why": "75 m wide walking plaza around the Jagannath Temple, opened 2024",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 201,
+   "name": "Vimala Temple",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.8047,
+   "lng": 85.8183,
+   "why": "Shakti shrine inside the Jagannath complex",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 202,
+   "name": "Maa Markama Temple, Bissam Cuttack",
+   "district": "Rayagada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.5029,
+   "lng": 83.51,
+   "why": "Temple of the area's guardian goddess, busy at Chaiti",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 203,
+   "name": "Nilakantheswar Temple, Padmapur",
+   "district": "Rayagada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.2428,
+   "lng": 83.8181,
+   "why": "7th-century shrine below a boulder hill tied to Dharmakirti",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 204,
+   "name": "Khajuresvara Temples, Ayodhya (Odisha)",
+   "district": "Balasore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.4364,
+   "lng": 86.8281,
+   "why": "Ruined brick group at Ayodhya village",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 205,
+   "name": "Raibania Fort",
+   "district": "Balasore",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 21.9264,
+   "lng": 87.1867,
+   "why": "Large medieval fort complex on the Bengal border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 206,
+   "name": "Charisambhu Temple, Gandharadi",
+   "district": "Boudh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.875,
+   "lng": 84.2054,
+   "why": "9th-century twin temples at Gandharadi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Durga Temple, Motia",
+   "district": "Cuttack",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0696,
+   "lng": 86.1254,
+   "why": "Old Durga temple near Krushnaprasad",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 208,
+   "name": "Netaji Subhas Chandra Bose Setu",
+   "district": "Cuttack",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 20.4558,
+   "lng": 85.8486,
+   "why": "2.9 km bridge into Cuttack",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 209,
+   "name": "Utkal Gourab Madhusudan Setu",
+   "district": "Cuttack",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 20.4868,
+   "lng": 85.8165,
+   "why": "Bridge over the Mahanadi between Cuttack and Athagarh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 210,
+   "name": "Annakoteshvara Temple",
+   "district": "Dhenkanal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8095,
+   "lng": 85.6583,
+   "why": "Shiva temple with murals at Latadeipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Siddha Bhairavi",
+   "district": "Ganjam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.187,
+   "lng": 84.7692,
+   "why": "One-legged goddess carved in stone, at Mantridi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 212,
+   "name": "Narayana Gosain Temple",
+   "district": "Jajpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8165,
+   "lng": 86.1333,
+   "why": "Two Vishnu images, one lying in water, at Singhapur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 213,
+   "name": "Varahanatha Temple",
+   "district": "Jajpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8584,
+   "lng": 86.3356,
+   "why": "15th–16th century temple to Varaha on a Vaitarani island",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 214,
+   "name": "JRD Tata Jubilee Park",
+   "district": "Jharsuguda",
+   "category": "Park",
+   "g": "culture",
+   "lat": 21.8017,
+   "lng": 83.8639,
+   "why": "Jharsuguda district's town park at Belpahar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 215,
+   "name": "Asurgarh",
+   "district": "Kalahandi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.0954,
+   "lng": 83.3443,
+   "why": "Square mud-walled city of the Maurya–Gupta age near Narla",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 216,
+   "name": "Dokarichanchara Falls",
+   "district": "Kalahandi",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 19.6204,
+   "lng": 82.5498,
+   "why": "Forest stream and falls in Kalahandi",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 217,
+   "name": "Aali Palace",
+   "district": "Kendrapara",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 20.6911,
+   "lng": 86.6494,
+   "why": "Palace of Aul's old rulers by the river",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 218,
+   "name": "Kanika Palace",
+   "district": "Kendrapara",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 20.7351,
+   "lng": 86.6998,
+   "why": "Riverside palace with a royal museum, at Rajkanika",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 219,
+   "name": "Hadgarh Wildlife Sanctuary",
+   "district": "Kendujhar",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 21.2934,
+   "lng": 86.2689,
+   "why": "Forest around the Salandi reservoir",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 220,
+   "name": "Bharateswar Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2532,
+   "lng": 85.8365,
+   "why": "6th-century temple, one of three earliest in the city",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Buddhanath Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.1967,
+   "lng": 85.9485,
+   "why": "Late 12th-century brick temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 222,
+   "name": "Golabai Sasan Archaeological Site",
+   "district": "Khordha",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 20.0225,
+   "lng": 85.55,
+   "why": "Neolithic mound where boats were built, by the Malaguni",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 223,
+   "name": "Kapilesvara Siva Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2291,
+   "lng": 85.8274,
+   "why": "Village temple tied to the birth of Kapila, with a tank",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Kotitirtha Tank",
+   "district": "Khordha",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 20.2467,
+   "lng": 85.8578,
+   "why": "Old bathing tank ringed by small shrines",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 225,
+   "name": "Megheswar Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2433,
+   "lng": 85.8563,
+   "why": "12th-century temple with a star-like plan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Paradaresvara Siva Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2531,
+   "lng": 85.8433,
+   "why": "13th-century temple in Bhubaneswar's old town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 227,
+   "name": "Ram Mandir, Bhubaneswar",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2777,
+   "lng": 85.8429,
+   "why": "City temple whose spires show from Janpath",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 228,
+   "name": "Somesvara Siva Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.235,
+   "lng": 85.8333,
+   "why": "Old Shiva temple in the Vaidyanath group",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 229,
+   "name": "Yameshwar Temple",
+   "district": "Khordha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.2403,
+   "lng": 85.8314,
+   "why": "13th–14th century temple with a worn elephant-corridor frieze",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 230,
+   "name": "Mausi Maa Temple",
+   "district": "Puri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.8047,
+   "lng": 85.8183,
+   "why": "Aunt's temple where the chariots stop for poda pitha",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "St. Paul's Church, Gunupur",
+   "district": "Rayagada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.082,
+   "lng": 83.8123,
+   "why": "Old Catholic church at Gunupur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
   }
  ],
  "festivals": [

@@ -1930,6 +1930,294 @@
     3
    ],
    "time": "1–2 hrs"
+  },
+  {
+   "n": 107,
+   "name": "Dhori Mata Tirthalaya",
+   "district": "Bokaro",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.7737,
+   "lng": 85.9123,
+   "why": "Shrine to a wooden Mary found in a coal mine",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 108,
+   "name": "Pathrol Kali Temple",
+   "district": "Deoghar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.2447,
+   "lng": 86.7019,
+   "why": "Kali temple with a big Kartik fair near Madhupur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 109,
+   "name": "Palkot Wildlife Sanctuary",
+   "district": "Gumla",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 22.7446,
+   "lng": 84.5864,
+   "why": "Hills with sloth bears and rock caves",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 110,
+   "name": "Amreshwar Dham",
+   "district": "Khunti",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0308,
+   "lng": 85.1994,
+   "why": "Shiva shrine in Khunti under a mango tree in legend",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 111,
+   "name": "Mahuadanr Wolf Sanctuary",
+   "district": "Latehar",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 23.45,
+   "lng": 84.0333,
+   "why": "India's first sanctuary for wolves",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 112,
+   "name": "Ramgarh Chinese Cemetery",
+   "district": "Ramgarh",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.61,
+   "lng": 85.488,
+   "why": "Graves of Chinese soldiers of the Second World War",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 113,
+   "name": "St. Mary's Cathedral, Ranchi",
+   "district": "Ranchi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.3675,
+   "lng": 85.33,
+   "why": "1909 red-brick cathedral of Ranchi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 114,
+   "name": "Surya Temple, Ranchi",
+   "district": "Ranchi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1817,
+   "lng": 85.5617,
+   "why": "Temple shaped as a chariot with 18 wheels, off the Tata road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 115,
+   "name": "Kalika Maharani Temple, Bokaro",
+   "district": "Bokaro",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.6559,
+   "lng": 86.1794,
+   "why": "South Indian style Kali temple at Chira Chas",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 116,
+   "name": "Lawalong Wildlife Sanctuary",
+   "district": "Chatra",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.1681,
+   "lng": 84.6868,
+   "why": "Dry forest in Chatra district",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 117,
+   "name": "Raja Talab",
+   "district": "Dhanbad",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.745,
+   "lng": 86.415,
+   "why": "Large old tank at Jharia, used at Chhath",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 118,
+   "name": "Jharkhand Dham",
+   "district": "Giridih",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.3339,
+   "lng": 86.0178,
+   "why": "Roofless Shiva temple near Dhanwar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 119,
+   "name": "Gautam Budha Wildlife Sanctuary",
+   "district": "Koderma",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.54,
+   "lng": 85.56,
+   "why": "Sal forest across the Bihar–Jharkhand line",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 120,
+   "name": "Koderma Wildlife Sanctuary",
+   "district": "Koderma",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.5373,
+   "lng": 85.5939,
+   "why": "Dry forest beside the Kolkata–Delhi highway",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 121,
+   "name": "Jama Mosque, Ramgarh",
+   "district": "Ramgarh",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 23.571,
+   "lng": 85.652,
+   "why": "1670 mosque at Chitarpur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 122,
+   "name": "Basilica of the Divine Motherhood of Our Lady",
+   "district": "Ranchi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.2992,
+   "lng": 85.4295,
+   "why": "Basilica at Ulhatu near Ranchi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 123,
+   "name": "Khukhragarh",
+   "district": "Ranchi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.3327,
+   "lng": 84.9247,
+   "why": "Site of a Nagvanshi capital near Bero",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 124,
+   "name": "Nakta Hill",
+   "district": "Ranchi",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 23.5741,
+   "lng": 84.9615,
+   "why": "Nose-shaped hill near McCluskieganj",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

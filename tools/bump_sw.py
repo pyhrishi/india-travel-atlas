@@ -8,6 +8,7 @@ import glob
 fixed = [f for f in files if not f.startswith('data/')]
 files = fixed + sorted(f for f in glob.glob('data/**/*.json', recursive=True))
 ver = hashlib.sha1(b''.join(open(f, 'rb').read() for f in files if f != './')).hexdigest()[:10]
-sw = re.sub(r'const V="ita-[0-9a-f]+",CORE=\[.*?\];', f'const V="ita-{ver}",CORE={json.dumps(files)};', sw, count=1)
+sw, n = re.subn(r'const V="ita-[^"]+",CORE=\[.*?\];', f'const V="ita-{ver}",CORE={json.dumps(files)};', sw, count=1)
+assert n == 1, 'version line not found in sw.js'
 open('sw.js', 'w').write(sw)
 print('sw version', ver, 'files', len(files))

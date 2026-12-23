@@ -5135,6 +5135,4214 @@
     "bathe": false,
     "note": "Cascading drop of about 455 m"
    }
+  },
+  {
+   "n": 258,
+   "name": "Meguti Jain Temple, Aihole",
+   "district": "Bagalkot",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.0189,
+   "lng": 75.8819,
+   "why": "634 CE temple with Ravikirti's inscription, on Aihole's hill",
+   "tier": "icon",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 259,
+   "name": "Tarakeshwara Temple, Hangal",
+   "district": "Haveri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.765,
+   "lng": 75.124,
+   "why": "Chalukya temple with a huge lotus ceiling",
+   "tier": "icon",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 260,
+   "name": "Kere Basadi, Varanga",
+   "district": "Udupi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.3963,
+   "lng": 75.0084,
+   "why": "12th-century Jain temple in the middle of a lake, reached by boat",
+   "tier": "icon",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 261,
+   "name": "Lotus Mahal",
+   "district": "Vijayanagara",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.3203,
+   "lng": 76.4713,
+   "why": "Arched two-storey pavilion in Hampi's zenana enclosure",
+   "tier": "icon",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 262,
+   "name": "Bhutanatha group of temples, Badami",
+   "district": "Bagalkot",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.9208,
+   "lng": 75.6878,
+   "why": "7th–12th century sandstone temples on the edge of Agastya Lake",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 263,
+   "name": "Durga Temple, Aihole",
+   "district": "Bagalkot",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.0199,
+   "lng": 75.8812,
+   "why": "Apsidal Chalukya temple at Aihole, better known as the Durga temple",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 264,
+   "name": "Jain Narayana Temple, Pattadakal",
+   "district": "Bagalkot",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.9497,
+   "lng": 75.8081,
+   "why": "9th-century Rashtrakuta temple on the edge of Pattadakal",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 265,
+   "name": "Kupgal Petroglyphs (Hiregudda)",
+   "district": "Ballari",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.1814,
+   "lng": 76.9686,
+   "why": "Neolithic rock art and boulders that ring when struck",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 266,
+   "name": "Godachi Veerabhadreshwara Temple",
+   "district": "Belagavi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.0136,
+   "lng": 75.1941,
+   "why": "Virabhadra temple with a December fair",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 267,
+   "name": "Statue of Prosperity, Bengaluru Airport",
+   "district": "Bengaluru North",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 13.1991,
+   "lng": 77.6822,
+   "why": "108-ft bronze Kempegowda at the airport",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 268,
+   "name": "Magadi Temples",
+   "district": "Bengaluru South",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9621,
+   "lng": 77.2105,
+   "why": "Temples of Kempegowda's home town",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 269,
+   "name": "Revana Siddeshwara Betta",
+   "district": "Bengaluru South",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 12.6367,
+   "lng": 77.3267,
+   "why": "Granite hill with a cave temple and steps",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 270,
+   "name": "Government Museum, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9747,
+   "lng": 77.5958,
+   "why": "One of India's oldest museums (1865), with Halmidi and Hampi finds",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 271,
+   "name": "HAL Aerospace Museum",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9554,
+   "lng": 77.6814,
+   "why": "India's first aerospace museum, with aircraft and engines at HAL",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 272,
+   "name": "Halasuru Someshwara Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9754,
+   "lng": 77.6242,
+   "why": "Chola and Vijayanagara-era Someshwara temple in old Halasuru",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 273,
+   "name": "Hazrat Tawakkal Mastan Dargah",
+   "district": "Bengaluru Urban",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 12.973,
+   "lng": 77.572,
+   "why": "Shrine tied to Hyder Ali and to the Karaga route",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 274,
+   "name": "Holy Trinity Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9721,
+   "lng": 77.6206,
+   "why": "1851 church at Trinity Circle with military memorials",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 275,
+   "name": "Hudson Memorial Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9674,
+   "lng": 77.5879,
+   "why": "1904 stone church without a central pillar",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 276,
+   "name": "Indian Music Experience Museum",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.8918,
+   "lng": 77.5837,
+   "why": "India's first interactive music museum, with a sound garden",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 277,
+   "name": "Inscription Stones of Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.8768,
+   "lng": 77.6265,
+   "why": "Old inscriptions and hero stones, now mapped and shown",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 278,
+   "name": "Jnanakshi Rajarajeshwari Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9299,
+   "lng": 77.536,
+   "why": "1978 goddess temple in Rajarajeshwari Nagar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 279,
+   "name": "Kadu Malleshwara Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.005,
+   "lng": 77.5714,
+   "why": "17th-century Shiva temple that gives Malleshwaram its name",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 280,
+   "name": "Kote Venkataramana Temple, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9595,
+   "lng": 77.5743,
+   "why": "1689 Dravidian temple of the Wodeyars next to Tipu's palace",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 281,
+   "name": "Nageshvara Temple, Begur",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8767,
+   "lng": 77.6267,
+   "why": "Western Ganga temples with early Kannada inscriptions, one naming Bengaluru",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 282,
+   "name": "National Military Memorial",
+   "district": "Bengaluru Urban",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 12.9855,
+   "lng": 77.5905,
+   "why": "Military memorial with a 210-ft flag and a motor hall",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 283,
+   "name": "Ranganathaswamy Temple, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9703,
+   "lng": 77.5793,
+   "why": "16th-century Chickpet temple in Vijayanagara style",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 284,
+   "name": "Rangoli Gardens Heritage Village",
+   "district": "Bengaluru Urban",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 13.0675,
+   "lng": 77.6107,
+   "why": "Life-size sculptures of village life at Jakkur",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 285,
+   "name": "Sankey tank",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.0078,
+   "lng": 77.5755,
+   "why": "1882 tank with a walking path between Malleshwaram and Sadashivanagar",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 286,
+   "name": "St. Andrew's Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9792,
+   "lng": 77.6042,
+   "why": "1866 red Scots kirk with a tower and stained glass",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 287,
+   "name": "St. Mark's Cathedral, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.976,
+   "lng": 77.6002,
+   "why": "1812 cathedral modelled on St Paul's, by Cubbon Park",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 288,
+   "name": "St. Mary's Basilica, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9842,
+   "lng": 77.6039,
+   "why": "Bengaluru's first basilica and among its oldest churches, in Shivajinagar",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 289,
+   "name": "Ulsoor Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.9815,
+   "lng": 77.6192,
+   "why": "Large tank with islands in the middle of Halasuru",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 290,
+   "name": "Barid Shahi tombs",
+   "district": "Bidar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.919,
+   "lng": 77.504,
+   "why": "Domed royal tombs of the Barid Shahis on Bidar's edge",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 291,
+   "name": "Basavakalyana Fort",
+   "district": "Bidar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.87,
+   "lng": 76.95,
+   "why": "Fort of the Kalyani Chalukya capital, dated to the 10th century",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 292,
+   "name": "Chaubara, Bidar",
+   "district": "Bidar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.9117,
+   "lng": 77.5302,
+   "why": "15th-century round watchtower in the middle of Bidar",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 293,
+   "name": "Iswara Temple",
+   "district": "Bidar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.8312,
+   "lng": 77.1764,
+   "why": "Later Chalukya temple at Jalasangvi known for its carved women",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 294,
+   "name": "Mailar Mallanna Temple, Khanapur",
+   "district": "Bidar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.9529,
+   "lng": 77.386,
+   "why": "Khandoba temple with crowded Sundays, near Bidar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 295,
+   "name": "Papnash Shiva Temple, Bidar",
+   "district": "Bidar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.9286,
+   "lng": 77.4918,
+   "why": "12th-century temple with a tank fed by a spring",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 296,
+   "name": "Manik Prabhu Devasthanam, Maniknagar",
+   "district": "Bidar",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 17.7818,
+   "lng": 77.113,
+   "why": "Seat of the Sakalamata tradition, open to all faiths",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 297,
+   "name": "Solah Khamba Mosque",
+   "district": "Bidar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.9208,
+   "lng": 77.5281,
+   "why": "1420s Bahmani mosque with sixteen pillars inside Bidar Fort",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 298,
+   "name": "Cauvery Wildlife Sanctuary",
+   "district": "Chamarajanagar",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 12.17,
+   "lng": 77.543,
+   "why": "River forest along the Cauvery with otters, mahseer and grizzled giant squirrel",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 299,
+   "name": "Ranganathaswamy Temple, Shivanasamudra",
+   "district": "Chamarajanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.2705,
+   "lng": 77.1696,
+   "why": "Middle of the three Kaveri island Ranganatha shrines",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 300,
+   "name": "Amrutesvara Temple, Amruthapura",
+   "district": "Chikkamagaluru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.741,
+   "lng": 75.854,
+   "why": "1196 Hoysala temple with epic panels along its outer wall",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 301,
+   "name": "Hanumana Gundi Falls",
+   "district": "Chikkamagaluru",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 13.2695,
+   "lng": 75.1554,
+   "why": "Falls beside the Kudremukh road, also called Suthanabbe",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 302,
+   "name": "Kalhattigiri Falls",
+   "district": "Chikkamagaluru",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 13.55,
+   "lng": 75.75,
+   "why": "Fall dropping past a Veerabhadra shrine at Kallathigiri",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 303,
+   "name": "Veera Narayana Temple, Belavadi",
+   "district": "Chikkamagaluru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.282,
+   "lng": 75.9961,
+   "why": "Large triple-shrine Hoysala temple of about 1200 CE",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 304,
+   "name": "Chandravalli",
+   "district": "Chitradurga",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 14.2089,
+   "lng": 76.3861,
+   "why": "Valley with Mayurasharma's inscription and prehistoric remains",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 305,
+   "name": "Bendru Theertha",
+   "district": "Dakshina Kannada",
+   "category": "Hot spring",
+   "g": "water",
+   "lat": 12.6803,
+   "lng": 75.1966,
+   "why": "South Karnataka's rare hot spring, near Puttur",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 306,
+   "name": "Charmadi Ghat",
+   "district": "Dakshina Kannada",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 13.0571,
+   "lng": 75.4279,
+   "why": "Forested ghat road between Belthangady and Mudigere with monsoon falls",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 307,
+   "name": "Church of Most Holy Saviour, Agrar",
+   "district": "Dakshina Kannada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9145,
+   "lng": 75.0521,
+   "why": "1702 church at Bantwal",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 308,
+   "name": "Gokarnanatheshwara Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8761,
+   "lng": 74.8316,
+   "why": "Gokarnanatha temple consecrated by Narayana Guru, centre of Mangaluru Dasara",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 309,
+   "name": "Guru Basadi, Moodbidri",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0742,
+   "lng": 75.0007,
+   "why": "Moodabidri's oldest basadi, with the Dhavala palm manuscripts",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 310,
+   "name": "Jamalabad Fort (Gadaikallu)",
+   "district": "Dakshina Kannada",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 13.027,
+   "lng": 75.2947,
+   "why": "Tipu's fort on a sheer granite dome above Belthangady",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 311,
+   "name": "Karinjeshwara Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9142,
+   "lng": 75.0596,
+   "why": "Shiva temple on a rocky hill at Karinja with big valley views",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 312,
+   "name": "Mangaladevi Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8491,
+   "lng": 74.8432,
+   "why": "Temple of the goddess who gives Mangaluru its name",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 313,
+   "name": "Masjid Zeenath Baksh",
+   "district": "Dakshina Kannada",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 12.8648,
+   "lng": 74.8322,
+   "why": "Bunder mosque traditionally dated to the 7th century, with carved teak",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 314,
+   "name": "Polali Rajarajeshwari Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.934,
+   "lng": 74.9553,
+   "why": "Ancient temple with a giant clay image of Rajarajeshwari",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 315,
+   "name": "Mahalingeshwara Temple, Puttur",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.768,
+   "lng": 75.207,
+   "why": "12th-century temple with a tank of pearls in legend",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 316,
+   "name": "Attiveri Bird Sanctuary",
+   "district": "Uttara Kannada",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 15.0789,
+   "lng": 75.0414,
+   "why": "Heronry on a tank near Mundgod with storks, ibis and spoonbills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 317,
+   "name": "Navagraha Jain Temple",
+   "district": "Dharwad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.2157,
+   "lng": 75.1421,
+   "why": "Jain centre at Varur with a 61-ft monolithic Parshvanatha",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 318,
+   "name": "Nuggikeri Hanuman Temple, Dharwad",
+   "district": "Dharwad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.4131,
+   "lng": 75.0054,
+   "why": "Hanuman temple tied to Vyasatirtha, with a Saturday rush",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 319,
+   "name": "Veeranarayana Temple, Gadag",
+   "district": "Gadag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.41,
+   "lng": 75.61,
+   "why": "11th-century temple where the poet Kumaravyasa is said to have written his epic",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 320,
+   "name": "Akkana Basadi",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8588,
+   "lng": 76.4891,
+   "why": "1181 Jain temple in Hoysala style at Shravanabelagola",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 321,
+   "name": "Bhandara Basadi, Shravanabelagola",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8567,
+   "lng": 76.4887,
+   "why": "1159 temple of all 24 Tirthankaras",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 322,
+   "name": "Bisle Reserve Forest",
+   "district": "Hassan",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 12.732,
+   "lng": 75.677,
+   "why": "Rain-soaked elephant forest on the ghats",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 323,
+   "name": "Chandragiri Hill",
+   "district": "Hassan",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 12.8617,
+   "lng": 76.4878,
+   "why": "Smaller hill of old basadis, with Bhadrabahu's cave",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 324,
+   "name": "Chavundaraya Basadi, Shravanabelagola",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8617,
+   "lng": 76.4868,
+   "why": "10th-century Ganga temple on Chandragiri",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 325,
+   "name": "Hasanamba Temple",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0024,
+   "lng": 76.0934,
+   "why": "Temple opened to the public for only a few days each year, around Deepavali",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 326,
+   "name": "Ishvara Temple, Arasikere",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.3183,
+   "lng": 76.26,
+   "why": "Hoysala temple of 1220 with a rare star-shaped domed hall",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 327,
+   "name": "Jain Matha, Shravanabelgola",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8566,
+   "lng": 76.4893,
+   "why": "Head Jain matha with bronze images and wall paintings",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 328,
+   "name": "Lakshmi Narasimha Temple, Nuggehalli",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0109,
+   "lng": 76.4754,
+   "why": "1246 Hoysala temple with sculptures signed by Mallitamma",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 329,
+   "name": "Shantinatha Basadi, Jinanathapura",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8614,
+   "lng": 76.4866,
+   "why": "Hoysala Jain temple with full wall sculpture near Shravanabelagola",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 330,
+   "name": "Nagareshvara Temple, Bankapura",
+   "district": "Haveri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.9259,
+   "lng": 75.2497,
+   "why": "12th-century Chalukya temple inside Bankapura's fort",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 331,
+   "name": "Haft Gumbaz",
+   "district": "Kalaburagi",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.3419,
+   "lng": 76.8453,
+   "why": "Seven tombs of Bahmani sultans mixing Persian and Deccan forms",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 332,
+   "name": "Sharana Basaveshwara Temple",
+   "district": "Kalaburagi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3364,
+   "lng": 76.8262,
+   "why": "Shrine of the 19th-century Lingayat saint Sharana Basaveshwara",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 333,
+   "name": "Brahmagiri Wildlife Sanctuary",
+   "district": "Kodagu",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 12.387,
+   "lng": 75.491,
+   "why": "Shola and grassland sanctuary around Brahmagiri peak",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 334,
+   "name": "Chelavara Falls",
+   "district": "Kodagu",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 12.2061,
+   "lng": 75.6736,
+   "why": "Fall over a wide rock near Cheyyandane",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 335,
+   "name": "Raja's Seat",
+   "district": "Kodagu",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 12.4144,
+   "lng": 75.7369,
+   "why": "Kodava kings' garden in Madikeri, facing the sunset hills",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 336,
+   "name": "St Mark's Church, Madikeri Fort",
+   "district": "Kodagu",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.4204,
+   "lng": 75.7393,
+   "why": "1859 church in Madikeri Fort, now a museum of finds",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 337,
+   "name": "Pyroclastic rocks, Peddapalli",
+   "district": "Kolar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.9767,
+   "lng": 78.2683,
+   "why": "National Geological Monument of volcanic agglomerate",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 338,
+   "name": "Someshwara Temple, Kolar",
+   "district": "Kolar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.1375,
+   "lng": 78.1381,
+   "why": "Ornate 14th-century Vijayanagara temple with a carved kalyana mandapa",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 339,
+   "name": "Hire Benakal Megaliths",
+   "district": "Koppal",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.4378,
+   "lng": 76.456,
+   "why": "Hundreds of Iron Age dolmens on a rocky hill, dated 800–200 BCE",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 340,
+   "name": "Navalinga Temple, Kuknur",
+   "district": "Koppal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.4908,
+   "lng": 75.9896,
+   "why": "Nine-linga Rashtrakuta temple group at Kuknur",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 341,
+   "name": "Pampa Sarovar",
+   "district": "Koppal",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 15.3538,
+   "lng": 76.4774,
+   "why": "Sacred lake of the Ramayana near Anegundi",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 342,
+   "name": "Ayyanakere",
+   "district": "Chikkamagaluru",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.443,
+   "lng": 75.88,
+   "why": "Large old tank below Shakunagiri near Sakharayapatna",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 343,
+   "name": "Garrison Cemetery, Srirangapatna",
+   "district": "Mandya",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.4157,
+   "lng": 76.682,
+   "why": "Graves of the Swiss De Meuron regiment by the Kaveri",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 344,
+   "name": "Krishna Raja Sagara Dam",
+   "district": "Mandya",
+   "category": "Dam",
+   "g": "water",
+   "lat": 12.4247,
+   "lng": 76.5722,
+   "why": "1930s dam across the Kaveri behind Brindavan Gardens",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 345,
+   "name": "Lakshminarayana Temple, Hosaholalu",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.6425,
+   "lng": 76.4786,
+   "why": "1250 Hoysala triple shrine with sharply cut friezes",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 346,
+   "name": "Mallikarjuna Temple, Basaralu",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.7102,
+   "lng": 76.817,
+   "why": "1234 Hoysala temple with epic friezes, off the usual route",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 347,
+   "name": "Masjid-i-Ala",
+   "district": "Mandya",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 12.414,
+   "lng": 76.704,
+   "why": "Tipu Sultan's 1787 mosque with twin minarets inside the fort",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 348,
+   "name": "Panchakuta Basadi, Kambadahalli",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8677,
+   "lng": 76.6336,
+   "why": "Five-shrine Ganga and Hoysala Jain temple with a tall Brahmadeva pillar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 349,
+   "name": "Panchalingeshwara Temple, Govindanahalli",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.7738,
+   "lng": 76.3916,
+   "why": "Rare five-shrine Hoysala temple of about 1238",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 350,
+   "name": "Payana Museum",
+   "district": "Mandya",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.3899,
+   "lng": 76.6691,
+   "why": "Wheel-shaped museum of vintage cars on the Mysuru highway",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 351,
+   "name": "Venugopala Swamy Temple, Hosa Kannambadi",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.4444,
+   "lng": 76.5678,
+   "why": "Hoysala temple moved stone by stone from the KRS waters",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 352,
+   "name": "Rangacharlu Memorial Hall (Town Hall), Mysuru",
+   "district": "Mysuru",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.3098,
+   "lng": 76.6559,
+   "why": "1884 hall where the state assembly met",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 353,
+   "name": "Cheluvamba Mansion, Mysuru",
+   "district": "Mysuru",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 12.3164,
+   "lng": 76.6391,
+   "why": "1910s mansion built for a princess, now a food research institute",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 354,
+   "name": "Chunchanakatte Falls",
+   "district": "Mysuru",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 12.5066,
+   "lng": 76.2907,
+   "why": "Kaveri falls about 20 m in two streams beside a Kodandarama temple",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 355,
+   "name": "Kukkarahalli Lake",
+   "district": "Mysuru",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.3,
+   "lng": 76.63,
+   "why": "Mysuru city lake with a birding path; R. K. Narayan's haunt",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 356,
+   "name": "Parakala Matha",
+   "district": "Mysuru",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 12.3074,
+   "lng": 76.6508,
+   "why": "First Sri Vaishnava matha, preceptors of the Wodeyars",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 357,
+   "name": "Regional Museum of Natural History Mysore",
+   "district": "Mysuru",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.3059,
+   "lng": 76.6741,
+   "why": "Natural history museum on the bank of Karanji Lake",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 358,
+   "name": "Humcha Jain Temples",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.8617,
+   "lng": 75.2058,
+   "why": "Santara-dynasty Jain centre with a Padmavati shrine",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 359,
+   "name": "Kedareshvara Temple, Balligavi",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.3939,
+   "lng": 75.2443,
+   "why": "Triple-shrine temple of about 1070, an early Hoysala work",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 360,
+   "name": "Mandagadde Bird Sanctuary",
+   "district": "Shivamogga",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 13.7406,
+   "lng": 75.4603,
+   "why": "Small Tunga island where egrets and cormorants nest in the monsoon",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 361,
+   "name": "Marikamba Temple, Sagara",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.1667,
+   "lng": 75.0333,
+   "why": "Marikamba temple with a big fair every three years",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 362,
+   "name": "Shivappa Nayaka Palace, Shivamogga",
+   "district": "Shivamogga",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 13.9275,
+   "lng": 75.5833,
+   "why": "Wooden palace museum of stone sculptures",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 363,
+   "name": "Talagunda pillar inscription",
+   "district": "Shivamogga",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 14.4228,
+   "lng": 75.2536,
+   "why": "5th-century Kadamba inscription on a stone pillar at Talagunda",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 364,
+   "name": "Tyavarekoppa Tiger and Lion Safari",
+   "district": "Shivamogga",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 13.972,
+   "lng": 75.493,
+   "why": "Drive-through safari near Shivamogga with tigers and lions",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 365,
+   "name": "Tripurantaka Temple, Balligavi",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.3939,
+   "lng": 75.2439,
+   "why": "About 1070 Chalukya temple with carved doorway and screens",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 366,
+   "name": "Jayamangali Blackbuck Reserve",
+   "district": "Tumakuru",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 13.7389,
+   "lng": 77.3222,
+   "why": "Grassland near Madhugiri with one of Karnataka's largest blackbuck herds",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 367,
+   "name": "Kasturi Rangappa Nayaka Fort, Sira",
+   "district": "Tumakuru",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 13.7431,
+   "lng": 76.9139,
+   "why": "Moated fort with seven gates at Sira",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 368,
+   "name": "Malik Rihan Dargah, Sira",
+   "district": "Tumakuru",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 13.7351,
+   "lng": 76.9089,
+   "why": "1651 tomb of a Mughal governor of Sira",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 369,
+   "name": "Mandaragiri (Basadi Betta)",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.3031,
+   "lng": 77.186,
+   "why": "Twin-rock hill with four old basadis and a lake",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 370,
+   "name": "Gangamoola (Varaha Parvata)",
+   "district": "Chikkamagaluru",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 13.249,
+   "lng": 75.156,
+   "why": "Hill in Kudremukh where the Tunga, Bhadra and Netravati rise",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 371,
+   "name": "Mookambika Wildlife Sanctuary",
+   "district": "Udupi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 13.7,
+   "lng": 74.65,
+   "why": "Evergreen forest around Kollur and Kodachadri",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 372,
+   "name": "Padubidri Beach",
+   "district": "Udupi",
+   "category": "Beach",
+   "g": "coast",
+   "lat": 13.1319,
+   "lng": 74.7622,
+   "why": "Blue Flag beach with a lifeguard area",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 373,
+   "name": "Someshwara Wildlife Sanctuary",
+   "district": "Udupi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 13.4833,
+   "lng": 74.8333,
+   "why": "Rainforest around the Sita river and Agumbe with king cobras",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 374,
+   "name": "Sri Vinayaka Temple, Guddattu",
+   "district": "Udupi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.6283,
+   "lng": 74.6889,
+   "why": "Ganapathi image kept immersed in water within a rock shrine at Guddattu",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 375,
+   "name": "St Lawrence Shrine Basilica, Attur",
+   "district": "Udupi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 13.2059,
+   "lng": 74.9721,
+   "why": "Attur church near Karkala, a basilica with a big January feast",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 376,
+   "name": "Suralu Mud Palace",
+   "district": "Udupi",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 13.4471,
+   "lng": 74.855,
+   "why": "1511 mud-built palace of the Tolahara chiefs",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 377,
+   "name": "Braganza Ghats",
+   "district": "Uttara Kannada",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 15.3789,
+   "lng": 74.3053,
+   "why": "Ghat rail section that passes Dudhsagar Falls",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 378,
+   "name": "Dabbe Falls",
+   "district": "Shivamogga",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 14.1477,
+   "lng": 74.7446,
+   "why": "About 110 m single-drop fall reached by a steep forest walk near Hosagadde",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 379,
+   "name": "Devimane Ghat",
+   "district": "Uttara Kannada",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 14.5196,
+   "lng": 74.5738,
+   "why": "Hairpin forest road between Sirsi and Kumta",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 380,
+   "name": "Shivganga Falls",
+   "district": "Uttara Kannada",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 14.7972,
+   "lng": 74.757,
+   "why": "74 m fall on the Shalmala, best seen from a viewpoint across the gorge",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 381,
+   "name": "Kalleshvara Temple, Bagali",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.8439,
+   "lng": 75.9828,
+   "why": "10th–11th century temple at Bagali with a hall of 50 carved pillars",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 382,
+   "name": "Rangayyanadurga Four–horned antelope Wildlife Sanctuary",
+   "district": "Vijayanagara",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 14.5333,
+   "lng": 76.1167,
+   "why": "India's first sanctuary for the four-horned antelope",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 383,
+   "name": "Kottureshwara Temple, Kotturu",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.82,
+   "lng": 76.2197,
+   "why": "Lingayat saint's temple of the Kottur padayatra",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 384,
+   "name": "Archaeological Museum, Vijayapura",
+   "district": "Vijayapura",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 16.8288,
+   "lng": 75.7333,
+   "why": "Museum in the drum house in front of Gol Gumbaz",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 385,
+   "name": "Jama Mosque, Bijapur",
+   "district": "Vijayapura",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 16.8219,
+   "lng": 75.7289,
+   "why": "Adil Shahi congregational mosque with a gilded mihrab",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 386,
+   "name": "Mahakuta Pillar, Vijayapura",
+   "district": "Vijayapura",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.827,
+   "lng": 75.7356,
+   "why": "7th-century Chalukya record on a red pillar, now in the museum",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 387,
+   "name": "Saat Kabar",
+   "district": "Vijayapura",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.8339,
+   "lng": 75.6761,
+   "why": "Sixty graves of a general's wives, killed before a battle in legend",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 388,
+   "name": "Agastya Lake",
+   "district": "Bagalkot",
+   "category": "Lake",
+   "g": "water",
+   "lat": 15.9198,
+   "lng": 75.6865,
+   "why": "Early Chalukya-era tank below the Badami cave temples",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 389,
+   "name": "Yadahalli Chinkara Wildlife Sanctuary",
+   "district": "Bagalkot",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 16.3792,
+   "lng": 75.4482,
+   "why": "Scrub reserve for the chinkara near Bilgi",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 390,
+   "name": "Kamal Basadi",
+   "district": "Belagavi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.8581,
+   "lng": 74.5214,
+   "why": "Black-stone Jain temple inside Belagavi Fort",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 391,
+   "name": "Kamala Narayana Temple",
+   "district": "Belagavi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.5706,
+   "lng": 74.7524,
+   "why": "Kadamba-period temple with carved open mandapa at Degaon",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 392,
+   "name": "Parasgad Fort",
+   "district": "Belagavi",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.7678,
+   "lng": 75.1128,
+   "why": "Ruined hill fort near Saundatti, dating back to the 10th century",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 393,
+   "name": "Hidkal Dam (Raja Lakhamagouda Dam)",
+   "district": "Belagavi",
+   "category": "Dam",
+   "g": "water",
+   "lat": 16.1431,
+   "lng": 74.6428,
+   "why": "Large reservoir on the Ghataprabha at Hidkal, noted for butterflies and birds",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 394,
+   "name": "Vajrapoha Falls",
+   "district": "Belagavi",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 15.6203,
+   "lng": 74.3328,
+   "why": "Mandovi river drops through forest between Gavali and Chapoli",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 395,
+   "name": "Venugopalaswamy Temple, Devanahalli",
+   "district": "Bengaluru North",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.23,
+   "lng": 77.7,
+   "why": "Dravidian temple with Ramayana friezes inside Devanahalli Fort",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 396,
+   "name": "Kanva Reservoir",
+   "district": "Bengaluru South",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.7293,
+   "lng": 77.1982,
+   "why": "Reservoir on the Kanva river, about 69 km from Bengaluru",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 397,
+   "name": "Agara Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.921,
+   "lng": 77.641,
+   "why": "Restored lake with a walking track beside HSR Layout",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 398,
+   "name": "Begur Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.8747,
+   "lng": 77.628,
+   "why": "Restored big lake with a statue, in south Bengaluru",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 399,
+   "name": "Bengaluru Aquarium",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9765,
+   "lng": 77.5986,
+   "why": "Octagonal aquarium at the Cubbon Park entrance, opened 1983",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 400,
+   "name": "Bengaluru Town Hall",
+   "district": "Bengaluru Urban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.9636,
+   "lng": 77.5858,
+   "why": "1930s neoclassical civic hall with tall columns",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 401,
+   "name": "Dharmaraya Swamy Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9654,
+   "lng": 77.5834,
+   "why": "Old-city temple at the heart of the Karaga festival",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 402,
+   "name": "Domlur Chokkanathaswamy temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9622,
+   "lng": 77.635,
+   "why": "Chola-era Vishnu temple with Tamil inscriptions in Domlur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 403,
+   "name": "Dwadasha Jyotirlinga Temple, Omkar Hills",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9667,
+   "lng": 77.6333,
+   "why": "Temple with copies of all twelve Jyotirlingas",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 404,
+   "name": "Fort Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.9629,
+   "lng": 77.576,
+   "why": "Site of the city's first British church and cemetery",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 405,
+   "name": "Freedom Park, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Park",
+   "g": "culture",
+   "lat": 12.9773,
+   "lng": 77.5818,
+   "why": "Former Central Jail turned into a public park and museum",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 406,
+   "name": "Hebbal Lake, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.0467,
+   "lng": 77.5869,
+   "why": "Kempegowda-era tank in north Bengaluru, good for waterbirds",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 407,
+   "name": "Hulimavu cave Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.877,
+   "lng": 77.5997,
+   "why": "Cave temple with several shrines near Bannerghatta Road",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 408,
+   "name": "Infant Jesus Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9537,
+   "lng": 77.6187,
+   "why": "1971 church in Viveknagar that draws crowds on Thursdays",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 409,
+   "name": "Jakkur Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.0849,
+   "lng": 77.6094,
+   "why": "Restored lake and wetland in north Bengaluru with rich birdlife",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 410,
+   "name": "Kempegowda Museum",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9741,
+   "lng": 77.6107,
+   "why": "Small museum on Bengaluru's founder at Mayo Hall",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 411,
+   "name": "Kote Jalakantheshwara Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9614,
+   "lng": 77.5765,
+   "why": "Chola-origin temple by the old fort, three shrines",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 412,
+   "name": "Kumara Swamy Devasthana, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9405,
+   "lng": 77.5626,
+   "why": "Kumaraswamy temple on a hillock at Hanumanthanagar",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 413,
+   "name": "Lumbini Gardens",
+   "district": "Bengaluru Urban",
+   "category": "Park",
+   "g": "culture",
+   "lat": 13.0434,
+   "lng": 77.6097,
+   "why": "Hebbal lakeside park with boats and a wave pool",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 414,
+   "name": "Madiwala Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.9058,
+   "lng": 77.6147,
+   "why": "Big south Bengaluru lake with pelicans and a biodiversity park",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 415,
+   "name": "Masjid-e-Bilal",
+   "district": "Bengaluru Urban",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 12.9208,
+   "lng": 77.5996,
+   "why": "Large Turkish-style mosque on Bannerghatta Road, opened 2015",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 416,
+   "name": "Muthyala Maduvu (Pearl Valley)",
+   "district": "Bengaluru Urban",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 12.6881,
+   "lng": 77.6645,
+   "why": "'Pearl Valley' near Anekal, a seasonal stream and small fall",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 417,
+   "name": "New Krishna Bhavan",
+   "district": "Bengaluru Urban",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 12.993,
+   "lng": 77.5717,
+   "why": "1954 vegetarian restaurant known for green masala idli",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 418,
+   "name": "Puttenahalli Lake (JP Nagar)",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.8907,
+   "lng": 77.5867,
+   "why": "Small lake in JP Nagar restored by local residents",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 419,
+   "name": "Puttenahalli Lake Bird Reserve, Yelahanka",
+   "district": "Bengaluru Urban",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 13.1111,
+   "lng": 77.5761,
+   "why": "Restored lake reserve near Yelahanka that draws herons, egrets and darters",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 420,
+   "name": "Rachenahalli Lake",
+   "district": "Bengaluru Urban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 13.0633,
+   "lng": 77.6119,
+   "why": "Lake beside Jakkur with a walking track",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 421,
+   "name": "Ragigudda Anjaneya Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9142,
+   "lng": 77.5932,
+   "why": "Hilltop Anjaneya temple in Jayanagar 9th Block",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 422,
+   "name": "Ramakrishna Math, Ulsoor",
+   "district": "Bengaluru Urban",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 12.9803,
+   "lng": 77.6273,
+   "why": "1906 ashram with meditation hall at Ulsoor",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 423,
+   "name": "Rice Memorial Church",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9711,
+   "lng": 77.5802,
+   "why": "1917 church on Avenue Road with a Kannada service",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 424,
+   "name": "Shivoham Shiva Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.9583,
+   "lng": 77.6565,
+   "why": "65-ft Shiva statue on Old Airport Road, built 1995",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 425,
+   "name": "Dakshinamukha Nandi Tirtha, Malleshwaram",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.005,
+   "lng": 77.5732,
+   "why": "Buried temple where water flows from a Nandi's mouth onto the linga",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 426,
+   "name": "Sri Gangamma Devi Temple",
+   "district": "Bengaluru Urban",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0044,
+   "lng": 77.5695,
+   "why": "Gangamma temple across from Kadu Malleshwara in Malleshwaram",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 427,
+   "name": "St. Francis Xavier's Cathedral, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9927,
+   "lng": 77.6113,
+   "why": "Cathedral of the Bengaluru archdiocese in the old Cantonment",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 428,
+   "name": "St. John's Church, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9918,
+   "lng": 77.613,
+   "why": "1850s church at Cleveland Town with a big pipe organ",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 429,
+   "name": "Statue of Queen Victoria, Bengaluru",
+   "district": "Bengaluru Urban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 12.9768,
+   "lng": 77.5988,
+   "why": "1906 marble statue on the old Cantonment border",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 430,
+   "name": "Turahalli Forest",
+   "district": "Bengaluru Urban",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 12.8817,
+   "lng": 77.525,
+   "why": "Dry deciduous forest with boulders off Kanakapura Road",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 431,
+   "name": "Venkatappa Art Gallery",
+   "district": "Bengaluru Urban",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9742,
+   "lng": 77.5961,
+   "why": "State gallery beside Cubbon Park with K. Venkatappa's paintings",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 432,
+   "name": "Shiva temple, Narayanapur",
+   "district": "Bidar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.8583,
+   "lng": 76.9746,
+   "why": "Kalyani Chalukya temple about 4 km from Basavakalyan",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 433,
+   "name": "Arakeshvara Temple, Hole Alur",
+   "district": "Chamarajanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.9681,
+   "lng": 76.9878,
+   "why": "10th-century Western Ganga temple at Hole Alur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 434,
+   "name": "Gaurishvara Temple, Yelandur",
+   "district": "Chamarajanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.047,
+   "lng": 77.0295,
+   "why": "Small 16th-century temple with richly carved stone gateway",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 435,
+   "name": "Huligina Maradi",
+   "district": "Chamarajanagar",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 11.822,
+   "lng": 76.818,
+   "why": "Hill with a Srinivasa temple and views over Gundlupet farmland",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 436,
+   "name": "Kanakagiri Jain tirth",
+   "district": "Chamarajanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.9499,
+   "lng": 76.7685,
+   "why": "Ancient Jain hill shrine near Maleyur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 437,
+   "name": "Vijayanarayana Temple, Gundlupet",
+   "district": "Chamarajanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 11.8084,
+   "lng": 76.6894,
+   "why": "Ganga-origin temple with Hoysala and Vijayanagara additions",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 438,
+   "name": "Bhadra Dam",
+   "district": "Chikkamagaluru",
+   "category": "Dam",
+   "g": "water",
+   "lat": 13.7,
+   "lng": 75.64,
+   "why": "Bhadra reservoir with an island bird colony nearby",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 439,
+   "name": "Jhari Falls (Buttermilk Falls)",
+   "district": "Chikkamagaluru",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 13.4236,
+   "lng": 75.741,
+   "why": "Fall below Mullayanagiri, reached by jeep through coffee estates",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 440,
+   "name": "Teru Malleshvara Temple, Hiriyur",
+   "district": "Chitradurga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.95,
+   "lng": 76.62,
+   "why": "15th-century Vijayanagara temple with a painted ceiling",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 441,
+   "name": "Aloyseum",
+   "district": "Dakshina Kannada",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.8577,
+   "lng": 74.8715,
+   "why": "1913 college museum of coins, stone tools and tribal objects",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 442,
+   "name": "Holy Cross Church, Hosabettu",
+   "district": "Dakshina Kannada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 13.08,
+   "lng": 74.98,
+   "why": "One of the older churches of the Mangalore diocese, at Hosabettu near Moodbidri",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 443,
+   "name": "Kalikamba Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8704,
+   "lng": 74.8344,
+   "why": "Car Street temple of the Vishwakarma community",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 444,
+   "name": "Koti Basadi",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0696,
+   "lng": 74.9975,
+   "why": "1401 basadi, one of the eighteen of Moodbidri",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 445,
+   "name": "Kudroli Bhagavathi Temple",
+   "district": "Dakshina Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8757,
+   "lng": 74.8378,
+   "why": "Old Bhagavathi temple in Kodialbail",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 446,
+   "name": "Manjusha Museum",
+   "district": "Dakshina Kannada",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.9511,
+   "lng": 75.3824,
+   "why": "Temple town museum of chariots, manuscripts and vintage cars",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 447,
+   "name": "Milagres Church (Mangalore)",
+   "district": "Dakshina Kannada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.8674,
+   "lng": 74.8444,
+   "why": "Hampankatta church founded in 1680",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 448,
+   "name": "Most Holy Redeemer Church, Belthangady",
+   "district": "Dakshina Kannada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9935,
+   "lng": 75.2687,
+   "why": "1885 church on the road to Charmadi",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 449,
+   "name": "Our Lady of Rosary Cathedral, Mangalore",
+   "district": "Dakshina Kannada",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.8561,
+   "lng": 74.8366,
+   "why": "First Catholic church of the Kanara coast, now the cathedral",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 450,
+   "name": "Swami Vivekananda Planetarium, Pilikula",
+   "district": "Dakshina Kannada",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 12.8687,
+   "lng": 74.8385,
+   "why": "India's first 3D 8K planetarium, at Pilikula",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 451,
+   "name": "Basilica of Our Lady of Health, Harihar",
+   "district": "Davanagere",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 14.5107,
+   "lng": 75.8107,
+   "why": "Marian pilgrimage basilica at Harihar on the Tungabhadra",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 452,
+   "name": "Kundavada Kere",
+   "district": "Davanagere",
+   "category": "Lake",
+   "g": "water",
+   "lat": 14.456,
+   "lng": 75.89,
+   "why": "Davanagere's lake with a glass house park",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 453,
+   "name": "Ranganathaswamy Temple, Nirthadi",
+   "district": "Davanagere",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.353,
+   "lng": 76.1468,
+   "why": "Rebuilt temple with friezes around its base, near Davanagere",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 454,
+   "name": "Sri Anjaneya Swamy Temple, Shamanur",
+   "district": "Davanagere",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.4666,
+   "lng": 75.9242,
+   "why": "Hanuman temple at Shamanur, Davanagere",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 455,
+   "name": "Banashankari Temple, Amargol",
+   "district": "Dharwad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.3991,
+   "lng": 75.0873,
+   "why": "Chalukya temple of Banashankari at Amargol near Hubballi",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 456,
+   "name": "Bucesvara Temple, Koravangala",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0533,
+   "lng": 76.1771,
+   "why": "1173 Hoysala temple with two sanctums at Koravangala",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 457,
+   "name": "Chandragupta Basadi, Shravanabelagola",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8617,
+   "lng": 76.4868,
+   "why": "Screens carved with scenes of Bhadrabahu and Chandragupta",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 458,
+   "name": "Chennakeshava Temple, Hullekere",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.1911,
+   "lng": 76.3661,
+   "why": "1163 Hoysala temple with a carved ceiling",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 459,
+   "name": "Lakshminarasimha Temple, Haranhalli",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.2467,
+   "lng": 76.2239,
+   "why": "13th-century Hoysala triple-shrine Vishnu temple on a carved plinth",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 460,
+   "name": "Lakshminarasimha Temple, Javagal",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.301,
+   "lng": 76.0601,
+   "why": "13th-century Hoysala temple with long friezes of gods",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 461,
+   "name": "Odegal Basadi, Shravanabelagola",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.855,
+   "lng": 76.485,
+   "why": "Hilltop basadi held up by granite props",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 462,
+   "name": "Sadasiva Temple, Nuggehalli",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.0113,
+   "lng": 76.4772,
+   "why": "Hoysala Nagara-style Shiva temple of about 1249",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 463,
+   "name": "Someshvara Temple, Haranhalli",
+   "district": "Hassan",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.2474,
+   "lng": 76.2262,
+   "why": "Shiva twin of the Haranhalli Hoysala temple, left unfinished",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 464,
+   "name": "Hallur Archaeological Site",
+   "district": "Haveri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 14.33,
+   "lng": 75.62,
+   "why": "Iron Age site on the Tungabhadra, one of south India's earliest",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 465,
+   "name": "Kuruvathi Basaveshwara Temple",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.78,
+   "lng": 75.7,
+   "why": "Chalukya temple with fine bracket figures",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 466,
+   "name": "Ali Farhad Khan's Mosque",
+   "district": "Kalaburagi",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.5569,
+   "lng": 76.5588,
+   "why": "Mosque and dargah complex at Aland, state-protected",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 467,
+   "name": "Chor Gumbad, Kalaburagi",
+   "district": "Kalaburagi",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.3483,
+   "lng": 76.8112,
+   "why": "15th-century domed tomb once used by thieves",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 468,
+   "name": "Government Museum, Kalaburagi",
+   "district": "Kalaburagi",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.3303,
+   "lng": 76.8416,
+   "why": "Museum housed in old Bahmani tombs",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 469,
+   "name": "Langar Ki Masjid",
+   "district": "Kalaburagi",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3646,
+   "lng": 76.8318,
+   "why": "Partly ruined Bahmani-era mosque with a vaulted roof",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 470,
+   "name": "Manyakheta (Malkhed)",
+   "district": "Kalaburagi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.195,
+   "lng": 77.1608,
+   "why": "Site of the Rashtrakuta capital, now a village with old basadis",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 471,
+   "name": "Harangi Dam",
+   "district": "Kodagu",
+   "category": "Dam",
+   "g": "water",
+   "lat": 12.4917,
+   "lng": 75.9056,
+   "why": "Masonry dam near Kushalnagar with a garden and musical fountain",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 472,
+   "name": "Honnamana Kere",
+   "district": "Kodagu",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.621,
+   "lng": 75.8802,
+   "why": "Largest lake in Kodagu, with a yearly offering to Honnamma",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 473,
+   "name": "Talakaveri Wildlife Sanctuary",
+   "district": "Kodagu",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 12.3333,
+   "lng": 75.5,
+   "why": "Evergreen forest around the Kaveri's source, bordering Kerala",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 474,
+   "name": "St. Michael's and All Angels' Church, Oorgaum, KGF",
+   "district": "Kolar",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.9493,
+   "lng": 78.2517,
+   "why": "Mining-town church of the gold fields",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 475,
+   "name": "Kanakachalapathi Temple, Kanakagiri",
+   "district": "Koppal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.55,
+   "lng": 76.4,
+   "why": "16th-century Nayaka temple with large pillared halls",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 476,
+   "name": "Brahmeshvara Temple, Kikkeri",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.7631,
+   "lng": 76.429,
+   "why": "1171 Hoysala temple at Kikkeri with finely carved pillars",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 477,
+   "name": "Nimishamba",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.4188,
+   "lng": 76.7107,
+   "why": "Kaveri-bank temple near Srirangapatna where people bathe and pray",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 478,
+   "name": "Obelisk Monument, Srirangapatna",
+   "district": "Mandya",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 12.4254,
+   "lng": 76.6741,
+   "why": "1907 obelisk to the fallen of the 1799 siege",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 479,
+   "name": "Saumyakeshava Temple, Nagamangala",
+   "district": "Mandya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.8194,
+   "lng": 76.7536,
+   "why": "12th-century Hoysala temple with Vijayanagara gopuram",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 480,
+   "name": "Arakeshwara Temple, Haleyedatore",
+   "district": "Mysuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.46,
+   "lng": 76.39,
+   "why": "10th-century Ganga temple rebuilt under the Cholas",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 481,
+   "name": "Folklore Museum (Mysuru)",
+   "district": "Mysuru",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.3137,
+   "lng": 76.6223,
+   "why": "Folk art, puppets and masks in the Jayalakshmi Vilas mansion",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 482,
+   "name": "Gunja Narasimha Swamy Temple, Tirumakudal Narasipura",
+   "district": "Mysuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.21,
+   "lng": 76.906,
+   "why": "Vijayanagara temple at the Kaveri–Kabini confluence",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 483,
+   "name": "Happy Man Park",
+   "district": "Mysuru",
+   "category": "Park",
+   "g": "culture",
+   "lat": 12.2994,
+   "lng": 76.6248,
+   "why": "Small garden with a laughing statue and farm birds",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 484,
+   "name": "Lakshmikanta Temple, Kalale",
+   "district": "Mysuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 12.0833,
+   "lng": 76.6667,
+   "why": "Old Vijayanagara-era temple in Kalale village",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 485,
+   "name": "Lingambudhi Lake",
+   "district": "Mysuru",
+   "category": "Lake",
+   "g": "water",
+   "lat": 12.2694,
+   "lng": 76.612,
+   "why": "Birding lake on Mysuru's south-west edge",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 486,
+   "name": "Madhuvana Mysore Royal Cemetery",
+   "district": "Mysuru",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 12.2939,
+   "lng": 76.6582,
+   "why": "Carved tombs of the Wadiyar family",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 487,
+   "name": "Mysore Sand Sculpture Museum",
+   "district": "Mysuru",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 12.295,
+   "lng": 76.682,
+   "why": "About 150 sand sculptures near Chamundi Hill",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 488,
+   "name": "St. Anthony's Basilica, Dornahalli",
+   "district": "Mysuru",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.4106,
+   "lng": 76.4216,
+   "why": "St Anthony's shrine that draws pilgrims of all faiths",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 489,
+   "name": "St. Bartholomew's Church, Mysore",
+   "district": "Mysuru",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 12.3101,
+   "lng": 76.6573,
+   "why": "1832 church near Mysuru's old military lines",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 490,
+   "name": "Ek Minar Mosque, Raichur",
+   "district": "Raichur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 16.2033,
+   "lng": 77.3527,
+   "why": "Early 16th-century mosque with a single tall minaret",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 491,
+   "name": "Ambuthirtha",
+   "district": "Shivamogga",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 13.7922,
+   "lng": 75.1767,
+   "why": "Hill where the Sharavathi river rises, near Thirthahalli",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 492,
+   "name": "Kaitabheshvara Temple, Kubatur",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.5648,
+   "lng": 75.1523,
+   "why": "1100 CE Hoysala temple with a ribbed dome ceiling",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 493,
+   "name": "Koosalli Waterfalls",
+   "district": "Udupi",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 13.9642,
+   "lng": 74.6819,
+   "why": "Tall forest fall near Byndoor, reached on foot",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 494,
+   "name": "Lakshmi Narasimha Temple, Bhadravati",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.8485,
+   "lng": 75.7004,
+   "why": "13th-century star-plan Hoysala temple at Bhadravati",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 495,
+   "name": "Rameshvara Temple, Koodli",
+   "district": "Shivamogga",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.0068,
+   "lng": 75.6746,
+   "why": "12th-century Shiva temple where Tunga and Bhadra meet",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 496,
+   "name": "Bukkapatna Chinkara Wildlife Sanctuary",
+   "district": "Tumakuru",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 13.6497,
+   "lng": 76.7466,
+   "why": "Dry scrub sanctuary of chinkara and four-horned antelope",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 497,
+   "name": "Chennakeshava Temple, Aralaguppe",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.2522,
+   "lng": 76.6155,
+   "why": "13th-century star-shaped Hoysala temple at Aralaguppe",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 498,
+   "name": "Kote Anjaneya Temple, Tumakuru",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.348,
+   "lng": 77.1022,
+   "why": "75-ft Hanuman at the town circle",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 499,
+   "name": "Lakshminarasimha Temple, Vignasante",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.1469,
+   "lng": 76.5398,
+   "why": "1286 Hoysala triple-shrine temple",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 500,
+   "name": "Moole Shankareshvara Temple, Turuvekere",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.1686,
+   "lng": 76.6636,
+   "why": "Soapstone Hoysala temple of 1260 at Turuvekere",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 501,
+   "name": "Narasimha Swamy Temple, Seebi",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.5306,
+   "lng": 77.0014,
+   "why": "Temple with old ceiling murals, off the Bengaluru–Sira highway",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 502,
+   "name": "William Arthur Memorial Church, Gubbi",
+   "district": "Tumakuru",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 13.3105,
+   "lng": 76.9509,
+   "why": "1904 Gothic church at Gubbi",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 503,
+   "name": "Yoga Madhava Temple, Settikere",
+   "district": "Tumakuru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.3811,
+   "lng": 76.5589,
+   "why": "1261 Hoysala temple with a Yoga Madhava image",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 504,
+   "name": "Milagres Cathedral, Kallianpur",
+   "district": "Udupi",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 13.3957,
+   "lng": 74.7362,
+   "why": "Cathedral at Kallianpur, founded in 1678",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 505,
+   "name": "Sri Vishweshwara Temple, Yellur",
+   "district": "Udupi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.1811,
+   "lng": 74.7976,
+   "why": "Old Vishweshwara temple at Yellur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 506,
+   "name": "Basavaraj Durga Island",
+   "district": "Uttara Kannada",
+   "category": "Island",
+   "g": "coast",
+   "lat": 14.3138,
+   "lng": 74.4022,
+   "why": "Island fort of the Keladi rulers off Honnavar",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 507,
+   "name": "Benne Hole Falls",
+   "district": "Uttara Kannada",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 14.5044,
+   "lng": 74.6244,
+   "why": "Fall down a pale rock face in forest 36 km from Sirsi",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 508,
+   "name": "Chitrapur Math",
+   "district": "Uttara Kannada",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 14.0311,
+   "lng": 74.5349,
+   "why": "Main matha of the Chitrapur Saraswats at Shirali",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 509,
+   "name": "Honnavar Lighthouse",
+   "district": "Uttara Kannada",
+   "category": "Lighthouse",
+   "g": "coast",
+   "lat": 14.2775,
+   "lng": 74.4428,
+   "why": "Lighthouse on a hill above Honnavar's fishing harbour",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 510,
+   "name": "Maha Ganapathi Mahammaya Temple",
+   "district": "Uttara Kannada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.0317,
+   "lng": 74.5233,
+   "why": "Ganapathi and Mahammaya temple at Shirali",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 511,
+   "name": "Rato Dratsang",
+   "district": "Uttara Kannada",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 15.0326,
+   "lng": 75,
+   "why": "Tibetan monastery at Mundgod",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 512,
+   "name": "Ananthasayana Temple, Ananthasayanagudi",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.2781,
+   "lng": 76.4072,
+   "why": "Krishnadevaraya's 1524 temple with a 24 m vaulted roof near Hosapete",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 513,
+   "name": "Bhimeshvara Temple, Nilagunda",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.7442,
+   "lng": 75.8963,
+   "why": "Chalukya temple at Nilagunda in a wooded setting",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 514,
+   "name": "Kalleshwara Temple, Hire Hadagali",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.9253,
+   "lng": 75.8311,
+   "why": "11th-century Western Chalukya temple in soapstone",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 515,
+   "name": "Mylara Lingeshwara Temple",
+   "district": "Vijayanagara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.8081,
+   "lng": 75.6908,
+   "why": "Mailara temple known for its yearly Karnika prophecy",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 516,
+   "name": "Ain-ul-Mulk's Tomb",
+   "district": "Vijayapura",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 16.8346,
+   "lng": 75.768,
+   "why": "1556 tomb and mosque of an Adil Shahi noble",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 517,
+   "name": "Andu Masjid",
+   "district": "Vijayapura",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 16.8223,
+   "lng": 75.7183,
+   "why": "Early 17th-century two-storey mosque with an egg-shaped ribbed dome",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 518,
+   "name": "Mecca Masjid, Bijapur",
+   "district": "Vijayapura",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 16.8252,
+   "lng": 75.72,
+   "why": "Small walled mosque of about 1669, built for royal women",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 519,
+   "name": "Tomb of Jahan Begum, Ainapur",
+   "district": "Vijayapura",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 16.8278,
+   "lng": 75.775,
+   "why": "Unfinished 17th-century copy of Gol Gumbaz at Ainapur",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 520,
+   "name": "Vanadurga Fort",
+   "district": "Yadgir",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 16.6314,
+   "lng": 76.6933,
+   "why": "Small stone fort near Shahapur",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1–2 hrs"
   }
  ],
  "festivals": [

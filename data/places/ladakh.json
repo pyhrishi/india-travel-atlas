@@ -1903,6 +1903,406 @@
     "diff": "Moderate",
     "base": "Rumbak"
    }
+  },
+  {
+   "n": 87,
+   "name": "Indian Astronomical Observatory, Hanle",
+   "district": "Changthang",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 32.7794,
+   "lng": 78.9642,
+   "why": "Telescopes at 4,500 m on Mount Saraswati above Hanle",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 88,
+   "name": "Rezang La War Memorial, Chushul",
+   "district": "Changthang",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 33.5186,
+   "lng": 78.7308,
+   "why": "Site of Major Shaitan Singh's 1962 last stand, with a memorial near Chushul",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 89,
+   "name": "Machoi Glacier",
+   "district": "Drass",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 34.225,
+   "lng": 75.5667,
+   "why": "9 km glacier near Zoji La, visible from the highway",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 90,
+   "name": "Tiger Hill (view from Drass)",
+   "district": "Drass",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 34.4844,
+   "lng": 75.6584,
+   "why": "Peak of the 1999 Kargil battle, seen from the Drass memorial",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 91,
+   "name": "Mount Kun",
+   "district": "Kargil",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 34.013,
+   "lng": 76.0568,
+   "why": "7,077 m peak seen from the Suru valley road",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 92,
+   "name": "Namika La",
+   "district": "Kargil",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 34.3832,
+   "lng": 76.4603,
+   "why": "3,700 m pass on the Srinagar–Leh highway",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 93,
+   "name": "Lachulung La",
+   "district": "Leh",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 33.1,
+   "lng": 77.6333,
+   "why": "5,059 m pass on the Manali–Leh road",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 94,
+   "name": "More Plains",
+   "district": "Leh",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 33.2,
+   "lng": 77.8,
+   "why": "High flat plateau on the Manali–Leh road",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 95,
+   "name": "Sankar Monastery",
+   "district": "Leh",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.1742,
+   "lng": 77.5853,
+   "why": "Small monastery a short walk from Leh, opened morning and evening",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 96,
+   "name": "Takthok Monastery",
+   "district": "Leh",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.0053,
+   "lng": 77.8203,
+   "why": "Ladakh's only Nyingma monastery, built around a cave",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 97,
+   "name": "Lingshed Monastery",
+   "district": "Sham",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 33.9031,
+   "lng": 76.8194,
+   "why": "Large monastery on a Zanskar trek route, now reached by road",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 98,
+   "name": "Mangyu Temples",
+   "district": "Sham",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.2334,
+   "lng": 77.0542,
+   "why": "Alchi-age temples with giant Bodhisattvas, up a side valley",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 99,
+   "name": "Saspol Caves",
+   "district": "Sham",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 34.25,
+   "lng": 77.15,
+   "why": "Hill caves with tiny 15th-century wall paintings above Saspol",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 100,
+   "name": "Wanla Monastery",
+   "district": "Sham",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.2494,
+   "lng": 76.8311,
+   "why": "Early temple with a tall Avalokiteshvara and old murals",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 101,
+   "name": "Bardan Monastery",
+   "district": "Zanskar",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 33.3983,
+   "lng": 76.9193,
+   "why": "17th-century monastery on a crag over the Lungnak river",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 102,
+   "name": "Dzongkhul Monastery",
+   "district": "Zanskar",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 33.55,
+   "lng": 76.66,
+   "why": "Cave monastery founded by the yogi Naropa in tradition",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 103,
+   "name": "Gonbo Rangjon",
+   "district": "Zanskar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 32.9585,
+   "lng": 77.2486,
+   "why": "5,520 m freestanding rock peak on the Lungnak road, sacred to Buddhists",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 104,
+   "name": "Pensi La",
+   "district": "Zanskar",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 33.8678,
+   "lng": 76.3553,
+   "why": "4,400 m gateway to Zanskar with views of Drang Drung Glacier",
+   "tier": "top",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 105,
+   "name": "Sani Monastery",
+   "district": "Zanskar",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 33.5053,
+   "lng": 76.8103,
+   "why": "Zanskar's oldest monastery, with a Kanishka stupa",
+   "tier": "top",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 106,
+   "name": "Kyago Tso (Kiagar Tso)",
+   "district": "Changthang",
+   "category": "Lake",
+   "g": "water",
+   "lat": 33.1069,
+   "lng": 78.3042,
+   "why": "Small brackish lake near Tso Moriri",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 107,
+   "name": "Machoi Peak",
+   "district": "Drass",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 34.2572,
+   "lng": 75.5356,
+   "why": "5,458 m peak near Zoji La above its own glacier",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 108,
+   "name": "Pinnacle Peak (Ladakh)",
+   "district": "Kargil",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 34.0213,
+   "lng": 76.0807,
+   "why": "6,930 m summit climbed by Fanny Bullock Workman in 1906",
+   "tier": "gem",
+   "months": [
+    6,
+    9
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 109,
+   "name": "Hundur Monastery",
+   "district": "Nubra",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 34.5828,
+   "lng": 77.4589,
+   "why": "Gelug monastery below a ruined fort at Hunder",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 110,
+   "name": "Karakoram Wildlife Sanctuary",
+   "district": "Nubra",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 34.7167,
+   "lng": 77.4333,
+   "why": "Reserve for snow leopard, Tibetan antelope and Bactrian camel in Nubra",
+   "tier": "gem",
+   "months": [
+    1,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 111,
+   "name": "Tingmosgang (Temisgam)",
+   "district": "Sham",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.322,
+   "lng": 76.988,
+   "why": "Old royal village with a ruined fort and a self-arisen Avalokiteshvara",
+   "tier": "gem",
+   "months": [
+    5,
+    10
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

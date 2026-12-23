@@ -3943,6 +3943,902 @@
     "crowd": "Quiet",
     "vibe": "Dutch cemetery and lighthouse nearby"
    }
+  },
+  {
+   "n": 215,
+   "name": "Prasanthi Nilayam",
+   "district": "Sri Sathya Sai",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 14.1652,
+   "lng": 77.8117,
+   "why": "Sathya Sai Baba's ashram and memorial hall",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 216,
+   "name": "Devipuram Sri Chakra Temple",
+   "district": "Anakapalli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.7654,
+   "lng": 83.083,
+   "why": "Large temple in the shape of a Sri Yantra, with goddess figures",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 217,
+   "name": "Penna Ahobilam Lakshmi Narasimha Temple",
+   "district": "Ananthapuramu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.8603,
+   "lng": 77.3065,
+   "why": "Narasimha temple on the Penna below the dam gorge",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 218,
+   "name": "Boyakonda Gangamma",
+   "district": "Annamayya",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.5676,
+   "lng": 78.4632,
+   "why": "Hill goddess temple near Chowdepalle, busy on Sundays",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 219,
+   "name": "Saraswata Niketanam, Vetapalem",
+   "district": "Bapatla",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.7833,
+   "lng": 80.3061,
+   "why": "1918 library with rare newspapers, visited by Gandhi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 220,
+   "name": "Ardhagiri Anjaneya Temple",
+   "district": "Chittoor",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.2948,
+   "lng": 78.9513,
+   "why": "Hanuman hill whose tank water is said to heal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Dowleswaram Barrage",
+   "district": "Dr. B.R. Ambedkar Konaseema",
+   "category": "Dam",
+   "g": "water",
+   "lat": 16.9363,
+   "lng": 81.7562,
+   "why": "Godavari barrage on the site of Arthur Cotton's 1852 anicut, with a museum",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 222,
+   "name": "Godavari Arch Bridge",
+   "district": "East Godavari",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 17.0078,
+   "lng": 81.7558,
+   "why": "Bowstring-arch rail bridge, a symbol of Rajahmundry",
+   "tier": "top",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 223,
+   "name": "Kodandarama Temple, Gollala Mamidada",
+   "district": "Kakinada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.9382,
+   "lng": 82.0738,
+   "why": "Twin gopurams of 160 and 200 ft covered in Ramayana scenes",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Peddintlamma Temple, Kolletikota",
+   "district": "Eluru",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.6276,
+   "lng": 81.2893,
+   "why": "Island goddess temple in Kolleru lake",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 225,
+   "name": "Bhavanarayana Temple, Sarpavaram",
+   "district": "Kakinada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.95,
+   "lng": 82.25,
+   "why": "Old Vishnu temple with Eastern Chalukya and Reddi inscriptions",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Srungara Vallabha Swamy Temple, Chadalada Tirupati",
+   "district": "Kakinada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.0831,
+   "lng": 82.0861,
+   "why": "Smiling Vishnu who looks as tall as each visitor",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 227,
+   "name": "Shahi Jamia Masjid, Adoni",
+   "district": "Kurnool",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 15.6256,
+   "lng": 77.2722,
+   "why": "1660s mosque with carved black stone and chain links",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 228,
+   "name": "Ambapuram cave temple",
+   "district": "NTR",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.5679,
+   "lng": 80.6244,
+   "why": "7th-century rock-cut Jain cave near Vijayawada",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 229,
+   "name": "Paritala Anjaneya Statue",
+   "district": "NTR",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.6469,
+   "lng": 80.4233,
+   "why": "135-ft Hanuman beside the Hyderabad highway",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 230,
+   "name": "Statue of Social Justice, Vijayawada",
+   "district": "NTR",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.5072,
+   "lng": 80.6315,
+   "why": "206-ft statue of B. R. Ambedkar with a museum below",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Chowdeshwari Temple, Nandavaram",
+   "district": "Nandyal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.3738,
+   "lng": 78.28,
+   "why": "Goddess temple at Nandavaram",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 232,
+   "name": "Bara Shaheed Dargah, Nellore",
+   "district": "Sri Potti Sriramulu Nellore",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 14.4375,
+   "lng": 79.9642,
+   "why": "Shrine of twelve martyrs by a lake; people swap rotis at Muharram",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 233,
+   "name": "Kodandarama Temple, Buchireddipalem",
+   "district": "Sri Potti Sriramulu Nellore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.5456,
+   "lng": 79.8817,
+   "why": "1784 Rama temple with a large tank, near Nellore",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 234,
+   "name": "Narasimha Konda",
+   "district": "Sri Potti Sriramulu Nellore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.4584,
+   "lng": 79.8792,
+   "why": "Hill temple across the Penna from Jonnawada",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 235,
+   "name": "Ekam Oneness Temple",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.5969,
+   "lng": 79.9969,
+   "why": "Large white-marble meditation hall at Varadaiahpalem",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "Kalyana Venkateswara Temple, Srinivasamangapuram",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.6108,
+   "lng": 79.3277,
+   "why": "Temple where the newly-wed Venkateswara is said to have stayed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 237,
+   "name": "Kodandarama Temple, Tirupati",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.6832,
+   "lng": 79.3472,
+   "why": "10th-century Chola-era Rama temple in Tirupati town",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 238,
+   "name": "Sri Penusila Narasimha Wildlife Sanctuary",
+   "district": "Tirupati",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 14.0092,
+   "lng": 79.4639,
+   "why": "Large forest reserve across three districts",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 239,
+   "name": "Swami Pushkarini, Tirumala",
+   "district": "Tirupati",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 13.6844,
+   "lng": 79.348,
+   "why": "Sacred tank beside the Tirumala temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 240,
+   "name": "Biodiversity Park, Visakhapatnam",
+   "district": "Visakhapatnam",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 17.729,
+   "lng": 83.3364,
+   "why": "Garden of some 2,000 plant species near Rushikonda road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 241,
+   "name": "Sampath Vinayagar Temple, Visakhapatnam",
+   "district": "Visakhapatnam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.7247,
+   "lng": 83.3127,
+   "why": "Small city temple where new cars are blessed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 242,
+   "name": "Tenneti Park",
+   "district": "Visakhapatnam",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.7479,
+   "lng": 83.3499,
+   "why": "Cliff park above the sea, near a grounded ship",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 243,
+   "name": "Victory at Sea Memorial",
+   "district": "Visakhapatnam",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 17.7187,
+   "lng": 83.3322,
+   "why": "1996 memorial to the navy's 1971 war",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 244,
+   "name": "Visakha Museum",
+   "district": "Visakhapatnam",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.7207,
+   "lng": 83.3338,
+   "why": "Dutch bungalow with maritime relics and a Second World War shell",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 245,
+   "name": "Danavulapadu Jain Temple",
+   "district": "YSR Kadapa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.7915,
+   "lng": 78.4379,
+   "why": "8th-century Rashtrakuta Jain ruins on the Penna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 246,
+   "name": "Venugopalaswamy Temple, Karvetinagaram",
+   "district": "Chittoor",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.35,
+   "lng": 79.41,
+   "why": "Temple of the Karvetinagar kings, with a big stepped tank",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 247,
+   "name": "Gowthami Grandhalayam",
+   "district": "East Godavari",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.0089,
+   "lng": 81.7742,
+   "why": "1898 library with old palm-leaf books",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 248,
+   "name": "Kotasattemma Temple, Nidadavolu",
+   "district": "East Godavari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.971,
+   "lng": 81.773,
+   "why": "Goddess temple and pilgrimage centre at Nidadavolu",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 249,
+   "name": "Old Godavari (Havelock) Bridge",
+   "district": "East Godavari",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 17.0074,
+   "lng": 81.7558,
+   "why": "1900 rail bridge of 56 spans, closed in 1997",
+   "tier": "gem",
+   "months": [
+    10,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 250,
+   "name": "Eluru Buddha Park",
+   "district": "Eluru",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 16.7083,
+   "lng": 81.1125,
+   "why": "74-ft Buddha in the middle of an old tank",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 251,
+   "name": "Jinnah Tower, Guntur",
+   "district": "Guntur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.2935,
+   "lng": 80.4475,
+   "why": "Domed tower on six pillars, on Guntur's main street",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 252,
+   "name": "Mandavya Narayana Swamy Temple, Samalkota",
+   "district": "Kakinada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.0531,
+   "lng": 82.1695,
+   "why": "Vishnu temple with wall paintings near Kumararama",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Diviseema",
+   "district": "Krishna",
+   "category": "Island",
+   "g": "coast",
+   "lat": 15.77,
+   "lng": 80.94,
+   "why": "Krishna delta island of paddy, mangrove and quiet beaches",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 254,
+   "name": "Machilipatnam Lighthouse",
+   "district": "Krishna",
+   "category": "Lighthouse",
+   "g": "coast",
+   "lat": 16.2467,
+   "lng": 81.2336,
+   "why": "Lighthouse at Manginapudi beach",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 255,
+   "name": "Nagarjuna Sagar Tail Pond",
+   "district": "Palnadu",
+   "category": "Dam",
+   "g": "water",
+   "lat": 16.6283,
+   "lng": 79.4892,
+   "why": "Quiet reservoir below Nagarjuna Sagar",
+   "tier": "gem",
+   "months": [
+    7,
+    11
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 256,
+   "name": "Siddalakona",
+   "district": "Sri Potti Sriramulu Nellore",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.2038,
+   "lng": 79.7267,
+   "why": "Forest hill shrine with a stream and fall",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 257,
+   "name": "Madakasira Fort",
+   "district": "Sri Sathya Sai",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 13.944,
+   "lng": 77.2687,
+   "why": "Hill fort of the Palegars over Madakasira",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 258,
+   "name": "Ratnagiri Fort, Rolla",
+   "district": "Sri Sathya Sai",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 13.8105,
+   "lng": 77.1303,
+   "why": "Hill fort by the Karnataka border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 259,
+   "name": "Chengalamma Parameshwari Temple",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.6913,
+   "lng": 80.0129,
+   "why": "Riverside goddess temple whose doors are never shut",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 260,
+   "name": "Eparchaean Unconformity, Tirumala",
+   "district": "Tirupati",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 13.6833,
+   "lng": 79.35,
+   "why": "Rock face where 2,100 and 1,600 million-year-old layers meet",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 261,
+   "name": "Prasanna Venkateswara Temple, Appalayagunta",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.5374,
+   "lng": 79.4776,
+   "why": "Temple in fields near Tirupati, run by the TTD",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 262,
+   "name": "Varahaswamy Temple, Tirumala",
+   "district": "Tirupati",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 13.6849,
+   "lng": 79.3478,
+   "why": "Shrine by the temple tank, visited before Venkateswara",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 263,
+   "name": "Dr. Y. S. Rajasekhara Reddy Central Park",
+   "district": "Visakhapatnam",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.7218,
+   "lng": 83.3057,
+   "why": "22-acre city park with a musical fountain",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 264,
+   "name": "Hawa Mahal, Visakhapatnam",
+   "district": "Visakhapatnam",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.7075,
+   "lng": 83.3118,
+   "why": "1917–1923 sea-front palace of the Jeypore kings",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 265,
+   "name": "ISKCON Temple, Visakhapatnam",
+   "district": "Visakhapatnam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.768,
+   "lng": 83.3667,
+   "why": "Sea-facing Krishna temple at Sagar Nagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 266,
+   "name": "Telugu Samskruthika Niketanam (Telugu Museum)",
+   "district": "Visakhapatnam",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.7518,
+   "lng": 83.3356,
+   "why": "Sound-and-light museum of Telugu history on Kailasagiri",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 267,
+   "name": "VUDA Park",
+   "district": "Visakhapatnam",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.7241,
+   "lng": 83.3393,
+   "why": "Beach-side park with a skating rink",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 268,
+   "name": "Vishaka Sri Sarada Peetham",
+   "district": "Visakhapatnam",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 17.8085,
+   "lng": 83.2014,
+   "why": "Peetham at Chinna Mushidiwada with a Raja Shyamala temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 269,
+   "name": "Bhagwan Mahavir Government Museum",
+   "district": "YSR Kadapa",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 14.4674,
+   "lng": 78.8241,
+   "why": "Museum of stone figures and bronzes from the district",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 270,
+   "name": "Siddayya Gari Matham",
+   "district": "YSR Kadapa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 14.9067,
+   "lng": 78.9274,
+   "why": "Shrine of Siddayya, disciple of Veerabrahmam",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

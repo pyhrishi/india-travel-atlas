@@ -4,7 +4,7 @@
   "slug": "andhra-pradesh",
   "type": "State",
   "status": "done",
-  "count": 214,
+  "count": 270,
   "best": [
    [
     10,
@@ -17,7 +17,7 @@
   "slug": "arunachal-pradesh",
   "type": "State",
   "status": "done",
-  "count": 155,
+  "count": 160,
   "best": [
    [
     10,
@@ -30,7 +30,7 @@
   "slug": "assam",
   "type": "State",
   "status": "done",
-  "count": 167,
+  "count": 203,
   "best": [
    [
     10,
@@ -43,7 +43,7 @@
   "slug": "bihar",
   "type": "State",
   "status": "done",
-  "count": 163,
+  "count": 207,
   "best": [
    [
     10,
@@ -56,7 +56,7 @@
   "slug": "chhattisgarh",
   "type": "State",
   "status": "done",
-  "count": 123,
+  "count": 137,
   "best": [
    [
     10,
@@ -69,7 +69,7 @@
   "slug": "goa",
   "type": "State",
   "status": "done",
-  "count": 124,
+  "count": 148,
   "best": [
    [
     11,
@@ -82,7 +82,7 @@
   "slug": "gujarat",
   "type": "State",
   "status": "done",
-  "count": 180,
+  "count": 323,
   "best": [
    [
     10,
@@ -95,7 +95,7 @@
   "slug": "haryana",
   "type": "State",
   "status": "done",
-  "count": 106,
+  "count": 139,
   "best": [
    [
     10,
@@ -108,7 +108,7 @@
   "slug": "himachal-pradesh",
   "type": "State",
   "status": "done",
-  "count": 251,
+  "count": 283,
   "best": [
    [
     3,
@@ -125,7 +125,7 @@
   "slug": "jharkhand",
   "type": "State",
   "status": "done",
-  "count": 106,
+  "count": 124,
   "best": [
    [
     10,
@@ -138,7 +138,7 @@
   "slug": "karnataka",
   "type": "State",
   "status": "done",
-  "count": 257,
+  "count": 520,
   "best": [
    [
     10,
@@ -151,7 +151,7 @@
   "slug": "kerala",
   "type": "State",
   "status": "done",
-  "count": 183,
+  "count": 480,
   "best": [
    [
     9,
@@ -164,7 +164,7 @@
   "slug": "madhya-pradesh",
   "type": "State",
   "status": "done",
-  "count": 186,
+  "count": 276,
   "best": [
    [
     10,
@@ -177,7 +177,7 @@
   "slug": "maharashtra",
   "type": "State",
   "status": "done",
-  "count": 518,
+  "count": 727,
   "best": [
    [
     10,
@@ -190,7 +190,7 @@
   "slug": "manipur",
   "type": "State",
   "status": "done",
-  "count": 51,
+  "count": 64,
   "best": [
    [
     10,
@@ -203,7 +203,7 @@
   "slug": "meghalaya",
   "type": "State",
   "status": "done",
-  "count": 85,
+  "count": 90,
   "best": [
    [
     10,
@@ -216,7 +216,7 @@
   "slug": "mizoram",
   "type": "State",
   "status": "done",
-  "count": 38,
+  "count": 43,
   "best": [
    [
     10,
@@ -229,7 +229,7 @@
   "slug": "nagaland",
   "type": "State",
   "status": "done",
-  "count": 51,
+  "count": 55,
   "best": [
    [
     10,
@@ -242,7 +242,7 @@
   "slug": "odisha",
   "type": "State",
   "status": "done",
-  "count": 150,
+  "count": 231,
   "best": [
    [
     10,
@@ -255,7 +255,7 @@
   "slug": "punjab",
   "type": "State",
   "status": "done",
-  "count": 98,
+  "count": 136,
   "best": [
    [
     10,
@@ -268,7 +268,7 @@
   "slug": "rajasthan",
   "type": "State",
   "status": "done",
-  "count": 407,
+  "count": 481,
   "best": [
    [
     10,
@@ -281,7 +281,7 @@
   "slug": "sikkim",
   "type": "State",
   "status": "done",
-  "count": 91,
+  "count": 110,
   "best": [
    [
     3,
@@ -298,7 +298,7 @@
   "slug": "tamil-nadu",
   "type": "State",
   "status": "done",
-  "count": 447,
+  "count": 740,
   "best": [
    [
     11,
@@ -311,7 +311,7 @@
   "slug": "telangana",
   "type": "State",
   "status": "done",
-  "count": 111,
+  "count": 206,
   "best": [
    [
     10,
@@ -324,7 +324,7 @@
   "slug": "tripura",
   "type": "State",
   "status": "done",
-  "count": 30,
+  "count": 38,
   "best": [
    [
     10,
@@ -337,7 +337,7 @@
   "slug": "uttar-pradesh",
   "type": "State",
   "status": "done",
-  "count": 312,
+  "count": 400,
   "best": [
    [
     10,
@@ -350,7 +350,7 @@
   "slug": "uttarakhand",
   "type": "State",
   "status": "done",
-  "count": 202,
+  "count": 248,
   "best": [
    [
     3,
@@ -367,7 +367,7 @@
   "slug": "west-bengal",
   "type": "State",
   "status": "done",
-  "count": 178,
+  "count": 357,
   "best": [
    [
     10,
@@ -380,7 +380,7 @@
   "slug": "andaman-and-nicobar-islands",
   "type": "UT",
   "status": "done",
-  "count": 45,
+  "count": 52,
   "best": [
    [
     11,
@@ -393,7 +393,7 @@
   "slug": "chandigarh",
   "type": "UT",
   "status": "done",
-  "count": 13,
+  "count": 18,
   "best": [
    [
     10,
@@ -406,7 +406,7 @@
   "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
   "type": "UT",
   "status": "done",
-  "count": 24,
+  "count": 25,
   "best": [
    [
     10,
@@ -419,7 +419,7 @@
   "slug": "delhi",
   "type": "UT",
   "status": "done",
-  "count": 69,
+  "count": 174,
   "best": [
    [
     10,
@@ -432,7 +432,7 @@
   "slug": "jammu-and-kashmir",
   "type": "UT",
   "status": "done",
-  "count": 118,
+  "count": 184,
   "best": [
    [
     3,
@@ -445,7 +445,7 @@
   "slug": "ladakh",
   "type": "UT",
   "status": "done",
-  "count": 86,
+  "count": 111,
   "best": [
    [
     6,
@@ -471,7 +471,7 @@
   "slug": "puducherry",
   "type": "UT",
   "status": "done",
-  "count": 26,
+  "count": 32,
   "best": [
    [
     11,

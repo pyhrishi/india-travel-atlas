@@ -2426,6 +2426,390 @@
     "veg": false,
     "when": "Lunch"
    }
+  },
+  {
+   "n": 125,
+   "name": "Gokarna Math",
+   "district": "Kushavati",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 14.993,
+   "lng": 74.1073,
+   "why": "Partagali seat of a 15th-century Dvaita math",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 126,
+   "name": "Archaeological Museum, Old Goa",
+   "district": "North Goa",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 15.5025,
+   "lng": 73.9115,
+   "why": "Indian and Portuguese sculpture, with portraits of the governors",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 127,
+   "name": "Chapel of St. Catherine",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5035,
+   "lng": 73.9105,
+   "why": "1510 chapel site marking Albuquerque's entry to the city",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 128,
+   "name": "Church of Our Lady of the Rosary, Goa",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5017,
+   "lng": 73.9049,
+   "why": "1540s Old Goa church, one of the earliest standing",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 129,
+   "name": "Fort Santo Estêvão",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.536,
+   "lng": 73.9543,
+   "why": "17th-century Portuguese fort on a hill of Santo Estêvão island",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 130,
+   "name": "Mahamaya Kalika Temple, Kasarpal",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.649,
+   "lng": 73.935,
+   "why": "Large temple group at Kasarpal in Bicholim",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 131,
+   "name": "Ponda Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.4128,
+   "lng": 73.9892,
+   "why": "Fort retaken by Shivaji in 1675",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 132,
+   "name": "St. Michael's Church, Anjuna",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.59,
+   "lng": 73.764,
+   "why": "1613 church with high windows at Anjuna",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 133,
+   "name": "Ashvek Vintage World",
+   "district": "South Goa",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 15.3211,
+   "lng": 73.9415,
+   "why": "Private collection of old cars at Nuvem",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 134,
+   "name": "Big Foot (Ancestral Goa), Loutolim",
+   "district": "South Goa",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 15.3396,
+   "lng": 73.9875,
+   "why": "Model Goan village of the past and a long laterite carving",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 135,
+   "name": "Three Kings Chapel, Cuelim",
+   "district": "South Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.3604,
+   "lng": 73.9003,
+   "why": "Hilltop chapel of the January Three Kings feast, with wide views",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 136,
+   "name": "Sanvordekar Wada, Sanvordem",
+   "district": "Kushavati",
+   "category": "Haveli",
+   "g": "heritage",
+   "lat": 15.2685,
+   "lng": 74.1082,
+   "why": "Goan joint-family mansion of the Sanvordekars",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 137,
+   "name": "Atal Setu, Panaji",
+   "district": "North Goa",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 15.5027,
+   "lng": 73.8371,
+   "why": "Cable-stayed bridge over the Mandovi at Panaji",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 138,
+   "name": "Calvim Island",
+   "district": "North Goa",
+   "category": "Island",
+   "g": "water",
+   "lat": 15.4968,
+   "lng": 73.8278,
+   "why": "Quiet river island village in Bardez",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 139,
+   "name": "Fort Naroa",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.538,
+   "lng": 73.9224,
+   "why": "Small Portuguese fort ruin at the tip of Divar island",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 140,
+   "name": "Gandaulim Fort",
+   "district": "North Goa",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 15.5138,
+   "lng": 73.9436,
+   "why": "Ruin of a Portuguese gate-fort by the Cumbarjua canal",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 141,
+   "name": "Igreja de Nossa Senhora das Neves",
+   "district": "South Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.3085,
+   "lng": 74.0105,
+   "why": "1560s church of the first Salcete Christians",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 142,
+   "name": "Mandodari Temple, Betki",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.506,
+   "lng": 73.99,
+   "why": "Rare village temple to Mandodari",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 143,
+   "name": "Mermaid Garden",
+   "district": "North Goa",
+   "category": "Park",
+   "g": "culture",
+   "lat": 15.5006,
+   "lng": 73.831,
+   "why": "Small riverside heritage garden at Campal",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 144,
+   "name": "Mhamai Kamat House",
+   "district": "North Goa",
+   "category": "Haveli",
+   "g": "heritage",
+   "lat": 15.5005,
+   "lng": 73.8295,
+   "why": "18th-century merchant house where opium trade was run, in Panaji",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 145,
+   "name": "Our Lady of Grace Church (Chorão Island)",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.5233,
+   "lng": 73.8689,
+   "why": "Island church on Chorão",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 146,
+   "name": "Ponte Conde de Linhares",
+   "district": "North Goa",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 15.5014,
+   "lng": 73.8483,
+   "why": "1634 causeway across salt pans",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 147,
+   "name": "Betal Temple, Amona",
+   "district": "North Goa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.5333,
+   "lng": 73.9833,
+   "why": "Temple of the village god Betal at Amona",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 148,
+   "name": "St Bartholomew's Church, Chorão",
+   "district": "North Goa",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 15.548,
+   "lng": 73.879,
+   "why": "1569 church of Chorão island",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "30 min"
   }
  ],
  "festivals": [

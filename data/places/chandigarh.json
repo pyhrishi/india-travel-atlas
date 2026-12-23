@@ -241,6 +241,86 @@
     ],
     "when": "Evenings"
    }
+  },
+  {
+   "n": 14,
+   "name": "Gandhi Bhawan, Panjab University",
+   "district": "Chandigarh",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.7619,
+   "lng": 76.7714,
+   "why": "Lotus-like hall in a pool, by Pierre Jeanneret",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 15,
+   "name": "Japanese Garden, Chandigarh",
+   "district": "Chandigarh",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 30.7045,
+   "lng": 76.7821,
+   "why": "13-acre garden with a pagoda, waterfalls and zen corner",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 16,
+   "name": "Leisure Valley, Chandigarh",
+   "district": "Chandigarh",
+   "category": "Park",
+   "g": "culture",
+   "lat": 30.7531,
+   "lng": 76.7919,
+   "why": "8 km chain of gardens along a stream",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 17,
+   "name": "Parrot Bird Sanctuary, Chandigarh",
+   "district": "Chandigarh",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 30.725,
+   "lng": 76.7792,
+   "why": "Wood in Sector 21 where parakeets roost",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 18,
+   "name": "Burail Fort",
+   "district": "Chandigarh",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.7075,
+   "lng": 76.7611,
+   "why": "Mughal-era village fort in Sector 45",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
   }
  ],
  "festivals": [

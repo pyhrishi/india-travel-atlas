@@ -3401,6 +3401,2870 @@
     "veg": false,
     "when": "Lunch or dinner"
    }
+  },
+  {
+   "n": 179,
+   "name": "Jor Bangla Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0717,
+   "lng": 87.3268,
+   "why": "1655 twin-hut brick temple covered in terracotta stories",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 180,
+   "name": "Shyam Ray Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0711,
+   "lng": 87.3242,
+   "why": "1643 five-tower terracotta temple, among Bengal's finest",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 181,
+   "name": "Calcutta Jain Temple (Parshwanath Temple)",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5916,
+   "lng": 88.3778,
+   "why": "1867 Jain temple of mirrors, coloured glass and a garden",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 182,
+   "name": "Maidan (Kolkata)",
+   "district": "Kolkata",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.5514,
+   "lng": 88.3472,
+   "why": "Kolkata's great open ground beside the Hooghly",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 183,
+   "name": "Netaji Bhawan",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.5376,
+   "lng": 88.3512,
+   "why": "Subhas Bose's house, from which he escaped in 1941",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 184,
+   "name": "New Market (Hogg Market), Kolkata",
+   "district": "Kolkata",
+   "category": "Market",
+   "g": "culture",
+   "lat": 22.5603,
+   "lng": 88.3531,
+   "why": "1874 red-brick market of about 2,000 stalls",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 185,
+   "name": "Gongoni Danga, Garbeta",
+   "district": "Paschim Medinipur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.8587,
+   "lng": 87.3407,
+   "why": "Red laterite ravine cut by the Shilabati, called Bengal's Grand Canyon",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 186,
+   "name": "Bahulara Siddheswar Temple",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1661,
+   "lng": 87.2352,
+   "why": "11th-century brick temple with a curved tower",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 187,
+   "name": "Jor Mandir Group, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0602,
+   "lng": 87.3219,
+   "why": "Three 1726 laterite temples in a row",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 188,
+   "name": "Lalji Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0734,
+   "lng": 87.3269,
+   "why": "1658 laterite temple in a walled yard",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 189,
+   "name": "Madan Mohan Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0807,
+   "lng": 87.3236,
+   "why": "1694 terracotta temple with rich Krishna panels",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Mrinmoyee Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0727,
+   "lng": 87.326,
+   "why": "997 CE Durga temple, home of Bengal's oldest Durga Puja",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Radha Shyam Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0725,
+   "lng": 87.3264,
+   "why": "1758 single-tower laterite temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 192,
+   "name": "Amkhoi Fossil Park",
+   "district": "Birbhum",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.6231,
+   "lng": 87.5892,
+   "why": "Fossil tree trunks 15–20 million years old in a sal forest",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 193,
+   "name": "Mama Bhagne Pahar, Dubrajpur",
+   "district": "Birbhum",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.7858,
+   "lng": 87.371,
+   "why": "Heap of giant granite boulders, some finely balanced",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 194,
+   "name": "Museum of Santal Culture",
+   "district": "Birbhum",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.703,
+   "lng": 87.648,
+   "why": "Community museum of Santal tools and musical instruments near Santiniketan",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 195,
+   "name": "Nandikeshwari temple",
+   "district": "Birbhum",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.9492,
+   "lng": 87.6819,
+   "why": "Shakti Peeth at Sainthia under a great banyan",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 196,
+   "name": "Kamteswari Temple, Gosanimari",
+   "district": "Cooch Behar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.1414,
+   "lng": 89.3632,
+   "why": "1665 temple by the mound of the lost Kamata capital",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 197,
+   "name": "Rajpat (Gosanimari Mound)",
+   "district": "Cooch Behar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 26.1518,
+   "lng": 89.3502,
+   "why": "Excavated mound of the 15th-century Khen capital",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 198,
+   "name": "Bhutia Busty Monastery",
+   "district": "Darjeeling",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.0502,
+   "lng": 88.2699,
+   "why": "Red Hat monastery below Chowrasta with fine murals",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 199,
+   "name": "Dhirdham Temple, Darjeeling",
+   "district": "Darjeeling",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.0375,
+   "lng": 88.2598,
+   "why": "1939 temple modelled on Pashupatinath in Kathmandu",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 200,
+   "name": "Ging Gompa",
+   "district": "Darjeeling",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.0787,
+   "lng": 88.2862,
+   "why": "Old Sikkimese-style monastery on Darjeeling's north side",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 201,
+   "name": "Gopaldhara Tea Estate",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 26.9234,
+   "lng": 88.1623,
+   "why": "Tea garden rising to 7,000 ft, one of the highest in Darjeeling",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 202,
+   "name": "Lloyd's Botanical Garden, Darjeeling",
+   "district": "Darjeeling",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 27.0446,
+   "lng": 88.2629,
+   "why": "1878 garden of Himalayan plants and orchids",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 203,
+   "name": "Mag-Dhog Yolmowa Monastery",
+   "district": "Darjeeling",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.0244,
+   "lng": 88.2627,
+   "why": "1914 monastery at Aloobari, with grey paper murals",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 204,
+   "name": "Mahakal Temple, Darjeeling",
+   "district": "Darjeeling",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.0477,
+   "lng": 88.2679,
+   "why": "Observatory Hill shrine shared by Hindus and Buddhists",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 205,
+   "name": "Puttabong (Tukvar) Tea Estate",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 27.0666,
+   "lng": 88.2583,
+   "why": "1852 garden, one of Darjeeling's first",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 206,
+   "name": "Rabindra Museum, Mungpoo",
+   "district": "Darjeeling",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 26.9744,
+   "lng": 88.3751,
+   "why": "House where Tagore stayed and wrote, among cinchona gardens",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 207,
+   "name": "Rangli Rangliot Tea Garden",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 27.0275,
+   "lng": 88.3559,
+   "why": "Tea valley near Takdah with an old legend of its name",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 208,
+   "name": "Senchal Wildlife Sanctuary",
+   "district": "Darjeeling",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 26.9938,
+   "lng": 88.2652,
+   "why": "1915 forest reserve above Darjeeling",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 209,
+   "name": "Teesta Valley Tea Garden",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 27.0154,
+   "lng": 88.4037,
+   "why": "1841 garden with a planter's bungalow and valley views",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 210,
+   "name": "Ananta Basudeba Temple, Bansberia",
+   "district": "Hooghly",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.9643,
+   "lng": 88.3998,
+   "why": "1679 terracotta temple beside Hangseshwari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Brindaban Chandra's Math, Guptipara",
+   "district": "Hooghly",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1973,
+   "lng": 88.4407,
+   "why": "Four temples at Guptipara, one richly painted, one all terracotta",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 212,
+   "name": "Dutch Cemetery, Chinsurah",
+   "district": "Hooghly",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.8909,
+   "lng": 88.3921,
+   "why": "Old Dutch graves and obelisks at Chinsurah",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 213,
+   "name": "Itachuna Rajbari",
+   "district": "Hooghly",
+   "category": "Haveli",
+   "g": "heritage",
+   "lat": 23.031,
+   "lng": 88.3086,
+   "why": "1766 zamindar house where guests can stay",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 214,
+   "name": "Zafar Khan Ghazi Mosque, Tribeni",
+   "district": "Hooghly",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.9796,
+   "lng": 88.401,
+   "why": "1298 mosque and tomb built with temple stones at Tribeni",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 215,
+   "name": "Bhot Bagan Math, Ghusuri",
+   "district": "Howrah",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 22.6147,
+   "lng": 88.3577,
+   "why": "1776 Tibetan temple, the first on the Indian plains",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 216,
+   "name": "Sarat Chandra Kuthi, Deulti",
+   "district": "Howrah",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.4751,
+   "lng": 87.907,
+   "why": "Riverside home of the novelist Sarat Chandra, at Samtaber",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 217,
+   "name": "Baikunthapur Forest",
+   "district": "Jalpaiguri",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 26.78,
+   "lng": 88.515,
+   "why": "Elephant forest and tea between Siliguri and the Teesta",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 218,
+   "name": "Jatileswar Temple",
+   "district": "Jalpaiguri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.5431,
+   "lng": 88.9186,
+   "why": "Stone Shiva temple near Maynaguri with carved base",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 219,
+   "name": "Salugara Monastery",
+   "district": "Jalpaiguri",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 26.7666,
+   "lng": 88.4449,
+   "why": "Monastery near Siliguri with a 100-ft stupa",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 220,
+   "name": "Coronation Bridge, Sevoke",
+   "district": "Kalimpong",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 26.9029,
+   "lng": 88.4733,
+   "why": "1941 arch bridge over the Teesta at Sevoke",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Kagyu Thekchen Ling Monastery, Lava",
+   "district": "Kalimpong",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.086,
+   "lng": 88.6638,
+   "why": "1980s monastery at Lava with coloured sand mandalas",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 222,
+   "name": "Tharpa Choling Monastery",
+   "district": "Kalimpong",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.079,
+   "lng": 88.482,
+   "why": "1912 Gelug monastery with a dragon-and-tiger painted hall",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 223,
+   "name": "Balaram Mandir, Baghbazar",
+   "district": "Kolkata",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 22.602,
+   "lng": 88.367,
+   "why": "House of Balaram Bose where Ramakrishna often stayed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Birla Industrial & Technological Museum",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.5344,
+   "lng": 88.3636,
+   "why": "Science museum with a mock coal mine, in a Birla mansion",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 225,
+   "name": "Birla Mandir, Kolkata",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5306,
+   "lng": 88.365,
+   "why": "1996 marble temple in Ballygunge, best seen lit up",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Experimenter Gallery, Kolkata",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.5275,
+   "lng": 88.3703,
+   "why": "Leading gallery for contemporary Indian art",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 227,
+   "name": "Fort William, Kolkata",
+   "district": "Kolkata",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 22.5578,
+   "lng": 88.3381,
+   "why": "1781 star fort, army headquarters; visits need permission",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 228,
+   "name": "Gurusaday Museum, Joka",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.4554,
+   "lng": 88.3034,
+   "why": "Kanthas, patas and folk art gathered by Gurusaday Dutt",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 229,
+   "name": "M.P. Birla Planetarium, Kolkata",
+   "district": "Kolkata",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 22.5455,
+   "lng": 88.3452,
+   "why": "1963 planetarium shaped like a Sanchi stupa",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 230,
+   "name": "Magen David Synagogue",
+   "district": "Kolkata",
+   "category": "Synagogue",
+   "g": "heritage",
+   "lat": 22.5777,
+   "lng": 88.3519,
+   "why": "1884 synagogue with a steeple, stained glass and checkered floor",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 231,
+   "name": "Nakhoda Mosque",
+   "district": "Kolkata",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.5764,
+   "lng": 88.3558,
+   "why": "Kolkata's largest mosque, modelled on Akbar's tomb",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 232,
+   "name": "National Library of India",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5332,
+   "lng": 88.3333,
+   "why": "India's largest library, in the Belvedere estate",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 233,
+   "name": "Rabindra Sarobar",
+   "district": "Kolkata",
+   "category": "Lake",
+   "g": "water",
+   "lat": 22.511,
+   "lng": 88.36,
+   "why": "South Kolkata lake with rowing clubs and winter birds",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 234,
+   "name": "Swami Vivekananda's Ancestral House",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5863,
+   "lng": 88.3674,
+   "why": "Birthplace of Swami Vivekananda, now a museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 235,
+   "name": "Shaheed Minar, Kolkata",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5629,
+   "lng": 88.3492,
+   "why": "48 m column of 1828, once the Ochterlony Monument",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "St. James' Church, Kolkata",
+   "district": "Kolkata",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.555,
+   "lng": 88.3629,
+   "why": "1862 twin-spired church called Jora Girja",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 237,
+   "name": "St. John's Church, Kolkata",
+   "district": "Kolkata",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.5699,
+   "lng": 88.3459,
+   "why": "1787 church with Job Charnock's tomb and Zoffany's Last Supper",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 238,
+   "name": "State Archaeological Museum",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.4994,
+   "lng": 88.318,
+   "why": "Finds from Bengal's digs, with sculpture and old paintings, at Behala",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 239,
+   "name": "Thanthania Kalibari",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5813,
+   "lng": 88.3657,
+   "why": "Kali temple of 1703 tradition, linked to Ramakrishna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 240,
+   "name": "Tipu Sultan Mosque",
+   "district": "Kolkata",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.5653,
+   "lng": 88.3518,
+   "why": "1842 mosque built by Tipu Sultan's youngest son",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 241,
+   "name": "Vidyasagar Setu",
+   "district": "Kolkata",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 22.5571,
+   "lng": 88.3278,
+   "why": "India's longest cable-stayed bridge when built, over the Hooghly",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 242,
+   "name": "Zoological Garden, Alipore",
+   "district": "Kolkata",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 22.5359,
+   "lng": 88.3321,
+   "why": "India's oldest formally stated zoo, opened in 1876",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 243,
+   "name": "Baro Shona Masjid",
+   "district": "Malda",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 24.8829,
+   "lng": 88.128,
+   "why": "Largest building left at Gaur, finished in 1526",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 244,
+   "name": "Dakhil Darwaza, Gaur",
+   "district": "Malda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8804,
+   "lng": 88.1249,
+   "why": "21 m brick gate of Gaur's citadel",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 245,
+   "name": "Eklakhi Mausoleum, Pandua",
+   "district": "Malda",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 25.1388,
+   "lng": 88.1543,
+   "why": "About 1425 brick tomb, the model for Bengal's later mosques",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 246,
+   "name": "Firoz Minar, Gaur",
+   "district": "Malda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8736,
+   "lng": 88.1304,
+   "why": "26 m brick tower of the 1480s, Bengal's answer to Qutub Minar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 247,
+   "name": "Lattan Mosque, Gaur",
+   "district": "Malda",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 24.8829,
+   "lng": 88.128,
+   "why": "1475 mosque once covered in coloured glazed bricks",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 248,
+   "name": "Ramkeli, Gaur",
+   "district": "Malda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8894,
+   "lng": 88.1287,
+   "why": "Where Chaitanya met Rupa and Sanatana; fair each June",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 249,
+   "name": "Bhavaniswar Mandir, Baranagar",
+   "district": "Murshidabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.2528,
+   "lng": 88.2432,
+   "why": "1755 eight-sided temple with a lotus dome, by Rani Bhabani",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 250,
+   "name": "House of Jagat Seth, Murshidabad",
+   "district": "Murshidabad",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.2092,
+   "lng": 88.2622,
+   "why": "Bankers' house museum with a secret tunnel",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 251,
+   "name": "Karnasuvarna Ruins",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.0303,
+   "lng": 88.1908,
+   "why": "Shashanka's 7th-century capital, with monastery remains",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 252,
+   "name": "Kiriteswari Temple",
+   "district": "Murshidabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.2,
+   "lng": 88.2186,
+   "why": "Shakti Peeth and the district's oldest temple site",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 253,
+   "name": "Raktamrittika Mahavihara",
+   "district": "Murshidabad",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.0255,
+   "lng": 88.1862,
+   "why": "Monastery visited by Xuanzang, dug near Karnasuvarna",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 254,
+   "name": "Nrisingha Temple, Nrisinghapally",
+   "district": "Nadia",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.3878,
+   "lng": 88.444,
+   "why": "Old Narasimha temple among fields near Nabadwip",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 255,
+   "name": "Annapurna Temple, Titagarh",
+   "district": "North 24 Parganas",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7492,
+   "lng": 88.3661,
+   "why": "1875 nine-tower twin of Dakshineswar by Rani Rashmoni's daughter",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 256,
+   "name": "Boro Maa Kali Temple, Naihati",
+   "district": "North 24 Parganas",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.8886,
+   "lng": 88.4143,
+   "why": "21-ft Kali of Naihati, now with a year-round temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 257,
+   "name": "Eco Park, New Town",
+   "district": "North 24 Parganas",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.5989,
+   "lng": 88.4669,
+   "why": "190-hectare park with a lake and copies of world wonders",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 258,
+   "name": "Naval Aircraft Museum (Kolkata)",
+   "district": "North 24 Parganas",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.577,
+   "lng": 88.4782,
+   "why": "A naval TU-142 patrol aircraft open to walk through",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 259,
+   "name": "Biswa Bangla Gate, New Town",
+   "district": "North 24 Parganas",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 22.5786,
+   "lng": 88.4717,
+   "why": "Ring-shaped viewing gallery and restaurant 25 m above the road",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 260,
+   "name": "Ghaghar Burhi Temple, Asansol",
+   "district": "Paschim Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.6834,
+   "lng": 87.0067,
+   "why": "Small old Kali shrine near Asansol with a January fair",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 261,
+   "name": "Nehru Museum of Science and Technology",
+   "district": "Paschim Medinipur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.3195,
+   "lng": 87.3155,
+   "why": "Science museum in the old Hijli Detention Camp at IIT Kharagpur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 262,
+   "name": "Parvatinatha Temple, Chandrakona",
+   "district": "Paschim Medinipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7387,
+   "lng": 87.5098,
+   "why": "19th-century seventeen-tower temple with dense terracotta",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 263,
+   "name": "Shantinath Shiva Temple",
+   "district": "Paschim Medinipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7382,
+   "lng": 87.5189,
+   "why": "1828 nine-tower terracotta temple at Chandrakona",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 264,
+   "name": "Attahas Temple, Katwa",
+   "district": "Purba Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.6935,
+   "lng": 88.0223,
+   "why": "Shakti Peeth in a quiet grove on the Ishani river",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 265,
+   "name": "Bahula Temple, Ketugram",
+   "district": "Purba Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.7003,
+   "lng": 88.0417,
+   "why": "Shakti Peeth on the Ajay at Ketugram",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 266,
+   "name": "Kalikapur Rajbari",
+   "district": "Purba Bardhaman",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.582,
+   "lng": 87.5394,
+   "why": "400-year-old mansion of seven courtyards, a film location",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 267,
+   "name": "Pandu Rajar Dhibi",
+   "district": "Purba Bardhaman",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.5719,
+   "lng": 87.6497,
+   "why": "Mound of a farming people from about 1600 BCE by the Ajay",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 268,
+   "name": "Sat Deul, Memari",
+   "district": "Purba Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1536,
+   "lng": 88.0441,
+   "why": "Tall brick temple of the 10th–11th century, once Jain",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 269,
+   "name": "Khirai Valley of Flowers",
+   "district": "Purba Medinipur",
+   "category": "Village",
+   "g": "culture",
+   "lat": 22.3745,
+   "lng": 87.6966,
+   "why": "Fields of winter flowers along the Kansai at Khirai",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 270,
+   "name": "Banda Deul",
+   "district": "Purulia",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.6074,
+   "lng": 86.5587,
+   "why": "11th-century stone tower with a standing hall",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 271,
+   "name": "Murguma Dam",
+   "district": "Purulia",
+   "category": "Dam",
+   "g": "water",
+   "lat": 23.314,
+   "lng": 86.05,
+   "why": "Dam lake below the Ayodhya hills",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 272,
+   "name": "Pakbirra Jain Temples",
+   "district": "Purulia",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1535,
+   "lng": 86.6658,
+   "why": "Jain site with a 7.5-ft Tirthankara and three stone temples",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 273,
+   "name": "Achipur Chinese Temple",
+   "district": "South 24 Parganas",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.4515,
+   "lng": 88.1289,
+   "why": "Riverside temple of India's first Chinese settlers, who came in 1778",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 274,
+   "name": "Chintamoni Kar Bird Sanctuary, Narendrapur",
+   "district": "South 24 Parganas",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 22.4295,
+   "lng": 88.4007,
+   "why": "Old mango grove full of birds, butterflies and orchids",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 275,
+   "name": "Jatar Deul",
+   "district": "South 24 Parganas",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9925,
+   "lng": 88.4875,
+   "why": "Lone brick temple in the Sundarban plain, 11th century",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 276,
+   "name": "Sagar Island",
+   "district": "South 24 Parganas",
+   "category": "Island",
+   "g": "coast",
+   "lat": 21.7269,
+   "lng": 88.1096,
+   "why": "Pilgrim island at the mouth of the Ganga, with a lighthouse and beach",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 277,
+   "name": "Dihar Archaeological Site",
+   "district": "Bankura",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.1194,
+   "lng": 87.3667,
+   "why": "Mound near Bishnupur with finds from about 1000 BCE",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 278,
+   "name": "Durgapur Barrage",
+   "district": "Bankura",
+   "category": "Dam",
+   "g": "water",
+   "lat": 23.4754,
+   "lng": 87.3023,
+   "why": "692 m barrage with a riverside park, at Durgapur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 279,
+   "name": "Ekteswar temple",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.21,
+   "lng": 87.0839,
+   "why": "Laterite Shiva temple on the Dwarakeswar near Bankura",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 280,
+   "name": "Gokulchand Temple, Gokulnagar",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0412,
+   "lng": 87.4617,
+   "why": "1640s laterite five-tower temple, Bankura's largest in stone",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 281,
+   "name": "Kalachand Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0592,
+   "lng": 87.325,
+   "why": "1656 laterite temple by Lalbandh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 282,
+   "name": "Sridhar Temple, Kotulpur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0097,
+   "lng": 87.5885,
+   "why": "1833 five-tower terracotta temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 283,
+   "name": "Madan Gopal Temple",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0765,
+   "lng": 87.3119,
+   "why": "1665 laterite temple, rare in having five towers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 284,
+   "name": "Malleswar Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0799,
+   "lng": 87.3202,
+   "why": "1622 square Shiva temple of the Malla kings",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 285,
+   "name": "Murali Mohan Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.082,
+   "lng": 87.3177,
+   "why": "1665 temple with an open pillared walk",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 286,
+   "name": "Radha Gobind Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0601,
+   "lng": 87.3232,
+   "why": "1729 laterite temple with a small brick chariot",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 287,
+   "name": "Radha Madhab Temple, Bishnupur",
+   "district": "Bankura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.0596,
+   "lng": 87.3245,
+   "why": "1737 laterite temple with an arched porch",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 288,
+   "name": "Lebong Valley",
+   "district": "Darjeeling",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 27.0594,
+   "lng": 88.2786,
+   "why": "Valley below Darjeeling with an old racecourse",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 289,
+   "name": "Longview Tea Garden",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 26.8165,
+   "lng": 88.2607,
+   "why": "Large garden in the foothills below Kurseong",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 290,
+   "name": "Peshok Tea Garden",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 27.0673,
+   "lng": 88.3867,
+   "why": "Tea garden on the road from Darjeeling to the Teesta",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 291,
+   "name": "Rohini Tea Garden",
+   "district": "Darjeeling",
+   "category": "Tea estate",
+   "g": "hills",
+   "lat": 26.8435,
+   "lng": 88.2897,
+   "why": "Tea garden on the way up to Kurseong",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 292,
+   "name": "Senchal Lake",
+   "district": "Darjeeling",
+   "category": "Lake",
+   "g": "water",
+   "lat": 26.9938,
+   "lng": 88.2652,
+   "why": "Darjeeling's drinking-water lakes in forest near Tiger Hill",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 293,
+   "name": "Sacred Heart French Cemetery",
+   "district": "Hooghly",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.8655,
+   "lng": 88.3682,
+   "why": "French-era graves by Chandannagar's Laldighi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 294,
+   "name": "Sayed Jamaluddin Mosque, Saptagram",
+   "district": "Hooghly",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.9603,
+   "lng": 88.3697,
+   "why": "1529 terracotta mosque at the old port of Saptagram",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 295,
+   "name": "Uttarpara Public Library",
+   "district": "Hooghly",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.6616,
+   "lng": 88.3477,
+   "why": "1859 public library in a riverside mansion",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 296,
+   "name": "Howrah Planetarium",
+   "district": "Howrah",
+   "category": "Planetarium",
+   "g": "culture",
+   "lat": 22.5822,
+   "lng": 88.3313,
+   "why": "Indoor sky theatre opened in Howrah in 2022",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 297,
+   "name": "Madangopal Jiu Temple",
+   "district": "Howrah",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.4668,
+   "lng": 87.9057,
+   "why": "1651 terracotta atchala temple at Mellak",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 298,
+   "name": "Jungle Mahal Zoological Park",
+   "district": "Jhargram",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 22.4489,
+   "lng": 87.0203,
+   "why": "Small deer park and zoo in sal forest",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 299,
+   "name": "Bhutan House, Kalimpong",
+   "district": "Kalimpong",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 27.0782,
+   "lng": 88.4884,
+   "why": "Estate where Bhutan's agents and the 13th Dalai Lama stayed",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 300,
+   "name": "Changey Falls",
+   "district": "Kalimpong",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 27.113,
+   "lng": 88.6787,
+   "why": "Tall fall near Kalimpong, seen from a viewpoint",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 301,
+   "name": "Babu Ghat",
+   "district": "Kolkata",
+   "category": "Ghats",
+   "g": "temple",
+   "lat": 22.5663,
+   "lng": 88.3398,
+   "why": "1830 Doric ghat used for Ganga ferries and festivals",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 302,
+   "name": "Basri Shah Mosque",
+   "district": "Kolkata",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.6085,
+   "lng": 88.3697,
+   "why": "Early 19th-century mosque at Cossipore, among the city's oldest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 303,
+   "name": "Beth El Synagogue (Kolkata)",
+   "district": "Kolkata",
+   "category": "Synagogue",
+   "g": "heritage",
+   "lat": 22.5757,
+   "lng": 88.3523,
+   "why": "1856 synagogue with chequered floor and chandeliers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 304,
+   "name": "Boat Museum, Kolkata",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.582,
+   "lng": 88.391,
+   "why": "46 models of Bengal's wooden boats at Kankurgachi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 305,
+   "name": "Dhakeshwari Mata Temple, Kumartuli",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.6,
+   "lng": 88.3614,
+   "why": "Kumartuli shrine with the image brought from Dhaka",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 306,
+   "name": "Gwalior Monument",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5607,
+   "lng": 88.3338,
+   "why": "1847 riverside cenotaph topped with metal from captured guns",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 307,
+   "name": "Holy Rosary Cathedral, Kolkata",
+   "district": "Kolkata",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.5787,
+   "lng": 88.3527,
+   "why": "1799 Portuguese cathedral, also called Murgihata church",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 308,
+   "name": "Jewish cemetery, Kolkata",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5711,
+   "lng": 88.3917,
+   "why": "1812 cemetery of the Baghdadi Jews",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 309,
+   "name": "Lake Kalibari",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5136,
+   "lng": 88.3552,
+   "why": "1949 Kali temple by Rabindra Sarobar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 310,
+   "name": "Lal Dighi, B.B.D. Bagh",
+   "district": "Kolkata",
+   "category": "Lake",
+   "g": "water",
+   "lat": 22.5718,
+   "lng": 88.3493,
+   "why": "Old tank at the centre of B.B.D. Bagh, ringed by colonial offices",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 311,
+   "name": "Lascar War Memorial",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.55,
+   "lng": 88.33,
+   "why": "1924 naval memorial in Bengali style by the river",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 312,
+   "name": "Millennium Park (Kolkata)",
+   "district": "Kolkata",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.5745,
+   "lng": 88.3453,
+   "why": "Riverside gardens and boat jetties on Strand Road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 313,
+   "name": "Mohor Kunja",
+   "district": "Kolkata",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.5449,
+   "lng": 88.3425,
+   "why": "Park with Tagore's songs and plants from his poems",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 314,
+   "name": "Old Mission Church, Kolkata",
+   "district": "Kolkata",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.5717,
+   "lng": 88.3515,
+   "why": "1770 church, Kolkata's oldest Protestant one",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 315,
+   "name": "Outram Ghat",
+   "district": "Kolkata",
+   "category": "Ghats",
+   "g": "temple",
+   "lat": 22.5644,
+   "lng": 88.338,
+   "why": "Riverside ghat with cafés and boat rides",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 316,
+   "name": "Radhakanta Temple, Chetla",
+   "district": "Kolkata",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.5061,
+   "lng": 88.3398,
+   "why": "1796 nine-tower temple at Chetla",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 317,
+   "name": "Raja Subodh Mullick's house",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5633,
+   "lng": 88.3604,
+   "why": "Mansion of the Swadeshi leader where Tagore and Aurobindo met",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 318,
+   "name": "Sabarna Sangrahashala",
+   "district": "Kolkata",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.4803,
+   "lng": 88.3114,
+   "why": "House museum of the Sabarna Roy Choudhury family at Barisha",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 319,
+   "name": "Scottish Cemetery at Calcutta",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5448,
+   "lng": 88.3626,
+   "why": "1820 cemetery being restored by a Scottish trust",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 320,
+   "name": "St. Thomas Church, Kolkata",
+   "district": "Kolkata",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 22.5502,
+   "lng": 88.3522,
+   "why": "1842 church on Middleton Row where Mother Teresa lay in state",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 321,
+   "name": "Tala Tank",
+   "district": "Kolkata",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.61,
+   "lng": 88.3789,
+   "why": "1911 steel water tank, among the world's largest overhead ones",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 322,
+   "name": "Tipu Sultan Masjid Tollygunge",
+   "district": "Kolkata",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.5018,
+   "lng": 88.3454,
+   "why": "1850s mosque at Tollygunge built by Tipu's son",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 323,
+   "name": "Gumti Darwaza",
+   "district": "Malda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.868,
+   "lng": 88.1321,
+   "why": "1512 gate with coloured glazed bricks",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 324,
+   "name": "Lukochuri Darwaza, Gaur",
+   "district": "Malda",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8685,
+   "lng": 88.132,
+   "why": "1655 double-storey Mughal gate",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 325,
+   "name": "Malda Museum",
+   "district": "Malda",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 24.9969,
+   "lng": 88.144,
+   "why": "1937 museum of stone figures from Gaur and Pandua",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 326,
+   "name": "Qadam Rasul Mosque, Gaur",
+   "district": "Malda",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 24.8694,
+   "lng": 88.1316,
+   "why": "1531 building made for a footprint of the Prophet",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 327,
+   "name": "British Cemetery, Cossimbazar",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.1236,
+   "lng": 88.2759,
+   "why": "18th-century graves, among them Warren Hastings's first wife",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 328,
+   "name": "Dutch Cemetery, Cossimbazar",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.1236,
+   "lng": 88.2667,
+   "why": "Old Dutch graves at Kalikapur, the earliest of 1721",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 329,
+   "name": "Farakka Barrage",
+   "district": "Murshidabad",
+   "category": "Dam",
+   "g": "water",
+   "lat": 24.8044,
+   "lng": 87.9331,
+   "why": "1970s barrage that sends Ganga water to Kolkata",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 330,
+   "name": "Fauti Mosque",
+   "district": "Murshidabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 24.186,
+   "lng": 88.2805,
+   "why": "Roofless mosque of Nawab Sarfaraz Khan, never finished",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 331,
+   "name": "Jafarganj Cemetery",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.2008,
+   "lng": 88.2625,
+   "why": "Graves of Mir Jafar and later Nawabs",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 332,
+   "name": "Kherur Mosque",
+   "district": "Murshidabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 24.3493,
+   "lng": 88.0731,
+   "why": "1495 terracotta-panelled mosque at Kherur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 333,
+   "name": "Namak Haram Deorhi",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.2025,
+   "lng": 88.2639,
+   "why": "Gate of Mir Jafar's palace, called the Traitor's Gate",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 334,
+   "name": "Residency Cemetery, Babulbona",
+   "district": "Murshidabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.0968,
+   "lng": 88.2641,
+   "why": "British graves of the 18th–19th centuries",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 335,
+   "name": "St. Mary Armenian Church, Saidabad",
+   "district": "Murshidabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 24.1223,
+   "lng": 88.2577,
+   "why": "1758 Armenian church near Cossimbazar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 336,
+   "name": "Tomb of Azimunissa Begum",
+   "district": "Murshidabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 24.1987,
+   "lng": 88.2647,
+   "why": "Tomb and mosque ruins of a Nawab's daughter",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 337,
+   "name": "Tomb of Mir Madan",
+   "district": "Murshidabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 23.8476,
+   "lng": 88.2301,
+   "why": "Grave of the general who died at Plassey",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 338,
+   "name": "Debalgarh Archaeological Site",
+   "district": "Nadia",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.1584,
+   "lng": 88.6589,
+   "why": "Fort mound under study near Ranaghat",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 339,
+   "name": "Kulia Pat Temple",
+   "district": "Nadia",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.9668,
+   "lng": 88.4793,
+   "why": "Vaishnava temple near Kalyani with a December fair",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 340,
+   "name": "Baranagar Math",
+   "district": "North 24 Parganas",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 22.6319,
+   "lng": 88.3675,
+   "why": "First monastery of the Ramakrishna order",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 341,
+   "name": "Central Park (Banabitan), Salt Lake",
+   "district": "North 24 Parganas",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.587,
+   "lng": 88.4159,
+   "why": "Salt Lake's large lakeside park with a rose garden and butterflies",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 342,
+   "name": "Kripamayee Kali Temple, Baranagar",
+   "district": "North 24 Parganas",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.655,
+   "lng": 88.3578,
+   "why": "1848 Kali temple by the river with nine spires, at Baranagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 343,
+   "name": "Mother's Wax Museum",
+   "district": "North 24 Parganas",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 22.5994,
+   "lng": 88.4721,
+   "why": "Wax figures of Indian leaders, actors and players in New Town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 344,
+   "name": "Nicco Park",
+   "district": "North 24 Parganas",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.5711,
+   "lng": 88.4217,
+   "why": "Salt Lake theme park opened in 1991",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 345,
+   "name": "Sacred Heart Church, Asansol",
+   "district": "Paschim Bardhaman",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.6876,
+   "lng": 86.9712,
+   "why": "1870s church, Asansol's oldest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 346,
+   "name": "Chandrakona Jorbangla Temple",
+   "district": "Paschim Medinipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7282,
+   "lng": 87.5103,
+   "why": "17th-century twin-hut temple in laterite",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 347,
+   "name": "Malleswara Shiva Temple, Chandrakona",
+   "district": "Paschim Medinipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.7225,
+   "lng": 87.5126,
+   "why": "18th-century five-tower temple at Chandrakona",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 348,
+   "name": "Mallick Bari (Midnapore)",
+   "district": "Paschim Medinipur",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 22.225,
+   "lng": 87.195,
+   "why": "Riverside mansion of Midnapore's zamindars",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 349,
+   "name": "Baidyapur Jora Deul",
+   "district": "Purba Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1601,
+   "lng": 88.2471,
+   "why": "1550 joined twin brick temples",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 350,
+   "name": "Bharatpur Stupa",
+   "district": "Paschim Bardhaman",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.4117,
+   "lng": 87.4441,
+   "why": "Stupa base dug by the Damodar in the 1970s",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 351,
+   "name": "Christ Church Bardhaman",
+   "district": "Purba Bardhaman",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 23.2409,
+   "lng": 87.8673,
+   "why": "1816 church on the Grand Trunk Road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 352,
+   "name": "Ramnabagan Wildlife Sanctuary",
+   "district": "Purba Bardhaman",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 23.253,
+   "lng": 87.851,
+   "why": "Tiny deer park and woodland inside Bardhaman town",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 353,
+   "name": "Siddheshwari Kali Mandir",
+   "district": "Purba Bardhaman",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.2263,
+   "lng": 88.359,
+   "why": "1740 temple of Kalna's town goddess",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 354,
+   "name": "Raghunatha Temple, Alangiri",
+   "district": "Purba Medinipur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.8466,
+   "lng": 87.4693,
+   "why": "1810 terracotta temple near Egra",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 355,
+   "name": "Telkupi",
+   "district": "Purulia",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.6664,
+   "lng": 86.6066,
+   "why": "Drowned temple town whose spires show when the Panchet water is low",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 356,
+   "name": "Ghoramara Island",
+   "district": "South 24 Parganas",
+   "category": "Island",
+   "g": "coast",
+   "lat": 21.914,
+   "lng": 88.129,
+   "why": "Shrinking Sundarban island, much of it lost to the sea",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 357,
+   "name": "Marichjhapi Island",
+   "district": "South 24 Parganas",
+   "category": "Island",
+   "g": "coast",
+   "lat": 22.107,
+   "lng": 88.951,
+   "why": "Sundarban island of the 1979 refugee eviction; seen by boat",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

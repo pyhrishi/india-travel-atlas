@@ -9494,6 +9494,3350 @@
     5
    ],
    "time": "Half day"
+  },
+  {
+   "n": 519,
+   "name": "Kailasa Temple, Ellora",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0239,
+   "lng": 75.1792,
+   "why": "Whole temple cut down from one rock in the 8th century",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 520,
+   "name": "Tulja Bhavani Temple",
+   "district": "Dharashiv",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.0114,
+   "lng": 76.1256,
+   "why": "Goddess of Shivaji's family and a Shakti Peeth",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 521,
+   "name": "National Museum of Indian Cinema",
+   "district": "Mumbai City",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.9703,
+   "lng": 72.8088,
+   "why": "History of Indian films in Gulshan Mahal and a new block",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 522,
+   "name": "Gargoti Museum",
+   "district": "Nashik",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 19.8718,
+   "lng": 73.9723,
+   "why": "Private collection of Indian zeolites and crystals",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 523,
+   "name": "Mangi-Tungi",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8422,
+   "lng": 74.0844,
+   "why": "Twin-peaked Jain hill with caves of Tirthankara images, 3,500 steps",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 524,
+   "name": "Bahadur Fort",
+   "district": "Ahilyanagar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.508,
+   "lng": 74.7041,
+   "why": "Bhima-side fort at Pedgaon, tied to Sambhaji's capture",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 525,
+   "name": "Cavalry Tank Museum, Ahmednagar",
+   "district": "Ahilyanagar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 19.0719,
+   "lng": 74.7492,
+   "why": "Asia's only tank museum of its kind, with 50-odd armoured vehicles",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 526,
+   "name": "Tomb of Salabat Khan II (Chand Bibi Mahal)",
+   "district": "Ahilyanagar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 19.094,
+   "lng": 74.84,
+   "why": "Three-storey octagonal tomb on a hill, wrongly called Chand Bibi Mahal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 527,
+   "name": "Gugamal National Park",
+   "district": "Amravati",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 21.4056,
+   "lng": 77.1486,
+   "why": "Core of the Melghat Tiger Reserve",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 528,
+   "name": "Vijasan Caves, Bhadravati",
+   "district": "Chandrapur",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 20.0972,
+   "lng": 79.0979,
+   "why": "2nd-century caves at Bhadravati with seated Buddhas",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 529,
+   "name": "Bhadra Maruti Temple",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0096,
+   "lng": 75.1965,
+   "why": "Sleeping Hanuman temple at Khuldabad",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 530,
+   "name": "Chand Minar",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.9444,
+   "lng": 75.2174,
+   "why": "1445 victory tower beside Daulatabad Fort",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 531,
+   "name": "Dnyaneshwar Udyan, Paithan",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 19.4867,
+   "lng": 75.382,
+   "why": "Large garden below Jayakwadi dam; check if open",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 532,
+   "name": "Qila-e-Ark, Aurangabad",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.8888,
+   "lng": 75.3434,
+   "why": "Aurangzeb's 1650s citadel, partly in ruins",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 533,
+   "name": "Shuli Bhanjan",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 19.9776,
+   "lng": 75.1521,
+   "why": "Hill where Eknath prayed, near Khuldabad",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 534,
+   "name": "Siddheshwar Temple, Toka",
+   "district": "Ahilyanagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.6223,
+   "lng": 75.0141,
+   "why": "Carved temple where the Pravara meets the Godavari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 535,
+   "name": "Tomb of Aurangzeb",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 20.0051,
+   "lng": 75.1914,
+   "why": "Plain open-air grave of the emperor at Khuldabad",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 536,
+   "name": "Tomb of Malik Ambar",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 20.0142,
+   "lng": 75.1845,
+   "why": "Domed tomb of the African-born ruler Malik Ambar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 537,
+   "name": "Trivikrama Temple",
+   "district": "Dharashiv",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.3194,
+   "lng": 76.1417,
+   "why": "Early brick temple that began as a Buddhist hall, at Ter",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 538,
+   "name": "Navegaon National Park",
+   "district": "Gondia",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 20.9333,
+   "lng": 80.1667,
+   "why": "Forest and lake with over 200 bird species",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 539,
+   "name": "Gandhi Teerth, Jalgaon",
+   "district": "Jalgaon",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 20.9445,
+   "lng": 75.5532,
+   "why": "Large museum on Gandhi's life at Jain Hills",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 540,
+   "name": "Mudhai Devi Temple, Waghali",
+   "district": "Jalgaon",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.5024,
+   "lng": 75.0947,
+   "why": "12th-century Yadava temple at Waghali",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 541,
+   "name": "Pohale Caves",
+   "district": "Kolhapur",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 16.7909,
+   "lng": 74.1912,
+   "why": "Buddhist caves with a pillared hall and stupa near Jyotiba",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 542,
+   "name": "Cathedral of the Holy Name, Mumbai",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.9234,
+   "lng": 72.8307,
+   "why": "1905 Gothic cathedral with frescoes in Colaba",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 543,
+   "name": "F. D. Alpaiwalla Museum",
+   "district": "Mumbai City",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.95,
+   "lng": 72.795,
+   "why": "Parsi heritage and archaeology museum at Khareghat Colony",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 544,
+   "name": "Gloria Church",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.975,
+   "lng": 72.8342,
+   "why": "1913 Gothic church seen in many Hindi films",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 545,
+   "name": "August Kranti Maidan (Gowalia Tank)",
+   "district": "Mumbai City",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.9625,
+   "lng": 72.8097,
+   "why": "Ground where Gandhi called on Britain to quit India in 1942",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 546,
+   "name": "Jama Mosque, Mumbai",
+   "district": "Mumbai City",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 18.9491,
+   "lng": 72.8322,
+   "why": "1802 mosque built over a spring-fed tank",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 547,
+   "name": "Joseph Baptista Gardens, Mazagaon",
+   "district": "Mumbai City",
+   "category": "Park",
+   "g": "culture",
+   "lat": 18.9656,
+   "lng": 72.8427,
+   "why": "Hill garden over the docks, on the site of Mazagon Fort",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 548,
+   "name": "Lalbaugcha Raja",
+   "district": "Mumbai City",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 18.9906,
+   "lng": 72.8367,
+   "why": "Mumbai's most visited Ganesha during the ten-day festival",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 549,
+   "name": "Magen David Synagogue, Byculla",
+   "district": "Mumbai City",
+   "category": "Synagogue",
+   "g": "heritage",
+   "lat": 18.967,
+   "lng": 72.8321,
+   "why": "1864 blue classical synagogue built by David Sassoon",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 550,
+   "name": "Moghal Masjid, Mumbai",
+   "district": "Mumbai City",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 18.9595,
+   "lng": 72.8334,
+   "why": "1860 Iranian mosque covered in blue tiles",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 551,
+   "name": "Nariman House (Mumbai Chabad House)",
+   "district": "Mumbai City",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 18.9165,
+   "lng": 72.8277,
+   "why": "Jewish centre and memorial to those killed in 2008",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 552,
+   "name": "National Gallery of Modern Art, Mumbai",
+   "district": "Mumbai City",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.9258,
+   "lng": 72.8313,
+   "why": "Modern Indian art in the old Cowasji Jehangir Hall",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 553,
+   "name": "RBI Monetary Museum",
+   "district": "Mumbai City",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.9341,
+   "lng": 72.8366,
+   "why": "Coins and notes from 6th century BCE to today",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 554,
+   "name": "Rajgruha, Dadar",
+   "district": "Mumbai City",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 19.0214,
+   "lng": 72.8476,
+   "why": "B. R. Ambedkar's home, built to hold his library",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 555,
+   "name": "Raudat Tahera",
+   "district": "Mumbai City",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 18.9589,
+   "lng": 72.8312,
+   "why": "White marble tomb with the whole Quran in gold and gems inside",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 556,
+   "name": "St. Michael's Church, Mumbai",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.0425,
+   "lng": 72.8405,
+   "why": "Mahim church packed for Wednesday novenas",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 557,
+   "name": "Nita Mukesh Ambani Cultural Centre",
+   "district": "Mumbai Suburban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.0651,
+   "lng": 72.8666,
+   "why": "Theatres and art gallery opened in 2023 at BKC",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 558,
+   "name": "Immaculate Conception Church, Borivali",
+   "district": "Mumbai Suburban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.2444,
+   "lng": 72.8531,
+   "why": "1547 hilltop church at Mount Poinsur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 559,
+   "name": "St. Andrew's Church, Mumbai",
+   "district": "Mumbai Suburban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.055,
+   "lng": 72.8244,
+   "why": "1575 Bandra church with an old stone cross",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 560,
+   "name": "Nagpur Central Museum (Ajab Bangla)",
+   "district": "Nagpur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 21.151,
+   "lng": 79.0782,
+   "why": "1863 museum with Gond art, Chinnaraja's inscriptions and fossils",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 561,
+   "name": "Ankai Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.1872,
+   "lng": 74.4476,
+   "why": "Strong hill fort with Jain caves below, near Manmad",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 562,
+   "name": "Ankai Jain Caves",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.1875,
+   "lng": 74.4536,
+   "why": "Medieval Jain caves with a dancer on the ceiling",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 563,
+   "name": "Coin Museum (IIRNS), Anjaneri",
+   "district": "Nashik",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 19.9577,
+   "lng": 73.6109,
+   "why": "Asia's leading coin research museum, at Anjaneri",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 564,
+   "name": "Dhodap Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.3856,
+   "lng": 74.0309,
+   "why": "Fort with a sharp rock wall like a shark's fin",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 565,
+   "name": "Gajpanth",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.0661,
+   "lng": 73.793,
+   "why": "Jain hill shrine with rock-cut images near Nashik",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 566,
+   "name": "Galna Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.7733,
+   "lng": 74.5333,
+   "why": "Well-kept hill fort with Persian inscriptions and tombs",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 567,
+   "name": "Hargad Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.7549,
+   "lng": 74.0394,
+   "why": "Baglan fort with a huge cannon on top",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 568,
+   "name": "Mankeshwar Temple, Zodge",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.6576,
+   "lng": 74.6737,
+   "why": "Carved Yadava-style temple by the Agra highway",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 569,
+   "name": "Mukti Bhoomi, Yeola",
+   "district": "Nashik",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 20.0505,
+   "lng": 74.4892,
+   "why": "Where Ambedkar declared in 1935 he would leave Hinduism",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 570,
+   "name": "Nhavigad (Nhavi Ratangad)",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.8331,
+   "lng": 74.0449,
+   "why": "High cone fort with a Khandoba shrine and a steep top",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 571,
+   "name": "Statue of Ahimsa",
+   "district": "Nashik",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.8424,
+   "lng": 74.0846,
+   "why": "108-ft Rishabhanatha, the world's tallest Jain statue",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 572,
+   "name": "Bahrot Caves",
+   "district": "Palghar",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 20.0688,
+   "lng": 72.8232,
+   "why": "Hill caves where Parsis hid their sacred fire in the 1390s",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 573,
+   "name": "Chandika Devi Temple, Juchandra",
+   "district": "Palghar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.3603,
+   "lng": 72.8817,
+   "why": "Hill cave temple with Chandika and Mahishasura",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 574,
+   "name": "Dabhosa Waterfalls",
+   "district": "Palghar",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 20.0039,
+   "lng": 73.2068,
+   "why": "300 ft fall near Jawhar, used for kayaking and rappelling",
+   "tier": "top",
+   "months": [
+    7,
+    9
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 575,
+   "name": "Mahalakshmi Temple, Dahanu",
+   "district": "Palghar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.9407,
+   "lng": 72.9345,
+   "why": "Goddess of the Warlis, with a 15-day fair after Hanuman Jayanti",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 576,
+   "name": "Balaji Temple, Ketkawale",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.2566,
+   "lng": 73.9326,
+   "why": "Close copy of Tirumala's temple, run with the same rites",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 577,
+   "name": "Bhor Ghat",
+   "district": "Pune",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 18.7667,
+   "lng": 73.3667,
+   "why": "Old rail and road pass between the Konkan and Pune",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 578,
+   "name": "Bhushi Dam, Lonavala",
+   "district": "Pune",
+   "category": "Dam",
+   "g": "water",
+   "lat": 18.7227,
+   "lng": 73.3965,
+   "why": "Small dam with steps that overflow in the monsoon",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 579,
+   "name": "Blades of Glory Cricket Museum",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.4859,
+   "lng": 73.8435,
+   "why": "Bats, shirts and gloves of cricket's best players",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 580,
+   "name": "Chakan Fort (Sangram Durg)",
+   "district": "Pune",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.7567,
+   "lng": 73.8598,
+   "why": "Ground fort held for weeks by Firangoji Narsala in 1660",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 581,
+   "name": "Chaturshringi Temple",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.539,
+   "lng": 73.8282,
+   "why": "Hill-slope goddess temple on Senapati Bapat Road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 582,
+   "name": "Chhatrapati Shivaji Maharaj Museum of Indian History",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.6161,
+   "lng": 73.9419,
+   "why": "Exhibits on Shivaji, Ahilyabai and other Indian figures",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 583,
+   "name": "Fort Jadhavgadh",
+   "district": "Pune",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.395,
+   "lng": 74.003,
+   "why": "18th-century fort of the Jadhavs, now a hotel with a small museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 584,
+   "name": "Habsi Gumbaz",
+   "district": "Pune",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 19.1961,
+   "lng": 73.8985,
+   "why": "Large Mughal-age stone tomb near Junnar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 585,
+   "name": "ISKCON Temple, Pune",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.4478,
+   "lng": 73.8807,
+   "why": "Large Krishna temple at Katraj–Kondhwa",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 586,
+   "name": "Jivdhan Fort",
+   "district": "Pune",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.2774,
+   "lng": 73.6867,
+   "why": "Fort beside Naneghat with a needle rock",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 587,
+   "name": "Kirkee War Cemetery",
+   "district": "Pune",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 18.5519,
+   "lng": 73.8567,
+   "why": "Commonwealth graves of both World Wars at Khadki",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 588,
+   "name": "Kukdeshwar Temple",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.2405,
+   "lng": 73.7218,
+   "why": "Old carved Shiva temple by the Kukadi river",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 589,
+   "name": "Manmodi Caves",
+   "district": "Pune",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 19.1859,
+   "lng": 73.8843,
+   "why": "Three groups of Buddhist caves on a hill by Junnar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 590,
+   "name": "National War Memorial Southern Command",
+   "district": "Pune",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 18.522,
+   "lng": 73.891,
+   "why": "War memorial with a MiG-23 and INS Trishul model",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 591,
+   "name": "Ohel David Synagogue",
+   "district": "Pune",
+   "category": "Synagogue",
+   "g": "heritage",
+   "lat": 18.5193,
+   "lng": 73.8747,
+   "why": "1867 red-brick synagogue with a 90-ft tower",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 592,
+   "name": "Pune Tribal Museum",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.5298,
+   "lng": 73.886,
+   "why": "Masks, Warli painting and tribal tools of Maharashtra",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 593,
+   "name": "Pune-Okayama Friendship Garden",
+   "district": "Pune",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 18.4913,
+   "lng": 73.8368,
+   "why": "Japanese garden modelled on Okayama's Korakuen",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 594,
+   "name": "R. K. Laxman Museum",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.5734,
+   "lng": 73.7707,
+   "why": "Cartoons and memorabilia of the Common Man's creator",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 595,
+   "name": "Shrimant Bhausaheb Rangari Ganapati Temple",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.5175,
+   "lng": 73.8555,
+   "why": "Pune's first public Ganesha, from 1892, slaying a demon",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 596,
+   "name": "Tulja Caves, Junnar",
+   "district": "Pune",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 19.2083,
+   "lng": 73.8356,
+   "why": "Rare circular chaitya with twelve pillars, about 50 BCE",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 597,
+   "name": "Vetal Tekdi, Pune",
+   "district": "Pune",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 18.5253,
+   "lng": 73.8153,
+   "why": "Highest point in the city, for walks and birds",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 598,
+   "name": "Zapurza Museum, Kudje",
+   "district": "Pune",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 18.4171,
+   "lng": 73.7372,
+   "why": "Arts museum of eight galleries by Khadakwasla lake",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 599,
+   "name": "Ambenali Ghat",
+   "district": "Raigad",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 17.93,
+   "lng": 73.55,
+   "why": "Winding ghat between Mahabaleshwar and Poladpur",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 600,
+   "name": "Central Park, Kharghar",
+   "district": "Raigad",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.0573,
+   "lng": 73.0674,
+   "why": "119-hectare park by Kharghar's hills",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 601,
+   "name": "Chaul Ruins",
+   "district": "Raigad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.5461,
+   "lng": 72.9272,
+   "why": "Old port with Portuguese ruins, tombs and Buddhist caves",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 602,
+   "name": "Ghosalegad Fort",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.3641,
+   "lng": 73.0912,
+   "why": "Fort with a narrow ridge like a sword",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 603,
+   "name": "Imagicaa, Khopoli",
+   "district": "Raigad",
+   "category": "Park",
+   "g": "culture",
+   "lat": 18.768,
+   "lng": 73.279,
+   "why": "Big theme, water and snow parks near Khopoli",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 604,
+   "name": "Khokari Tombs, Murud",
+   "district": "Raigad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 18.3016,
+   "lng": 72.9809,
+   "why": "Three stone tombs of the Siddis of Janjira",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 605,
+   "name": "Malanggad",
+   "district": "Thane",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.1101,
+   "lng": 73.1782,
+   "why": "Rock-spire fort with a Nath and Sufi shrine on its slope",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 606,
+   "name": "Padmadurg (Kasa Fort)",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.3221,
+   "lng": 72.9328,
+   "why": "Shivaji's sea fort built against Janjira",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 607,
+   "name": "Saguna Baug, Neral",
+   "district": "Raigad",
+   "category": "Culture",
+   "g": "culture",
+   "lat": 19.0417,
+   "lng": 73.3244,
+   "why": "Farm stay with rice planting, fishing and river walks",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 608,
+   "name": "Surgad",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.4534,
+   "lng": 73.2262,
+   "why": "Fort with cannon and carved bastions near Roha",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 609,
+   "name": "Thanale (Nadsur) Caves",
+   "district": "Raigad",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 18.5692,
+   "lng": 73.3191,
+   "why": "23 early caves with stupas and faint painting",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 610,
+   "name": "Underi Fort",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.7055,
+   "lng": 72.8413,
+   "why": "Island fort beside Khanderi off Thal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 611,
+   "name": "Amba Ghat",
+   "district": "Ratnagiri",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 17.0007,
+   "lng": 73.7772,
+   "why": "Rain-soaked ghat between Ratnagiri and Kolhapur",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 612,
+   "name": "Mahipatgad",
+   "district": "Ratnagiri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.8389,
+   "lng": 73.4987,
+   "why": "Wide forest-topped fort near Khed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 613,
+   "name": "Patit Pavan Mandir",
+   "district": "Ratnagiri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.9974,
+   "lng": 73.2941,
+   "why": "1931 temple opened to all castes at Savarkar's urging",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 614,
+   "name": "Rasalgad",
+   "district": "Ratnagiri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.7647,
+   "lng": 73.5116,
+   "why": "Fort with an intact line of cannon above Khed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 615,
+   "name": "Shree Dev Vyadeshwar",
+   "district": "Ratnagiri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.47,
+   "lng": 73.2,
+   "why": "Family temple of many Konkanasths, at Guhagar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 616,
+   "name": "Dargah of Meerasaheb, Miraj",
+   "district": "Sangli",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 16.836,
+   "lng": 74.6355,
+   "why": "Tomb where Ustad Abdul Karim Khan is honoured with music each year",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 617,
+   "name": "Baramotichi Vihir, Limb",
+   "district": "Satara",
+   "category": "Stepwell",
+   "g": "heritage",
+   "lat": 17.7726,
+   "lng": 74.0076,
+   "why": "Octagonal stepwell with a small palace built in",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 618,
+   "name": "Bhushangad",
+   "district": "Satara",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.4648,
+   "lng": 74.4063,
+   "why": "Oval hill fort alone in a plain",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 619,
+   "name": "Siddhanath Temple, Mhaswad",
+   "district": "Satara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.6311,
+   "lng": 74.7875,
+   "why": "Old temple with a big chariot fair",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 620,
+   "name": "Bhambavli Vajrai Waterfall",
+   "district": "Satara",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 17.709,
+   "lng": 73.815,
+   "why": "Tall three-step monsoon fall near Kaas",
+   "tier": "top",
+   "months": [
+    7,
+    9
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 621,
+   "name": "Vardhangad Fort",
+   "district": "Satara",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.682,
+   "lng": 74.1834,
+   "why": "1673–74 fort of Shivaji on the Satara–Pandharpur road",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 622,
+   "name": "Yamai Temple, Aundh",
+   "district": "Satara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.542,
+   "lng": 74.3316,
+   "why": "Hill temple of the Aundh rulers, beside a painting museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 623,
+   "name": "Ganapati Temple, Redi",
+   "district": "Sindhudurg",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 15.7431,
+   "lng": 73.6574,
+   "why": "Two-armed stone Ganesha dug up in an iron mine in 1976",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 624,
+   "name": "Rameshwar Temple, Devgad",
+   "district": "Sindhudurg",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.0744,
+   "lng": 73.6686,
+   "why": "Shiva temple in a pit-like courtyard, with folk paintings",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 625,
+   "name": "Laxmi Narsimha Temple, Nira Narsingpur",
+   "district": "Pune",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.971,
+   "lng": 75.1321,
+   "why": "Narasimha temple on a spit between the Bhima and Nira",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 626,
+   "name": "Ghodbunder Fort",
+   "district": "Thane",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.2962,
+   "lng": 72.8883,
+   "why": "Portuguese and Maratha fort above the Ulhas river",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 627,
+   "name": "Masunda Lake (Talao Pali), Thane",
+   "district": "Thane",
+   "category": "Lake",
+   "g": "water",
+   "lat": 19.193,
+   "lng": 72.974,
+   "why": "Lake in the middle of Thane with boats and snack stalls",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 628,
+   "name": "Atal Setu (Mumbai Trans Harbour Link)",
+   "district": "Thane",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 18.9918,
+   "lng": 72.9576,
+   "why": "India's longest sea bridge, opened in 2024; crossed by car",
+   "tier": "top",
+   "months": [
+    7,
+    2
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 629,
+   "name": "Mumbra Devi Temple",
+   "district": "Thane",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1934,
+   "lng": 73.0188,
+   "why": "Hill temple over Mumbra with nine goddess images, about 780 steps",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 630,
+   "name": "NaMo Grand Central Park, Thane",
+   "district": "Thane",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.2289,
+   "lng": 72.9903,
+   "why": "20-acre park on Kolshet Road with a tree-house and skating",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 631,
+   "name": "Bor Wildlife Sanctuary",
+   "district": "Wardha",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 20.9775,
+   "lng": 78.6758,
+   "why": "Small tiger reserve near Wardha and Nagpur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 632,
+   "name": "Banjara Virasat Museum",
+   "district": "Washim",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 20.1187,
+   "lng": 77.6277,
+   "why": "Banjara life, dress and history in a drum-shaped building",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 633,
+   "name": "Poharadevi Jagdamba Temple",
+   "district": "Washim",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.1078,
+   "lng": 77.6301,
+   "why": "Main shrine of the Banjara people, with Sevalal Maharaj's tomb",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 634,
+   "name": "Daimabad Archaeological Site",
+   "district": "Ahilyanagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.5103,
+   "lng": 74.7008,
+   "why": "Mound where a hoard of late Harappan bronzes was found",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 635,
+   "name": "Damri Masjid",
+   "district": "Ahilyanagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 19.1038,
+   "lng": 74.7603,
+   "why": "Tiny 1568 mosque of lace-like stone carving",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 636,
+   "name": "Farah Bagh",
+   "district": "Ahilyanagar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 19.0683,
+   "lng": 74.752,
+   "why": "16th-century Nizam Shahi garden palace, now ruined",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 637,
+   "name": "Upper Wardha Dam",
+   "district": "Amravati",
+   "category": "Dam",
+   "g": "water",
+   "lat": 21.2764,
+   "lng": 78.0572,
+   "why": "Large reservoir near Morshi with winter birds and boats",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 638,
+   "name": "Anand Sagar, Shegaon",
+   "district": "Buldhana",
+   "category": "Park",
+   "g": "culture",
+   "lat": 20.7756,
+   "lng": 76.6937,
+   "why": "Garden complex of the Gajanan Maharaj trust; check if open",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 639,
+   "name": "Hirapur Dolmens",
+   "district": "Chandrapur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.6236,
+   "lng": 79.5297,
+   "why": "Group of laterite dolmens near Hirapur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 640,
+   "name": "Bani Begum Garden",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 20.0058,
+   "lng": 75.186,
+   "why": "Quiet Mughal garden tomb at Khuldabad",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 641,
+   "name": "Bhadkal Gate",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.8887,
+   "lng": 75.3217,
+   "why": "1612 gate of Malik Ambar, the city's largest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 642,
+   "name": "Jama Mosque, Aurangabad",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 19.8919,
+   "lng": 75.326,
+   "why": "1612 mosque of fifty pillars begun by Malik Ambar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 643,
+   "name": "Naukhanda palace",
+   "district": "Chhatrapati Sambhajinagar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 19.8881,
+   "lng": 75.3166,
+   "why": "1616 palace of Malik Ambar, now a college site",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 644,
+   "name": "Vairagad Fort",
+   "district": "Gadchiroli",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.4324,
+   "lng": 80.0917,
+   "why": "Small Gond fort in forested Gadchiroli",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 645,
+   "name": "Mehrun Lake",
+   "district": "Jalgaon",
+   "category": "Lake",
+   "g": "water",
+   "lat": 20.98,
+   "lng": 75.565,
+   "why": "Jalgaon's lake for evening walks and winter birds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 646,
+   "name": "Kali Masjid, Jalna",
+   "district": "Jalna",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 19.8403,
+   "lng": 75.8764,
+   "why": "16th-century black stone mosque",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 647,
+   "name": "All Saints' Church, Malabar Hill",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.9558,
+   "lng": 72.8031,
+   "why": "1882 hill church on Malabar Hill",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 648,
+   "name": "Azad Maidan",
+   "district": "Mumbai City",
+   "category": "Park",
+   "g": "culture",
+   "lat": 18.9403,
+   "lng": 72.8317,
+   "why": "Open ground of cricket and protest rallies",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 649,
+   "name": "Ballard Bunder Gatehouse",
+   "district": "Mumbai City",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.9337,
+   "lng": 72.8404,
+   "why": "1920 gatehouse with a small port heritage museum",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 650,
+   "name": "Bombay Castle",
+   "district": "Mumbai City",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.9319,
+   "lng": 72.8378,
+   "why": "Old seat of British power, inside a naval base",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 651,
+   "name": "Church of Our Lady of Dolours, Wadala",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.0189,
+   "lng": 72.8537,
+   "why": "1853 parish church at Wadala",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 652,
+   "name": "St Andrew's Kirk, Kala Ghoda",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.927,
+   "lng": 72.8311,
+   "why": "1819 Scots kirk at Kala Ghoda",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 653,
+   "name": "Colaba Woods",
+   "district": "Mumbai City",
+   "category": "Park",
+   "g": "culture",
+   "lat": 18.9129,
+   "lng": 72.8192,
+   "why": "Green corner garden by Cuffe Parade",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 654,
+   "name": "Gate of Mercy Synagogue",
+   "district": "Mumbai City",
+   "category": "Synagogue",
+   "g": "heritage",
+   "lat": 18.9523,
+   "lng": 72.8364,
+   "why": "1796 synagogue, Mumbai's oldest, near Masjid Bunder",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 655,
+   "name": "Khada Parsi",
+   "district": "Mumbai City",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.9716,
+   "lng": 72.8324,
+   "why": "1860s bronze Parsi on a tall iron column at Byculla",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 656,
+   "name": "Maheshwari Udyan, Mumbai",
+   "district": "Mumbai City",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.0267,
+   "lng": 72.8553,
+   "why": "Garden circle of Matunga's café quarter",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 657,
+   "name": "Maratha Mandir",
+   "district": "Mumbai City",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.9712,
+   "lng": 72.8221,
+   "why": "Cinema that ran one Hindi film for over 20 years",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 658,
+   "name": "Portuguese Church, Mumbai",
+   "district": "Mumbai City",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.0183,
+   "lng": 72.8364,
+   "why": "1596 parish at Dadar, rebuilt by Charles Correa in the 1970s",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 659,
+   "name": "Prabhadevi Temple",
+   "district": "Mumbai City",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.0145,
+   "lng": 72.8275,
+   "why": "1715 Prabhadevi temple with a 12th-century image",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 660,
+   "name": "Prong's Lighthouse",
+   "district": "Mumbai City",
+   "category": "Lighthouse",
+   "g": "coast",
+   "lat": 18.8792,
+   "lng": 72.7998,
+   "why": "1875 offshore lighthouse, reached on foot at low tide",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 661,
+   "name": "Saifee Masjid",
+   "district": "Mumbai City",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 18.9586,
+   "lng": 72.8303,
+   "why": "1926 white mosque of the Bohras",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 662,
+   "name": "Sewri Christian Cemetery",
+   "district": "Mumbai City",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.001,
+   "lng": 72.851,
+   "why": "1865 cemetery with sculpted graves",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 663,
+   "name": "Shri Swaminarayan Mandir, Mumbai",
+   "district": "Mumbai City",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.954,
+   "lng": 72.8302,
+   "why": "1903 temple at Bhuleshwar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 664,
+   "name": "Sion Hillock Fort",
+   "district": "Mumbai City",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.0467,
+   "lng": 72.8677,
+   "why": "Hill fort of 1669–1677 with city views at Sion",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 665,
+   "name": "Walkeshwar Temple",
+   "district": "Mumbai City",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.945,
+   "lng": 72.794,
+   "why": "Shiva temple by Banganga, first built in the 12th century",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 666,
+   "name": "EsselWorld, Gorai",
+   "district": "Mumbai Suburban",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.232,
+   "lng": 72.806,
+   "why": "Old amusement park site at Gorai; check if open",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 667,
+   "name": "Holy Trinity Church, Powai",
+   "district": "Mumbai Suburban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.1296,
+   "lng": 72.9215,
+   "why": "1557 parish church by Powai Lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 668,
+   "name": "Jogger's Park",
+   "district": "Mumbai Suburban",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.059,
+   "lng": 72.821,
+   "why": "Sea-facing jogging track at Bandra",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 669,
+   "name": "KidZania Mumbai",
+   "district": "Mumbai Suburban",
+   "category": "Park",
+   "g": "culture",
+   "lat": 19.0998,
+   "lng": 72.9144,
+   "why": "Indoor city where children try out jobs",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 670,
+   "name": "Riwa Fort (Kala Killa)",
+   "district": "Mumbai Suburban",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.0511,
+   "lng": 72.86,
+   "why": "1737 watchtower ruin at Dharavi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 671,
+   "name": "Sacred Heart Church, Santacruz",
+   "district": "Mumbai Suburban",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 19.0747,
+   "lng": 72.8381,
+   "why": "1936 parish church on S. V. Road",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 672,
+   "name": "Tulsi Lake",
+   "district": "Mumbai Suburban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 19.1901,
+   "lng": 72.9179,
+   "why": "Reservoir in Sanjay Gandhi National Park; not open to casual visits",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 673,
+   "name": "Vihar Lake",
+   "district": "Mumbai Suburban",
+   "category": "Lake",
+   "g": "water",
+   "lat": 19.144,
+   "lng": 72.91,
+   "why": "Mumbai's first piped-water lake (1860), inside the forest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 674,
+   "name": "Maharajbagh Zoo",
+   "district": "Nagpur",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 21.1435,
+   "lng": 79.0765,
+   "why": "Old zoo in the Bhosles' former garden",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 675,
+   "name": "Meetha Neem Dargah",
+   "district": "Nagpur",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 21.1516,
+   "lng": 79.0786,
+   "why": "Shrine under a neem tree said to give sweet leaves",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 676,
+   "name": "Namantar Shahid Smarak, Nagpur",
+   "district": "Nagpur",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 21.1711,
+   "lng": 79.0966,
+   "why": "Large memorial to those who died in the Namantar movement",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 677,
+   "name": "Raman Science Centre",
+   "district": "Nagpur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 21.1459,
+   "lng": 79.0941,
+   "why": "Hands-on science centre and planetarium",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 678,
+   "name": "Shukrawari Lake",
+   "district": "Nagpur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 21.146,
+   "lng": 79.099,
+   "why": "Old Bhosle tank in the centre of Nagpur, also Gandhisagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 679,
+   "name": "Unapdev",
+   "district": "Nandurbar",
+   "category": "Hot spring",
+   "g": "water",
+   "lat": 21.73,
+   "lng": 74.4414,
+   "why": "Hot spring from a cow-shaped spout in the Satpura foothills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 680,
+   "name": "Achala Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.4317,
+   "lng": 73.8153,
+   "why": "Westernmost fort of the Satmala line",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 681,
+   "name": "Ahivant Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.4154,
+   "lng": 73.86,
+   "why": "Broad-topped fort in the Satmala range",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 682,
+   "name": "Chauler Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.5752,
+   "lng": 74.0999,
+   "why": "Baglan fort with a winding hidden gateway",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 683,
+   "name": "Indrai fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.3613,
+   "lng": 74.2093,
+   "why": "Rock-cut steps and caves on a 4,490-ft hill",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 684,
+   "name": "Kankrala",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.7067,
+   "lng": 74.4866,
+   "why": "Two-hilled fort in Malegaon",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 685,
+   "name": "Kavnai fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.7731,
+   "lng": 73.6194,
+   "why": "Small fort with an intact gate near Igatpuri",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 686,
+   "name": "Mohandar Fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.4426,
+   "lng": 73.8944,
+   "why": "Fort with a natural hole through its ridge",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 687,
+   "name": "Mora fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.7531,
+   "lng": 74.0666,
+   "why": "Twin of Mulher, with rock-cut gates",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 688,
+   "name": "Pisola fort",
+   "district": "Dhule",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.8509,
+   "lng": 74.2231,
+   "why": "Fort at the head of a wall across the pass",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 689,
+   "name": "Rajdher fort",
+   "district": "Nashik",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.3866,
+   "lng": 74.1944,
+   "why": "Chandwad-side fort climbed by a ladder",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 690,
+   "name": "Statue of Lord Rama, Nashik",
+   "district": "Nashik",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 20.0004,
+   "lng": 73.8136,
+   "why": "70-ft Rama statue at Tapovan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 691,
+   "name": "Bhavangad Fort",
+   "district": "Palghar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.5843,
+   "lng": 72.7466,
+   "why": "1737 Maratha sea fort near Kelve",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 692,
+   "name": "Gambhirgad",
+   "district": "Palghar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 20.0551,
+   "lng": 73.0504,
+   "why": "Hill fort with a goddess shrine near the Gujarat border",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 693,
+   "name": "Takmak fort",
+   "district": "Palghar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.5641,
+   "lng": 72.9435,
+   "why": "Hill fort with old cannon on a long spur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 694,
+   "name": "Baner Hill",
+   "district": "Pune",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 18.56,
+   "lng": 73.7903,
+   "why": "Small hill with a cave temple of Baneshwar",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 695,
+   "name": "Dilawar Khan's Tomb and Mosque",
+   "district": "Pune",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 18.8549,
+   "lng": 73.8846,
+   "why": "1613 tomb and mosque near Rajgurunagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 696,
+   "name": "Ghorawadi Caves",
+   "district": "Pune",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 18.6923,
+   "lng": 73.7041,
+   "why": "1st-century Buddhist caves, one now a Shiva shrine",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 697,
+   "name": "Girawali Observatory",
+   "district": "Pune",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.0725,
+   "lng": 73.8447,
+   "why": "2 m telescope with monthly public nights",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 698,
+   "name": "Kataldhar Lonavla",
+   "district": "Pune",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 18.8147,
+   "lng": 73.4033,
+   "why": "About 350 ft fall in the Ulhas valley below Rajmachi",
+   "tier": "gem",
+   "months": [
+    7,
+    9
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 699,
+   "name": "Pashan Lake",
+   "district": "Pune",
+   "category": "Lake",
+   "g": "water",
+   "lat": 18.5338,
+   "lng": 73.7857,
+   "why": "Birding lake on Pune's west side",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 700,
+   "name": "Shelarwadi Caves",
+   "district": "Pune",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 18.6923,
+   "lng": 73.7041,
+   "why": "1st-century caves with an inscription, near Talegaon",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 701,
+   "name": "St. Mary's Church, Pune",
+   "district": "Pune",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.5078,
+   "lng": 73.8844,
+   "why": "1825 church, the oldest in the Deccan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 702,
+   "name": "St. Patrick's Cathedral, Pune",
+   "district": "Pune",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 18.5088,
+   "lng": 73.8982,
+   "why": "1850 cathedral near Empress Garden",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 703,
+   "name": "Taljai Hills",
+   "district": "Pune",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 18.4755,
+   "lng": 73.828,
+   "why": "Forested city hill with peafowl",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 704,
+   "name": "Ambivali Caves",
+   "district": "Raigad",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 19.0187,
+   "lng": 73.4971,
+   "why": "Buddhist caves by the Chillar river",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 705,
+   "name": "Birwadi fort",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.4241,
+   "lng": 73.0413,
+   "why": "Coastal hill fort with strong bastions near Roha",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 706,
+   "name": "Konkan Diva Fort",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.2942,
+   "lng": 73.4227,
+   "why": "Remote watch fort in sight of Raigad",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 707,
+   "name": "Mangad Fort",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.3121,
+   "lng": 73.3509,
+   "why": "Fort of Shivaji's time near Mangaon",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 708,
+   "name": "Mangalgad",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.0515,
+   "lng": 73.5794,
+   "why": "Forest fort also called Kangori",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 709,
+   "name": "Manikgad (Raigad)",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.8259,
+   "lng": 73.193,
+   "why": "Trek fort south of Panvel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 710,
+   "name": "Mrugagad",
+   "district": "Raigad",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.6888,
+   "lng": 73.3644,
+   "why": "Fort climbed by a narrow rock cleft",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 711,
+   "name": "Jangali Jayagad",
+   "district": "Satara",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.4536,
+   "lng": 73.6938,
+   "why": "Koyna-side fort above the Navja forest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 712,
+   "name": "Khed Caves",
+   "district": "Ratnagiri",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 17.7215,
+   "lng": 73.3984,
+   "why": "Buddhist caves within Khed town",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 713,
+   "name": "Kumbharli Ghat",
+   "district": "Ratnagiri",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 17.43,
+   "lng": 73.65,
+   "why": "Ghat road between Chiplun and Karad",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 714,
+   "name": "Suamargad",
+   "district": "Ratnagiri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.8085,
+   "lng": 73.5119,
+   "why": "Little-visited hill fort east of Khed",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 715,
+   "name": "Siddhanath Temple, Kharsundi",
+   "district": "Sangli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3431,
+   "lng": 74.7756,
+   "why": "Siddhanath temple with a large cattle fair",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 716,
+   "name": "Bhairavgad",
+   "district": "Satara",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.5458,
+   "lng": 73.958,
+   "why": "Forest fort near Helwak",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 717,
+   "name": "Dhom Dam",
+   "district": "Satara",
+   "category": "Dam",
+   "g": "water",
+   "lat": 17.9815,
+   "lng": 73.7954,
+   "why": "Krishna reservoir near Wai with boating and film locations",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 718,
+   "name": "Patan Caves",
+   "district": "Satara",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 17.4152,
+   "lng": 73.8709,
+   "why": "Small Buddhist cave group near Patan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 719,
+   "name": "Shirwal Caves",
+   "district": "Satara",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 18.1434,
+   "lng": 73.9395,
+   "why": "Fifteen simple early Buddhist caves",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 720,
+   "name": "Varugad Fort",
+   "district": "Satara",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.8531,
+   "lng": 74.4416,
+   "why": "Shivaji's outpost fort in dry Man taluka",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 721,
+   "name": "Kaleshwar Temple, Nerur",
+   "district": "Sindhudurg",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.0031,
+   "lng": 73.6369,
+   "why": "Large village temple of the Kaleshwar deity at Nerur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 722,
+   "name": "Akluj Fort (Shivsrushti)",
+   "district": "Solapur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 17.8942,
+   "lng": 75.0227,
+   "why": "13th-century riverside fort with scenes of Shivaji's life",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 723,
+   "name": "Birla Mandir, Shahad",
+   "district": "Thane",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.2441,
+   "lng": 73.1664,
+   "why": "Temple modelled on Pandharpur, by the Ulhas river",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 724,
+   "name": "Dongri Fort",
+   "district": "Thane",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 19.3102,
+   "lng": 72.7934,
+   "why": "Hilltop fort near Bhayandar over the creek",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 725,
+   "name": "Marathi Granth Sangrahalaya",
+   "district": "Thane",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.191,
+   "lng": 72.9769,
+   "why": "1893 public library of Marathi books in Thane",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 726,
+   "name": "St John the Baptist Church ruins, Andheri",
+   "district": "Mumbai Suburban",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 19.1216,
+   "lng": 72.8744,
+   "why": "1579 roofless church inside SEEPZ, open once a year",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 727,
+   "name": "Thal Ghat (Kasara Ghat)",
+   "district": "Thane",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 19.67,
+   "lng": 73.48,
+   "why": "Steep Kasara pass on the Nashik road and railway",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

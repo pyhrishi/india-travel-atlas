@@ -4094,6 +4094,742 @@
     "what": "Masked dances and episodes from the Ramayana",
     "note": "Ramman is on UNESCO's intangible heritage list"
    }
+  },
+  {
+   "n": 203,
+   "name": "Om Parvat (Nabhidhang view)",
+   "district": "Pithoragarh",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.1969,
+   "lng": 81.0328,
+   "why": "Peak where snow forms the shape of Om, seen from Nabhidhang; permit needed",
+   "tier": "icon",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 204,
+   "name": "Triyuginarayan Temple",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.6524,
+   "lng": 78.9824,
+   "why": "Vishnu temple with a sacred fire, held to be where Shiva married Parvati",
+   "tier": "icon",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 205,
+   "name": "Gomukh",
+   "district": "Uttarkashi",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 30.9268,
+   "lng": 79.0808,
+   "why": "Snout of the Gangotri Glacier, source of the Bhagirathi",
+   "tier": "icon",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 206,
+   "name": "Cranks' Ridge, Almora",
+   "district": "Almora",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 29.6422,
+   "lng": 79.6611,
+   "why": "Ridge of 1960s writers and seekers near Kasar Devi",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Marchula",
+   "district": "Almora",
+   "category": "Village",
+   "g": "hills",
+   "lat": 29.608,
+   "lng": 79.095,
+   "why": "Riverside village on the Ramganga at Corbett's edge",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 208,
+   "name": "Maiktoli",
+   "district": "Bageshwar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.2733,
+   "lng": 79.8717,
+   "why": "6,803 m peak on the wall of the Nanda Devi Sanctuary, seen from Sunderdhunga",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 209,
+   "name": "Adi Badri Temples",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.1561,
+   "lng": 79.2264,
+   "why": "Group of fourteen small Gupta-style temples near Karnaprayag",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 210,
+   "name": "Badhangarhi Temple",
+   "district": "Chamoli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.0128,
+   "lng": 79.5229,
+   "why": "Hilltop Kali temple at 2,260 m near Gwaldam with Trisul views",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Dunagiri Peak",
+   "district": "Chamoli",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.5325,
+   "lng": 79.8339,
+   "why": "7,066 m peak above the Dhauliganga, climbed since 1939",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 212,
+   "name": "Homkund",
+   "district": "Chamoli",
+   "category": "Lake",
+   "g": "water",
+   "lat": 30.3309,
+   "lng": 79.7439,
+   "why": "High lake below Trisul, end point of the Nanda Devi Raj Jat",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 213,
+   "name": "Jyotir Math",
+   "district": "Chamoli",
+   "category": "Ashram",
+   "g": "temple",
+   "lat": 30.5554,
+   "lng": 79.5607,
+   "why": "Northern seat of Adi Shankara, with his cave and mulberry tree",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 214,
+   "name": "Kedarnath Wildlife Sanctuary",
+   "district": "Rudraprayag",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 30.6,
+   "lng": 79.2,
+   "why": "Largest protected area of the western Himalaya, for musk deer",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 215,
+   "name": "Nanda Ghunti",
+   "district": "Chamoli",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.3485,
+   "lng": 79.7178,
+   "why": "6,309 m peak seen across Garhwal, named for Nanda Devi's veil",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 216,
+   "name": "Guru Ram Rai Darbar Sahib",
+   "district": "Dehradun",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.3181,
+   "lng": 78.0318,
+   "why": "Seat of Ram Rai, in Indo-Islamic style, that gave Dehradun its name",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 217,
+   "name": "Jaunsar-Bawar",
+   "district": "Dehradun",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 30.75,
+   "lng": 77.83,
+   "why": "Hills of the Jaunsari people around Chakrata",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 218,
+   "name": "Khalanga War Memorial",
+   "district": "Dehradun",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 30.3426,
+   "lng": 78.0983,
+   "why": "Memorial to Gorkha and British dead of the 1814 siege of Nalapani",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 219,
+   "name": "Rashtrapati Niketan, Dehradun",
+   "district": "Dehradun",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.3568,
+   "lng": 78.0661,
+   "why": "1838 stables turned President's retreat, now opened to visitors",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 220,
+   "name": "Kalsi Rock Edict",
+   "district": "Dehradun",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.518,
+   "lng": 77.8482,
+   "why": "Ashoka's 3rd-century BCE edicts on a quartz rock by the Yamuna",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Maya Devi Temple, Haridwar",
+   "district": "Haridwar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.95,
+   "lng": 78.1619,
+   "why": "11th-century temple of Haridwar's guardian goddess",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 222,
+   "name": "G. B. Pant High Altitude Zoo",
+   "district": "Nainital",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 29.381,
+   "lng": 79.469,
+   "why": "Zoo at 2,100 m with snow leopard, red panda and Tibetan wolf",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 223,
+   "name": "Deeba Danda",
+   "district": "Pauri Garhwal",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 29.7906,
+   "lng": 79.0128,
+   "why": "2,670 m ridge with a goddess temple and sunrise views",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 224,
+   "name": "Kalinka Temple",
+   "district": "Pauri Garhwal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.8621,
+   "lng": 79.0693,
+   "why": "Hilltop goddess temple on the Garhwal–Kumaon border",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 225,
+   "name": "Sonanadi Wildlife Sanctuary",
+   "district": "Pauri Garhwal",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.6442,
+   "lng": 78.6417,
+   "why": "Elephant forest next to Corbett",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 226,
+   "name": "Triveni Ghat, Rishikesh",
+   "district": "Dehradun",
+   "category": "Ghats",
+   "g": "temple",
+   "lat": 29.9847,
+   "lng": 78.9155,
+   "why": "Rishikesh's main bathing ghat with a large evening aarti",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 227,
+   "name": "Johar Valley",
+   "district": "Pithoragarh",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 30.0719,
+   "lng": 80.2348,
+   "why": "Valley of old Bhotiya trading villages beyond Munsiyari",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 228,
+   "name": "Kuthi Valley",
+   "district": "Pithoragarh",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 30.31,
+   "lng": 80.76,
+   "why": "Last valley before Tibet, on the way to Adi Kailash; permit needed",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 229,
+   "name": "Koteshwar Mahadev Cave Temple",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.28,
+   "lng": 78.98,
+   "why": "Cave temple on the Alaknanda near Rudraprayag",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 230,
+   "name": "Janaki Setu, Rishikesh",
+   "district": "Tehri Garhwal",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 30.1164,
+   "lng": 78.3089,
+   "why": "2020 suspension bridge at Muni ki Reti",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Kalanag (Black Peak)",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 31.02,
+   "lng": 78.57,
+   "why": "6,387 m peak also called Black Peak, above Har-ki-Dun",
+   "tier": "top",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 232,
+   "name": "Mahasu Devta Temple, Hanol",
+   "district": "Dehradun",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.971,
+   "lng": 77.928,
+   "why": "Main shrine of Jaunsar's Mahasu gods, in wood and stone at Hanol",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 233,
+   "name": "Mrigthuni",
+   "district": "Chamoli",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.29,
+   "lng": 79.8297,
+   "why": "6,855 m peak beside Trisul, seen from Kausani",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 234,
+   "name": "Uttara Museum of Contemporary Art",
+   "district": "Dehradun",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.3246,
+   "lng": 78.0428,
+   "why": "Contemporary art of the hills at Survey Chowk",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 235,
+   "name": "Gurdwara Gyan Godri Sahib",
+   "district": "Haridwar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 29.9558,
+   "lng": 78.1706,
+   "why": "Site tied to Guru Nanak's visit to Haridwar",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 236,
+   "name": "Devasthal Observatory",
+   "district": "Nainital",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.3617,
+   "lng": 79.685,
+   "why": "India's 3.6 m telescope on a dark hill near Mukteshwar",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 237,
+   "name": "Gujrugarhi Fort",
+   "district": "Pauri Garhwal",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 29.781,
+   "lng": 79.088,
+   "why": "Garhwal hill fort of the Gorkha wars",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 238,
+   "name": "Kalabaland Glacier",
+   "district": "Pithoragarh",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 30.3931,
+   "lng": 80.3047,
+   "why": "Long glacier in the Kumaon Himalaya, for expeditions",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 239,
+   "name": "Lipulekh Pass",
+   "district": "Pithoragarh",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 30.2329,
+   "lng": 81.0285,
+   "why": "Border pass on the old Kailash route, about 5,100 m; permit needed",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 240,
+   "name": "Traill's Pass",
+   "district": "Bageshwar",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 30.3,
+   "lng": 80.02,
+   "why": "High pass between Pindari and Milam, named after G. W. Traill",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 241,
+   "name": "Umra Narayan",
+   "district": "Rudraprayag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.28,
+   "lng": 78.98,
+   "why": "Small old temple by the Alaknanda near Rudraprayag",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 242,
+   "name": "Bhrigupanth",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.8806,
+   "lng": 79.0028,
+   "why": "6,772 m peak on the Kedar Ganga side of Gangotri",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 243,
+   "name": "Chandra Parbat I",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.8719,
+   "lng": 79.2569,
+   "why": "6,739 m peak at the head of the Suralaya side of Gangotri Glacier",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 244,
+   "name": "Draupadi Ka Danda",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.835,
+   "lng": 78.8089,
+   "why": "5,670 m training peak of the Nehru Institute, near Dokriani",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 245,
+   "name": "Jaonli",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.8592,
+   "lng": 78.8603,
+   "why": "6,632 m peak in the Gangotri range",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 246,
+   "name": "Jogin I",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.8783,
+   "lng": 78.9253,
+   "why": "6,465 m peak above Kedartal",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 247,
+   "name": "Maneri Dam",
+   "district": "Uttarkashi",
+   "category": "Dam",
+   "g": "water",
+   "lat": 30.7392,
+   "lng": 78.5286,
+   "why": "Dam and lake on the Bhagirathi above Uttarkashi",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 248,
+   "name": "Sudarshan Parbat",
+   "district": "Uttarkashi",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 30.9769,
+   "lng": 79.0933,
+   "why": "6,507 m peak that glows over Gangotri town",
+   "tier": "gem",
+   "months": [
+    3,
+    6
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

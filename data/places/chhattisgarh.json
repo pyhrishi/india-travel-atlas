@@ -2221,6 +2221,230 @@
     "diff": "Easy",
     "base": "Kirandul"
    }
+  },
+  {
+   "n": 124,
+   "name": "Devrani Jethani Temples, Tala",
+   "district": "Bilaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9072,
+   "lng": 82.0259,
+   "why": "Ruined twin temples with the strange Rudrashiva figure",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 125,
+   "name": "Jogimara and Sitabenga Caves",
+   "district": "Surguja",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 22.8929,
+   "lng": 82.9064,
+   "why": "Caves with 3rd-century BCE love verse and perhaps a stage",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 126,
+   "name": "Siddheshwar Temple, Palari",
+   "district": "Balodabazar-Bhatapara",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.5347,
+   "lng": 82.1777,
+   "why": "Old brick temple with carved river goddesses, by a lake",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 127,
+   "name": "Chandratiya Temple",
+   "district": "Dantewada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1372,
+   "lng": 81.3829,
+   "why": "10th–11th century Shiva temple on a high platform at Barsur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 128,
+   "name": "Mama Bhanja Temple",
+   "district": "Dantewada",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 19.1377,
+   "lng": 81.3735,
+   "why": "Tall Shiva temple built by an uncle and nephew in legend",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 129,
+   "name": "Sitanadi Wildlife Sanctuary",
+   "district": "Dhamtari",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 20.1856,
+   "lng": 81.9361,
+   "why": "Sal forest at the start of the Mahanadi basin, now a tiger reserve",
+   "tier": "top",
+   "months": [
+    11,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 130,
+   "name": "Jama Mosque, Bhilai",
+   "district": "Durg",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 21.2014,
+   "lng": 81.3501,
+   "why": "Mosque shaped to read as 'Allah' in Arabic from above",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 131,
+   "name": "Chirmiri",
+   "district": "Manendragarh-Chirmiri-Bharatpur",
+   "category": "Town",
+   "g": "hills",
+   "lat": 23.1917,
+   "lng": 82.3542,
+   "why": "Green coal town spread over hills",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 132,
+   "name": "Telibandha Lake",
+   "district": "Raipur",
+   "category": "Lake",
+   "g": "water",
+   "lat": 21.239,
+   "lng": 81.659,
+   "why": "Raipur's lake promenade, also called Marine Drive",
+   "tier": "top",
+   "months": [
+    7,
+    11
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 133,
+   "name": "Ramachandra Temple, Rajim",
+   "district": "Gariaband",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 20.9632,
+   "lng": 81.8789,
+   "why": "Brick-and-stone temple with old carved pillars at Rajim",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 134,
+   "name": "Indal Deul, Kharod",
+   "district": "Janjgir-Champa",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.7468,
+   "lng": 82.5796,
+   "why": "7th-century star-plan brick temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 135,
+   "name": "Dhumnath Temple, Sargaon",
+   "district": "Mungeli",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9012,
+   "lng": 81.9755,
+   "why": "Old Shiva temple with a smoke-coloured linga",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 136,
+   "name": "Atal Park (Central Park), Nava Raipur",
+   "district": "Raipur",
+   "category": "Park",
+   "g": "culture",
+   "lat": 21.1579,
+   "lng": 81.7837,
+   "why": "Large park with a lake in Nava Raipur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 137,
+   "name": "Ashtabhuji Temple",
+   "district": "Sakti",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.9514,
+   "lng": 83.0255,
+   "why": "Eight-armed goddess temple at Adbhar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

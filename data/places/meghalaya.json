@@ -1694,6 +1694,86 @@
     "diff": "Moderate",
     "base": "Baghmara"
    }
+  },
+  {
+   "n": 86,
+   "name": "Bishop Falls",
+   "district": "East Khasi Hills",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.584,
+   "lng": 91.864,
+   "why": "135 m fall in a gorge near Shillong",
+   "tier": "top",
+   "months": [
+    6,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 87,
+   "name": "Madina Mosque, Shillong",
+   "district": "East Khasi Hills",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 25.567,
+   "lng": 91.878,
+   "why": "India's first glass mosque, at Laban",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 88,
+   "name": "Wah Kaba Falls",
+   "district": "East Khasi Hills",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 25.3115,
+   "lng": 91.7329,
+   "why": "Two-step fall on the Cherrapunji road",
+   "tier": "top",
+   "months": [
+    6,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 89,
+   "name": "Nongkhyllem Wildlife Sanctuary",
+   "district": "Ri-Bhoi",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 25.9379,
+   "lng": 91.7875,
+   "why": "Forest of clouded leopard, elephants and rufous-necked hornbill",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 90,
+   "name": "Baghmara Pitcher Plant Sanctuary",
+   "district": "South Garo Hills",
+   "category": "Nature",
+   "g": "wildlife",
+   "lat": 25.1981,
+   "lng": 90.6388,
+   "why": "2-hectare reserve of India's only pitcher plant",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

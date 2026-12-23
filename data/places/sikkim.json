@@ -1809,6 +1809,310 @@
     "book": "Permit at Yuksom",
     "note": "India's first 'mixed' (natural and cultural) World Heritage Site"
    }
+  },
+  {
+   "n": 92,
+   "name": "Jelep La",
+   "district": "Gangtok",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 27.3672,
+   "lng": 88.8657,
+   "why": "Old trade pass to Tibet; Indian visitors need a permit",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 93,
+   "name": "Labrang Monastery (Sikkim)",
+   "district": "Mangan",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.4181,
+   "lng": 88.5794,
+   "why": "1844 monastery with untouched murals beside Phodong",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 94,
+   "name": "Menmecho Lake",
+   "district": "Gangtok",
+   "category": "Lake",
+   "g": "water",
+   "lat": 27.3445,
+   "lng": 88.8177,
+   "why": "Trout lake among conifers below Jelep La; permit needed",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 95,
+   "name": "Pangolakha Wildlife Sanctuary",
+   "district": "Pakyong",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 27.34,
+   "lng": 88.76,
+   "why": "Forest for red pandas near the old Silk Route",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 96,
+   "name": "Tsuklakhang Palace Monastery",
+   "district": "Gangtok",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.326,
+   "lng": 88.615,
+   "why": "Royal chapel of the Chogyals, open for the winter cham dance",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 97,
+   "name": "Bhim Nala Falls (Amitabh Bachchan Falls)",
+   "district": "Mangan",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 27.6338,
+   "lng": 88.7041,
+   "why": "Tall roadside fall on the way to Yumthang",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 98,
+   "name": "Tholung Monastery",
+   "district": "Mangan",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.637,
+   "lng": 88.461,
+   "why": "Remote Dzongu monastery whose relics are shown every three years",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 99,
+   "name": "Tso Lhamo Lake",
+   "district": "Mangan",
+   "category": "Lake",
+   "g": "water",
+   "lat": 28.0091,
+   "lng": 88.7553,
+   "why": "5,100 m lake, a source of the Teesta; permit needed",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 100,
+   "name": "Zemu Glacier",
+   "district": "Mangan",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 27.75,
+   "lng": 88.27,
+   "why": "26 km glacier at the foot of Kangchenjunga; permit needed",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 101,
+   "name": "Kirateshwar Mahadev Temple",
+   "district": "Namchi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.45,
+   "lng": 88.45,
+   "why": "Riverside Shiva temple of the Kirata people at Legship",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 102,
+   "name": "Karthok Monastery",
+   "district": "Pakyong",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.2408,
+   "lng": 88.588,
+   "why": "Among Sikkim's oldest monasteries, at Pakyong",
+   "tier": "top",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 103,
+   "name": "Cho La (Sikkim and Tibet)",
+   "district": "Mangan",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 27.4228,
+   "lng": 88.8012,
+   "why": "Border pass known for the 1967 clash",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 104,
+   "name": "Phensang Monastery",
+   "district": "Mangan",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.4203,
+   "lng": 88.6103,
+   "why": "1721 Nyingma monastery on a slope north of Gangtok",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 105,
+   "name": "Thakurbari Temple, Gangtok",
+   "district": "Gangtok",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.3301,
+   "lng": 88.6132,
+   "why": "1935 temple in the middle of Gangtok",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 106,
+   "name": "Melli Atsing Monastery",
+   "district": "Gyalshing",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.3272,
+   "lng": 88.2069,
+   "why": "Monastery in west Sikkim",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 107,
+   "name": "Rathong Glacier",
+   "district": "Gyalshing",
+   "category": "Glacier",
+   "g": "hills",
+   "lat": 27.5676,
+   "lng": 88.1062,
+   "why": "Glacier beyond the HMI base camp on the Goecha La side",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 108,
+   "name": "Dongkha La",
+   "district": "Mangan",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 27.9875,
+   "lng": 88.7672,
+   "why": "High pass near Gurudongmar with views to Tibet; permit needed",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 109,
+   "name": "Gurdwara Nanaklama",
+   "district": "Mangan",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 27.6039,
+   "lng": 88.644,
+   "why": "Gurdwara at Chungthang tied to Guru Nanak's travels",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 110,
+   "name": "Bermiok Monastery",
+   "district": "Namchi",
+   "category": "Monastery",
+   "g": "buddhist",
+   "lat": 27.2263,
+   "lng": 88.4574,
+   "why": "Village monastery in south Sikkim with an old lhakhang",
+   "tier": "gem",
+   "months": [
+    10,
+    5
+   ],
+   "time": "1–2 hrs"
   }
  ],
  "festivals": [

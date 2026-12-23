@@ -953,6 +953,70 @@
     3
    ],
    "time": "Half day"
+  },
+  {
+   "n": 52,
+   "name": "Sumi Baptist Church, Zunheboto",
+   "district": "Zunheboto",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 26.0179,
+   "lng": 94.5292,
+   "why": "One of Asia's largest churches, seating about 8,500",
+   "tier": "icon",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 53,
+   "name": "Dimapur Jain Temple",
+   "district": "Dimapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.92,
+   "lng": 93.73,
+   "why": "1947 Jain temple with fine glass work",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 54,
+   "name": "Dimapur Kalibari",
+   "district": "Dimapur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.9043,
+   "lng": 93.7253,
+   "why": "1956 Bengali temple of Dimapur",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 55,
+   "name": "Mount Khelia",
+   "district": "Noklak",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 26.0733,
+   "lng": 95.185,
+   "why": "High Khiamniungan peak in Noklak",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
   }
  ],
  "festivals": [

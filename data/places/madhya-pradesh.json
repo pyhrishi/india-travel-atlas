@@ -3612,6 +3612,1446 @@
     "veg": false,
     "when": "Evenings in the old city"
    }
+  },
+  {
+   "n": 187,
+   "name": "Upper Lake (Bhojtal)",
+   "district": "Bhopal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.25,
+   "lng": 77.34,
+   "why": "Lake made by King Bhoja in the 11th century; boats and a museum on the bank",
+   "tier": "icon",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 188,
+   "name": "Kandariya Mahadeva Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.853,
+   "lng": 79.9197,
+   "why": "Tallest Khajuraho temple, about 31 m, with over 640 figures",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 189,
+   "name": "Chaturbhuj Temple (Orchha)",
+   "district": "Niwari",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 25.3501,
+   "lng": 78.6399,
+   "why": "Tall 16th-century Orchha temple shaped like a palace, with roof views",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Khandargiri Jain Caves, Chanderi",
+   "district": "Ashoknagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.7013,
+   "lng": 78.1384,
+   "why": "45-ft 13th-century Rishabhanatha cut into a hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 191,
+   "name": "Shahzadi Ka Roza",
+   "district": "Ashoknagar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 24.7198,
+   "lng": 78.1335,
+   "why": "15th-century lake-side tomb with carved serpentine brackets at Chanderi",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 192,
+   "name": "Ambadevi Rock Shelters",
+   "district": "Betul",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 21.4071,
+   "lng": 77.9481,
+   "why": "Rock shelters with thousands of old paintings and cupules",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 193,
+   "name": "Golghar Museum, Bhopal",
+   "district": "Bhopal",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.2681,
+   "lng": 77.3902,
+   "why": "19th-century round building showing Begums' treasures",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 194,
+   "name": "Kamlapati Palace",
+   "district": "Bhopal",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.2509,
+   "lng": 77.3979,
+   "why": "1722 palace of the Gond queen Kamlapati, with floors under water",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 195,
+   "name": "Moti Masjid, Bhopal",
+   "district": "Bhopal",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 23.2557,
+   "lng": 77.3989,
+   "why": "1860 mosque of Sikandar Begum with dark red minarets",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 196,
+   "name": "Remember Bhopal Museum",
+   "district": "Bhopal",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.2927,
+   "lng": 77.4006,
+   "why": "Survivor-run museum of voices and objects from the 1984 gas leak",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 197,
+   "name": "Taj Mahal Palace, Bhopal",
+   "district": "Bhopal",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.267,
+   "lng": 77.3924,
+   "why": "1880s palace of Shah Jahan Begum, next to the Taj-ul-Masajid",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 198,
+   "name": "Jama Masjid, Burhanpur",
+   "district": "Burhanpur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 21.3163,
+   "lng": 76.2323,
+   "why": "1588 mosque with Sanskrit and Arabic inscriptions side by side",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 199,
+   "name": "Tomb of Shah Nawaz Khan (Kala Taj Mahal)",
+   "district": "Burhanpur",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 21.3283,
+   "lng": 76.2432,
+   "why": "Riverside tomb nicknamed the Black Taj Mahal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 200,
+   "name": "Chausath Yogini Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8495,
+   "lng": 79.9181,
+   "why": "Khajuraho's oldest shrine, a bare granite court of cells",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 201,
+   "name": "Chitragupta Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8544,
+   "lng": 79.9201,
+   "why": "Khajuraho's only temple to the Sun",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 202,
+   "name": "Lakshmana Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8521,
+   "lng": 79.9217,
+   "why": "930–950 CE temple with all its corner shrines intact",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 203,
+   "name": "Maharaja Chhatrasal Museum, Dhubela",
+   "district": "Chhatarpur",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 25.008,
+   "lng": 79.4797,
+   "why": "Bundela arms, paintings and dresses in a lakeside palace",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 204,
+   "name": "Matangeshvara Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8519,
+   "lng": 79.9217,
+   "why": "Khajuraho's one temple still in worship, with a 2.5 m linga",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 205,
+   "name": "Parshvanatha temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8449,
+   "lng": 79.9366,
+   "why": "Largest Jain temple of Khajuraho, with some of its best sculpture",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 206,
+   "name": "Varaha Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.852,
+   "lng": 79.9222,
+   "why": "Colossal polished stone boar covered in rows of small figures",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 207,
+   "name": "Bhojshala–Kamal Maula Complex, Dhar",
+   "district": "Dhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.5905,
+   "lng": 75.295,
+   "why": "11th–15th century pillared monument claimed by Hindus and Muslims, ASI-run",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 208,
+   "name": "Hindola Mahal, Mandu",
+   "district": "Dhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 22.3568,
+   "lng": 75.3929,
+   "why": "Audience hall at Mandu whose sloping walls seem to swing",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 209,
+   "name": "Mohankheda Jain Tirth",
+   "district": "Dhar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.6736,
+   "lng": 74.9218,
+   "why": "Large Jain pilgrimage with a tall Adinatha, near Rajgarh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 210,
+   "name": "Nilkanth Temple, Mandu",
+   "district": "Dhar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.327,
+   "lng": 75.3901,
+   "why": "Akbar-era pleasure house, now a Shiva shrine with a stream through it",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 211,
+   "name": "Chaturbhuj Temple, Gwalior Fort",
+   "district": "Gwalior",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.2308,
+   "lng": 78.17,
+   "why": "875 CE rock-cut temple with a very early written zero",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 212,
+   "name": "Gujari Mahal Archaeological Museum",
+   "district": "Gwalior",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 26.234,
+   "lng": 78.17,
+   "why": "Museum in Mrignayani's palace, with the Shalabhanjika of Gyaraspur",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 213,
+   "name": "Siddhachal Caves",
+   "district": "Gwalior",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.224,
+   "lng": 78.1652,
+   "why": "15th-century colossal Jain figures by Gwalior Fort's Urvahi gate",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 214,
+   "name": "Kamla Nehru Zoo, Indore",
+   "district": "Indore",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 22.702,
+   "lng": 75.88,
+   "why": "Indore's zoo and snake house",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 215,
+   "name": "Krishnapura Chhatri, Indore",
+   "district": "Indore",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 22.7186,
+   "lng": 75.858,
+   "why": "Holkar cenotaphs by the river in central Indore",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 216,
+   "name": "Ralamandal Wildlife Sanctuary",
+   "district": "Indore",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 22.6495,
+   "lng": 75.918,
+   "why": "Hill sanctuary with a Holkar hunting lodge and deer",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 217,
+   "name": "Bargi Dam",
+   "district": "Jabalpur",
+   "category": "Dam",
+   "g": "water",
+   "lat": 22.9417,
+   "lng": 79.925,
+   "why": "Narmada reservoir with cruise boats near Jabalpur",
+   "tier": "top",
+   "months": [
+    7,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 218,
+   "name": "Dumna Nature Reserve, Jabalpur",
+   "district": "Jabalpur",
+   "category": "Nature",
+   "g": "wildlife",
+   "lat": 23.2833,
+   "lng": 80.2667,
+   "why": "Forest park near the airport with a dam, deer and cycle trails",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 219,
+   "name": "Pisanhari Ki Marhia, Jabalpur",
+   "district": "Jabalpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.1513,
+   "lng": 79.8867,
+   "why": "Hill of Jain shrines begun by a woman who ground flour",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 220,
+   "name": "Chaubara Dera, Un",
+   "district": "Khargone",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.8217,
+   "lng": 75.4546,
+   "why": "Largest of the Paramara temples at Un",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 221,
+   "name": "Pawagiri Jain Temple, Oon",
+   "district": "Khargone",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 21.8206,
+   "lng": 75.4542,
+   "why": "Jain temples and Paramara ruins at Oon",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 222,
+   "name": "Phen Wildlife Sanctuary",
+   "district": "Mandla",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 22.3642,
+   "lng": 81.0284,
+   "why": "Quieter forest that acts as Kanha's buffer",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 223,
+   "name": "Dhamnar Caves",
+   "district": "Mandsaur",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.1931,
+   "lng": 75.4981,
+   "why": "51 caves of the 7th century with stupas and halls in laterite",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 224,
+   "name": "Yashodharman's Victory Pillars, Sondani",
+   "district": "Mandsaur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.0413,
+   "lng": 75.0918,
+   "why": "Twin victory pillars of the king who beat the Huns, at Sondani",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 225,
+   "name": "Kakanmath Temple, Sihoniya",
+   "district": "Morena",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.5849,
+   "lng": 78.2486,
+   "why": "1020s temple about 30 m high, standing with loose stones and no mortar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 226,
+   "name": "Sabalgarh Fort",
+   "district": "Morena",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 26.2413,
+   "lng": 77.4056,
+   "why": "Hill fort above Sabalgarh town, near the Chambal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 227,
+   "name": "Rajat Prapat (Big Fall), Pachmarhi",
+   "district": "Narmadapuram",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 22.452,
+   "lng": 78.445,
+   "why": "107 m single-drop fall near Pachmarhi, silver in the sun",
+   "tier": "top",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 228,
+   "name": "Damaru Ghati, Gadarwara",
+   "district": "Narsinghpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 22.9305,
+   "lng": 78.7968,
+   "why": "Shiva temple in a drum-shaped gorge at Gadarwara",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 229,
+   "name": "Pravin Rai Mahal",
+   "district": "Niwari",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 25.3517,
+   "lng": 78.6447,
+   "why": "1618 garden palace of the poet-musician Pravin Rai at Orchha",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 230,
+   "name": "Nachna Kuthara Temples",
+   "district": "Panna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.3992,
+   "lng": 80.4476,
+   "why": "Gupta-age temples, among central India's first in stone",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 231,
+   "name": "Parvati Temple, Nachna",
+   "district": "Panna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.3992,
+   "lng": 80.4476,
+   "why": "Gupta temple of the 5th–6th century, two storeys high",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 232,
+   "name": "Bhojpur Stupas (Morel Khurd)",
+   "district": "Raisen",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.4314,
+   "lng": 77.8419,
+   "why": "Thirty or so 3rd–1st century BCE stupas on a hill",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 233,
+   "name": "Deur Kothar",
+   "district": "Rewa",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.9324,
+   "lng": 81.663,
+   "why": "Ashokan-era brick stupas and rock shelters found in 1982",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 234,
+   "name": "Govindgarh Palace",
+   "district": "Rewa",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 24.3711,
+   "lng": 81.294,
+   "why": "19th-century lake palace near where Mohan the white tiger was caught",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 235,
+   "name": "Lakha Banjara Lake, Sagar",
+   "district": "Sagar",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.83,
+   "lng": 78.74,
+   "why": "Large lake with a corridor and fountains in Sagar",
+   "tier": "top",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 236,
+   "name": "Rahatgarh Fort",
+   "district": "Sagar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 23.78,
+   "lng": 78.37,
+   "why": "Riverside fort beside the falls of the Bina",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 237,
+   "name": "Bharhut Stupa Site",
+   "district": "Satna",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 24.4469,
+   "lng": 80.846,
+   "why": "Site of a 2nd-century BCE stupa whose railing is now in Kolkata",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 238,
+   "name": "Pataini Temple",
+   "district": "Satna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.4384,
+   "lng": 80.7756,
+   "why": "Small Gupta-age Jain temple near Unchehara",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 239,
+   "name": "Ginnorgarh Fort",
+   "district": "Raisen",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 22.841,
+   "lng": 77.5338,
+   "why": "Gond hill fort inside Ratapani forest",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 240,
+   "name": "Saru Maru",
+   "district": "Sehore",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 22.7299,
+   "lng": 77.5199,
+   "why": "Buddhist caves where Ashoka visited as a prince, with two edicts",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 241,
+   "name": "Narwar Fort",
+   "district": "Shivpuri",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 25.6458,
+   "lng": 77.9044,
+   "why": "500-ft-high hill fort tied to Nala and Damayanti",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 242,
+   "name": "Bagdara Wildlife Sanctuary",
+   "district": "Singrauli",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 24.6338,
+   "lng": 82.496,
+   "why": "Blackbuck country east of Sidhi",
+   "tier": "top",
+   "months": [
+    10,
+    6
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 243,
+   "name": "Aharji Jain Tirth",
+   "district": "Tikamgarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.75,
+   "lng": 79.14,
+   "why": "Jain pilgrimage with an 18-ft Shantinatha of 1180",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 244,
+   "name": "Sun Temple, Madkhera",
+   "district": "Tikamgarh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8701,
+   "lng": 78.7853,
+   "why": "9th-century Pratihara temple to the Sun",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 245,
+   "name": "Gadarmal Devi Temple, Badoh",
+   "district": "Vidisha",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.9183,
+   "lng": 78.2225,
+   "why": "9th-century temple with a tall mixed-style tower at Badoh",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 246,
+   "name": "Rajmati Stepwell, Chanderi",
+   "district": "Ashoknagar",
+   "category": "Stepwell",
+   "g": "heritage",
+   "lat": 24.58,
+   "lng": 78.1,
+   "why": "Late 15th-century stepwell at Chanderi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 247,
+   "name": "Vankhandeshwar Temple, Bhind",
+   "district": "Bhind",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 26.5598,
+   "lng": 78.7919,
+   "why": "Old lakeside Shiva temple with ever-burning lamps",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 248,
+   "name": "Chaman Mahal, Islamnagar",
+   "district": "Bhopal",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.3577,
+   "lng": 77.4179,
+   "why": "Early 18th-century palace and garden at Islamnagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 249,
+   "name": "Lower Lake, Bhopal",
+   "district": "Bhopal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.2667,
+   "lng": 77.4167,
+   "why": "1794 lake below the Upper Lake, with a fountain",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 250,
+   "name": "Regional Museum of Natural History, Bhopal",
+   "district": "Bhopal",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.2137,
+   "lng": 77.4262,
+   "why": "Museum on plants, animals and nature of central India",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 251,
+   "name": "Regional Science Centre, Bhopal",
+   "district": "Bhopal",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 23.2599,
+   "lng": 77.4126,
+   "why": "Hands-on science galleries on Shyamla Hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 252,
+   "name": "Bibi Ki Masjid",
+   "district": "Burhanpur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 21.3158,
+   "lng": 76.2369,
+   "why": "16th-century mosque linked to a Faruqi queen",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 253,
+   "name": "Beejamandal, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 24.8293,
+   "lng": 79.9344,
+   "why": "Mound of a buried temple still being excavated",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 254,
+   "name": "Chaturbhuj Temple, Jatkari (Khajuraho)",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8251,
+   "lng": 79.931,
+   "why": "Temple south of Khajuraho with a 2.7 m deity facing sunset",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 255,
+   "name": "Duladeo Temple, Khajuraho",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8531,
+   "lng": 79.9194,
+   "why": "Last of the big Khajuraho temples, with flying figures",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 256,
+   "name": "Ghantai temple",
+   "district": "Chhatarpur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.8461,
+   "lng": 79.9333,
+   "why": "Few standing pillars carved with chains and bells",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 257,
+   "name": "Lat Masjid, Dhar",
+   "district": "Dhar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 22.584,
+   "lng": 75.298,
+   "why": "1405 mosque named for a huge broken iron pillar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 258,
+   "name": "Lohani Caves, Mandu",
+   "district": "Dhar",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 22.3482,
+   "lng": 75.3923,
+   "why": "Rock cells and a sunset point at Mandu",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 259,
+   "name": "Tighra Dam, Gwalior",
+   "district": "Gwalior",
+   "category": "Dam",
+   "g": "water",
+   "lat": 26.2214,
+   "lng": 78.0018,
+   "why": "Reservoir and boat club west of Gwalior",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 260,
+   "name": "Tikla Rock Shelters",
+   "district": "Gwalior",
+   "category": "Caves",
+   "g": "caves",
+   "lat": 25.878,
+   "lng": 77.7627,
+   "why": "Painted shelters south of Gwalior",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 261,
+   "name": "Usha Kiran Palace",
+   "district": "Gwalior",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 26.204,
+   "lng": 78.166,
+   "why": "1902 guest palace of the Scindias, now a hotel",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 262,
+   "name": "Pipliyapala Regional Park, Indore",
+   "district": "Indore",
+   "category": "Park",
+   "g": "culture",
+   "lat": 22.677,
+   "lng": 75.856,
+   "why": "Lakeside park with fountains and boats, also Pipliyapala",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 263,
+   "name": "Manik Bagh",
+   "district": "Indore",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 22.6925,
+   "lng": 75.8564,
+   "why": "1930s Bauhaus-influenced palace of the Holkars, now an office",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 264,
+   "name": "Indira Sagar Dam and Reservoir",
+   "district": "Khandwa",
+   "category": "Dam",
+   "g": "water",
+   "lat": 22.2839,
+   "lng": 76.4714,
+   "why": "One of India's largest reservoirs, with the Hanuwantiya water festival site",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 265,
+   "name": "Bansagar Dam",
+   "district": "Maihar",
+   "category": "Dam",
+   "g": "water",
+   "lat": 24.1917,
+   "lng": 81.2875,
+   "why": "Large Son river reservoir with boat trips",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 266,
+   "name": "Griddharaj Parvat",
+   "district": "Maihar",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 24.3,
+   "lng": 81.25,
+   "why": "Hill of vultures and legends near Devrajnagar",
+   "tier": "gem",
+   "months": [
+    7,
+    2
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 267,
+   "name": "Nava Toran Temple, Khor",
+   "district": "Neemuch",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.593,
+   "lng": 74.8175,
+   "why": "11th-century ruin with ten carved arches at Khor",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 268,
+   "name": "Gatha Falls",
+   "district": "Panna",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 24.714,
+   "lng": 80.095,
+   "why": "91 m monsoon fall in Panna district",
+   "tier": "gem",
+   "months": [
+    7,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 269,
+   "name": "Shreyansh Giri",
+   "district": "Panna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.393,
+   "lng": 80.449,
+   "why": "Jain rock-cut site beside Nachna",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 270,
+   "name": "Andher Stupas",
+   "district": "Raisen",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.4111,
+   "lng": 77.9072,
+   "why": "Three small stupas high on a hill with views towards Sanchi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 271,
+   "name": "Ranjit Vilas Palace (Ratlam)",
+   "district": "Ratlam",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.3242,
+   "lng": 75.0411,
+   "why": "19th-century palace of Ratlam",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 272,
+   "name": "Beenaji",
+   "district": "Sagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.36,
+   "lng": 79.07,
+   "why": "Jain pilgrimage near Deori",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 273,
+   "name": "Bhumara Temple",
+   "district": "Satna",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 24.4284,
+   "lng": 80.6416,
+   "why": "5th–6th century Gupta Shiva temple site",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 274,
+   "name": "Siddhwat Temple",
+   "district": "Ujjain",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.2239,
+   "lng": 75.7769,
+   "why": "Riverside temple with an old sacred banyan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 275,
+   "name": "Vikramaditya Statue, Ujjain",
+   "district": "Ujjain",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.1825,
+   "lng": 75.7656,
+   "why": "9 m seated bronze king with his nine gems",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 276,
+   "name": "Shahi Mahal, Udaypur",
+   "district": "Vidisha",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.9004,
+   "lng": 78.0597,
+   "why": "1617 mosque and palace ruins near the Udaypur temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

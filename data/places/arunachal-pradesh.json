@@ -2858,6 +2858,86 @@
      "Trekking"
     ]
    }
+  },
+  {
+   "n": 156,
+   "name": "Mishmi Hills",
+   "district": "Lower Dibang Valley",
+   "category": "Hill",
+   "g": "hills",
+   "lat": 28.25,
+   "lng": 96.0,
+   "why": "Hills of the Mishmi people, known for rare babblers and takin",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 157,
+   "name": "Kameng Elephant Reserve",
+   "district": "West Kameng",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 27.0833,
+   "lng": 92.4333,
+   "why": "Elephant forests along the Kameng, with Pakke and Eaglenest",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 158,
+   "name": "Gomsi Archaeological Site",
+   "district": "East Siang",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.07,
+   "lng": 95.33,
+   "why": "Medieval brick ruins on the plains near Pasighat",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 159,
+   "name": "Tamreswari Temple, Paya",
+   "district": "Lohit",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.9485,
+   "lng": 96.0155,
+   "why": "Ruined 1442 temple with a legend of a copper roof",
+   "tier": "gem",
+   "months": [
+    3,
+    11
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Milakatong La",
+   "district": "Tawang",
+   "category": "Pass",
+   "g": "hills",
+   "lat": 27.6833,
+   "lng": 91.95,
+   "why": "Old trade pass near Tawang; permit needed",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

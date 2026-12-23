@@ -749,6 +749,86 @@
     "base": "Ngopa",
     "permit": "Forest permit"
    }
+  },
+  {
+   "n": 39,
+   "name": "Lalsavunga Park, Hlimen",
+   "district": "Aizawl",
+   "category": "Park",
+   "g": "culture",
+   "lat": 23.6716,
+   "lng": 92.7181,
+   "why": "Hilltop park at Hlimen with a glass walk and Aizawl views",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 40,
+   "name": "Kawtchhuah Ropui, Vangchhia",
+   "district": "Champhai",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.2017,
+   "lng": 93.3414,
+   "why": "Carved memorial stones and terraces near Vangchhia, ASI-protected",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 41,
+   "name": "Lianpui Menhirs",
+   "district": "Champhai",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 23.2569,
+   "lng": 93.3497,
+   "why": "114 standing stones, some with carvings, ASI-protected",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 42,
+   "name": "Sakawrhmuituai",
+   "district": "Kolasib",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 23.8518,
+   "lng": 92.7424,
+   "why": "Hill spot about 21.7 km from Aizawl",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 43,
+   "name": "Mizo Hlakungpui Mual",
+   "district": "Champhai",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 23.1619,
+   "lng": 93.2189,
+   "why": "1986 monument to Mizo poets on a hill at Khawbung",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
   }
  ],
  "festivals": [

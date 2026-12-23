@@ -955,6 +955,118 @@
     "vibe": "Plastic-free island; permit from Wandoor jetty",
     "warn": "Open roughly Nov–Apr only"
    }
+  },
+  {
+   "n": 46,
+   "name": "North Andaman",
+   "district": "North and Middle Andaman",
+   "category": "Island",
+   "g": "coast",
+   "lat": 13.25,
+   "lng": 92.93,
+   "why": "Island of Diglipur, Saddle Peak and turtle beaches",
+   "tier": "top",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 47,
+   "name": "Mount Manipur",
+   "district": "South Andaman",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 11.7222,
+   "lng": 92.7328,
+   "why": "Hill where Manipur's exiled leaders of 1891 were held",
+   "tier": "top",
+   "months": [
+    11,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 48,
+   "name": "Rutland Island",
+   "district": "South Andaman",
+   "category": "Island",
+   "g": "coast",
+   "lat": 11.42,
+   "lng": 92.64,
+   "why": "Island of mangrove, reef and quiet beaches south of Port Blair",
+   "tier": "top",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 49,
+   "name": "Viper Island",
+   "district": "South Andaman",
+   "category": "Island",
+   "g": "coast",
+   "lat": 11.661,
+   "lng": 92.697,
+   "why": "Gallows and jail ruins, older than the 1906 Cellular Jail",
+   "tier": "top",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 50,
+   "name": "Campbell Bay National Park",
+   "district": "Nicobar",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 7.1128,
+   "lng": 93.7619,
+   "why": "Rainforest park on Great Nicobar; permit area",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 51,
+   "name": "Galathea National Park",
+   "district": "Nicobar",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 6.923,
+   "lng": 93.833,
+   "why": "Leatherback turtle beach park on Great Nicobar; tribal pass area",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 52,
+   "name": "Middle Andaman",
+   "district": "North and Middle Andaman",
+   "category": "Island",
+   "g": "coast",
+   "lat": 12.5,
+   "lng": 92.8333,
+   "why": "Forested middle island of Rangat and Long Island boats",
+   "tier": "gem",
+   "months": [
+    11,
+    4
+   ],
+   "time": "Full day"
   }
  ],
  "festivals": [

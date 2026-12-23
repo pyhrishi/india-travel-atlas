@@ -1901,6 +1901,534 @@
     "diff": "Moderate",
     "base": "Morni"
    }
+  },
+  {
+   "n": 107,
+   "name": "Sthaneshwar Mahadev Temple",
+   "district": "Kurukshetra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.981,
+   "lng": 76.828,
+   "why": "Shiva temple where Pandavas prayed before the war",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 108,
+   "name": "1857 War Memorial (Azadi ki Pehli Ladai), Ambala",
+   "district": "Ambala",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 30.3219,
+   "lng": 76.8406,
+   "why": "Large museum and memorial of the 1857 uprising",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 109,
+   "name": "Basai Wetland",
+   "district": "Gurugram",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 28.4613,
+   "lng": 76.9844,
+   "why": "Small wetland with winter ducks and waders",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 110,
+   "name": "Najafgarh Lake",
+   "district": "Gurugram",
+   "category": "Wetland",
+   "g": "wildlife",
+   "lat": 28.504,
+   "lng": 76.944,
+   "why": "Shallow lake on the Delhi border, full of flamingos and geese",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 111,
+   "name": "Barsi Gate, Hansi",
+   "district": "Hansi",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.0987,
+   "lng": 75.9643,
+   "why": "14th-century gate, the last left of Hansi's walls",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 112,
+   "name": "Agroha Mound",
+   "district": "Hisar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.3317,
+   "lng": 75.6194,
+   "why": "Mound of layers from the 4th century BCE to the 14th century CE",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 113,
+   "name": "Jahaj Kothi Museum, Hisar",
+   "district": "Hisar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 29.1663,
+   "lng": 75.7206,
+   "why": "1796 house of the Irish adventurer George Thomas",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 114,
+   "name": "Khaparwas Wildlife Sanctuary",
+   "district": "Jhajjar",
+   "category": "Bird sanctuary",
+   "g": "wildlife",
+   "lat": 28.5651,
+   "lng": 76.5273,
+   "why": "Marsh sanctuary near Bhindawas, with winter waterfowl",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 115,
+   "name": "Gurdwara Dhamtan Sahib",
+   "district": "Jind",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 29.7019,
+   "lng": 76.0194,
+   "why": "Large gurdwara where Guru Tegh Bahadur stopped",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 116,
+   "name": "Kalayat Brick Temples",
+   "district": "Kaithal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.6744,
+   "lng": 76.2547,
+   "why": "8th-century brick temples, a rare survival",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 117,
+   "name": "Markandeshwar Temple, Shahabad",
+   "district": "Kurukshetra",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.1785,
+   "lng": 76.8617,
+   "why": "Riverside Shiva temple at Shahabad",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 118,
+   "name": "Shah Quli Khan's Tomb, Narnaul",
+   "district": "Mahendragarh",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 28.0312,
+   "lng": 76.0983,
+   "why": "16th-century octagonal tomb in grey and red stone",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 119,
+   "name": "Choron ki Baoli, Meham",
+   "district": "Rohtak",
+   "category": "Stepwell",
+   "g": "heritage",
+   "lat": 28.9598,
+   "lng": 76.2974,
+   "why": "1658–59 stepwell at Meham",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 120,
+   "name": "Abubshahar Wildlife Sanctuary",
+   "district": "Sirsa",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.8643,
+   "lng": 74.6172,
+   "why": "Desert-edge reserve of the Bishnoi, with blackbuck",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 121,
+   "name": "Devi Lal Herbal Nature Park, Yamunanagar",
+   "district": "Yamunanagar",
+   "category": "Park",
+   "g": "culture",
+   "lat": 30.2706,
+   "lng": 77.4864,
+   "why": "184-acre herbal forest and wetland by the Yamuna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 122,
+   "name": "Sugh Ancient Mound",
+   "district": "Yamunanagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.1419,
+   "lng": 77.3544,
+   "why": "Mound of the ancient city of Srughna on the old Yamuna",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 123,
+   "name": "Herbal Park, Tosham",
+   "district": "Bhiwani",
+   "category": "Park",
+   "g": "culture",
+   "lat": 28.8678,
+   "lng": 75.9222,
+   "why": "Medicinal plant garden below Tosham Hill",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 124,
+   "name": "Mitathal Harappan Site",
+   "district": "Bhiwani",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 28.8919,
+   "lng": 76.1697,
+   "why": "Harappan village mound near Bhiwani",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 125,
+   "name": "Ekalavya Temple, Khandsa",
+   "district": "Gurugram",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 28.422,
+   "lng": 76.99,
+   "why": "Small temple to the archer who gave his thumb",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 126,
+   "name": "Bhim Kund, Gurugram",
+   "district": "Gurugram",
+   "category": "Sacred tank",
+   "g": "temple",
+   "lat": 28.422,
+   "lng": 76.99,
+   "why": "Old tank tied to Bhima, in Gurugram",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 127,
+   "name": "Lohari Ragho Harappan Site",
+   "district": "Hisar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.2747,
+   "lng": 76.0714,
+   "why": "Village on three Harappan mounds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 128,
+   "name": "Punyodaya Tirth, Hansi",
+   "district": "Hansi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 29.0965,
+   "lng": 75.9371,
+   "why": "Jain temple with bronzes dug up at Hansi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 129,
+   "name": "Haryana Rural Antique Museum",
+   "district": "Hisar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 29.15,
+   "lng": 75.7,
+   "why": "Old farm tools and carts at the Haryana farm university",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 130,
+   "name": "Pranpir Badshah tomb",
+   "district": "Hisar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 29.1477,
+   "lng": 75.7165,
+   "why": "14th-century tomb of a Sufi who was Sher Bahlol's disciple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 131,
+   "name": "St. Thomas Church, Hisar",
+   "district": "Hisar",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 29.1486,
+   "lng": 75.7236,
+   "why": "1860s church near Hisar station",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 132,
+   "name": "Bir Bara Ban Wildlife Sanctuary",
+   "district": "Jind",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 29.2917,
+   "lng": 76.2808,
+   "why": "Small forest with deer on the edge of Jind",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 133,
+   "name": "Nabha House",
+   "district": "Kurukshetra",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 29.9667,
+   "lng": 76.8344,
+   "why": "Old temple-topped house of the Nabha rulers",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 134,
+   "name": "Thanesar Pathar Mosque",
+   "district": "Kurukshetra",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 29.9759,
+   "lng": 76.8255,
+   "why": "Carved red stone mosque by Sheikh Chehli's tomb",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 135,
+   "name": "Dehra Temple",
+   "district": "Nuh",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 27.7814,
+   "lng": 76.9187,
+   "why": "Ruined Hindu and Jain temple in the Nuh hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 136,
+   "name": "Kaushalya Dam",
+   "district": "Panchkula",
+   "category": "Dam",
+   "g": "water",
+   "lat": 30.775,
+   "lng": 76.9139,
+   "why": "Dam lake in the Shivalik foothills near Pinjore",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 137,
+   "name": "Hemu's Samadhi Sthal, Panipat",
+   "district": "Panipat",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 29.39,
+   "lng": 76.97,
+   "why": "Spot linked to Hemu's death after the 1556 battle",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 138,
+   "name": "Nahar Wildlife Sanctuary",
+   "district": "Rewari",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 28.4094,
+   "lng": 76.397,
+   "why": "Small dry forest with blackbuck and birds",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 139,
+   "name": "Rohtak Zoo",
+   "district": "Rohtak",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 28.8789,
+   "lng": 76.6358,
+   "why": "Zoo beside Tilyar Lake",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
   }
  ],
  "festivals": [

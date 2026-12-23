@@ -593,6 +593,134 @@
     ],
     "gate": "Trishna"
    }
+  },
+  {
+   "n": 31,
+   "name": "Boxanagar Ruins",
+   "district": "Sepahijala",
+   "category": "Buddhist site",
+   "g": "buddhist",
+   "lat": 23.6164,
+   "lng": 91.1656,
+   "why": "Pala-era stupa and monastery mounds near the border",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 32,
+   "name": "Clouded Leopard National Park",
+   "district": "Sepahijala",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 23.6682,
+   "lng": 91.3225,
+   "why": "Small park within Sepahijala, for clouded leopards",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 33,
+   "name": "Rudrasagar Lake",
+   "district": "Sepahijala",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.504,
+   "lng": 91.315,
+   "why": "Ramsar lake around Neermahal, with winter birds and boat races",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 34,
+   "name": "Chaturdasha Temple",
+   "district": "West Tripura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.8414,
+   "lng": 91.3452,
+   "why": "Old Agartala temple of fourteen gods, busy at Kharchi Puja",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 35,
+   "name": "Pushpabanta Palace, Agartala",
+   "district": "West Tripura",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 23.8535,
+   "lng": 91.2848,
+   "why": "1917 hill palace where Tagore stayed, being made a museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 36,
+   "name": "Montang Valley",
+   "district": "Khowai",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 23.8167,
+   "lng": 91.8167,
+   "why": "Atharamura valley with a small lake and forest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 37,
+   "name": "Bijoy Sagar (Mahadeb Dighi)",
+   "district": "Gomati",
+   "category": "Lake",
+   "g": "water",
+   "lat": 23.538,
+   "lng": 91.499,
+   "why": "Royal tank in Udaipur's old capital",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 38,
+   "name": "Lakshmi Narayan Temple, Agartala",
+   "district": "West Tripura",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 23.8342,
+   "lng": 91.2829,
+   "why": "Agartala temple by Ujjayanta Palace",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

@@ -1814,6 +1814,614 @@
     "veg": true,
     "when": "Lunch"
    }
+  },
+  {
+   "n": 99,
+   "name": "Serai Nurmahal",
+   "district": "Jalandhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.0928,
+   "lng": 75.5943,
+   "why": "1618 inn with a carved red sandstone gate, built for Nur Jahan",
+   "tier": "icon",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 100,
+   "name": "Central Sikh Museum, Amritsar",
+   "district": "Amritsar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 31.6207,
+   "lng": 74.8771,
+   "why": "Paintings, arms and manuscripts by the Golden Temple's clock tower",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 101,
+   "name": "Gurdwara Baba Atal, Amritsar",
+   "district": "Amritsar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.6172,
+   "lng": 74.8772,
+   "why": "Nine-storey tower for Guru Hargobind's nine-year-old son",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 102,
+   "name": "Ram Bagh Palace, Amritsar",
+   "district": "Amritsar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 31.6377,
+   "lng": 74.8772,
+   "why": "Ranjit Singh's summer palace and garden, now a museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 103,
+   "name": "Ramgarhia Bunga",
+   "district": "Amritsar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.6201,
+   "lng": 74.8777,
+   "why": "18th-century watchtowers of a misl chief beside the Golden Temple",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 104,
+   "name": "Sikh Ajaibghar, Balongi",
+   "district": "SAS Nagar",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.73,
+   "lng": 76.68,
+   "why": "Sculptures of Sikh history at Balongi, near Mohali",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 105,
+   "name": "Gurdwara Jyoti Sarup, Fatehgarh Sahib",
+   "district": "Fatehgarh Sahib",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 30.6472,
+   "lng": 76.3931,
+   "why": "Where the younger sons of Guru Gobind Singh were cremated",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 106,
+   "name": "Firozpur Fort",
+   "district": "Firozpur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.946,
+   "lng": 74.598,
+   "why": "1839 hexagonal fort of the British army, opened to the public recently",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 107,
+   "name": "Aqsa Mosque, Qadian",
+   "district": "Gurdaspur",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 31.8189,
+   "lng": 75.3789,
+   "why": "Large mosque of the Ahmadiyya movement's home town",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 108,
+   "name": "Guru Ki Maseet, Sri Hargobindpur",
+   "district": "Gurdaspur",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.6874,
+   "lng": 75.4798,
+   "why": "Mosque built by Guru Hargobind, now cared for as a gurdwara",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 109,
+   "name": "Pandori Dham, Gurdaspur",
+   "district": "Gurdaspur",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.0571,
+   "lng": 75.5023,
+   "why": "Vaishnava seat with Mughal-era frescoes and a Baisakhi fair",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 110,
+   "name": "Khuralgarh Sahib",
+   "district": "Hoshiarpur",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.2722,
+   "lng": 76.3021,
+   "why": "Centre of the Ravidasi community in the Shivalik foothills",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 111,
+   "name": "Dakhni Sarai",
+   "district": "Jalandhar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.1719,
+   "lng": 75.4117,
+   "why": "Handsome Mughal inn of the 1640s near Nakodar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 112,
+   "name": "Tombs of Ustad and Shagird, Nakodar",
+   "district": "Jalandhar",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 31.1283,
+   "lng": 75.4747,
+   "why": "Two tiled Mughal tombs of a teacher and pupil",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 113,
+   "name": "Chaura Bazaar",
+   "district": "Ludhiana",
+   "category": "Market",
+   "g": "culture",
+   "lat": 30.9166,
+   "lng": 75.8569,
+   "why": "Ludhiana's old wholesale market and clock tower area",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 114,
+   "name": "Mattewara Forest",
+   "district": "Ludhiana",
+   "category": "Forest",
+   "g": "wildlife",
+   "lat": 30.99,
+   "lng": 75.98,
+   "why": "Large forest on the Sutlej near Ludhiana",
+   "tier": "top",
+   "months": [
+    11,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 115,
+   "name": "Mughal Serai, Doraha",
+   "district": "Ludhiana",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.7982,
+   "lng": 76.0216,
+   "why": "Mughal inn with traces of painted tiles, seen in Rang De Basanti",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 116,
+   "name": "Atal Setu, Basohli",
+   "district": "Pathankot",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 32.4944,
+   "lng": 75.8236,
+   "why": "592 m cable-stayed bridge over the Ravi near Basohli",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 117,
+   "name": "Guru Gobind Singh Bhawan",
+   "district": "Patiala",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.3595,
+   "lng": 76.4498,
+   "why": "Lotus-like 1967 building in a pool at Punjabi University",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 118,
+   "name": "Nalas Shiva Temple",
+   "district": "Patiala",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.5378,
+   "lng": 76.5811,
+   "why": "Self-formed Shiva temple at Nalas near Rajpura",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 119,
+   "name": "Gurdwara Baba Gurditta, Kiratpur",
+   "district": "Rupnagar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.1819,
+   "lng": 76.571,
+   "why": "Hill shrine to Guru Hargobind's eldest son",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 120,
+   "name": "Gurdwara Patalpuri Sahib",
+   "district": "Rupnagar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.1781,
+   "lng": 76.5633,
+   "why": "Sutlej-side gurdwara where Sikhs scatter ashes",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 121,
+   "name": "Gurdwara Qila Anandgarh Sahib",
+   "district": "Rupnagar",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 31.2317,
+   "lng": 76.5054,
+   "why": "Hill fort of the tenth Guru with a deep stepwell",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 122,
+   "name": "Fateh Burj, Chappar Chiri",
+   "district": "SAS Nagar",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 30.704,
+   "lng": 76.668,
+   "why": "328-ft tower where Banda Bahadur beat Wazir Khan in 1710",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 123,
+   "name": "Saketri Shiv Mandir",
+   "district": "Panchkula",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 30.7519,
+   "lng": 76.841,
+   "why": "Old Shiva temple at the foot of the Kasauli hills",
+   "tier": "top",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 124,
+   "name": "Sarai Amanat Khan",
+   "district": "Tarn Taran",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 31.5108,
+   "lng": 74.6931,
+   "why": "Inn with tiles and calligraphy by the Taj's calligrapher",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 125,
+   "name": "Gurdwara Likhansar Sahib",
+   "district": "Bathinda",
+   "category": "Gurdwara",
+   "g": "temple",
+   "lat": 29.9877,
+   "lng": 75.0793,
+   "why": "Where Guru Gobind Singh threw pens into a pool, at Talwandi Sabo",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 126,
+   "name": "Khanda Museum",
+   "district": "Fatehgarh Sahib",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 30.651,
+   "lng": 76.3936,
+   "why": "Unfinished museum building shaped like a khanda",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 127,
+   "name": "Kotla Nihang Khan Fort",
+   "district": "Rupnagar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.945,
+   "lng": 76.535,
+   "why": "Ruined Pathan fort near Rupnagar tied to Guru Gobind Singh",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 128,
+   "name": "Sadna Qasai Mosque",
+   "district": "Fatehgarh Sahib",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 30.6467,
+   "lng": 76.3839,
+   "why": "Brick mosque ruin linked to the saint-poet Sadna, at Sirhind",
+   "tier": "gem",
+   "months": [
+    1,
+    12
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 129,
+   "name": "Tomb of Shamsher Khan, Batala",
+   "district": "Gurdaspur",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 31.8121,
+   "lng": 75.2134,
+   "why": "1580s eight-sided tomb once set in a tank garden",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 130,
+   "name": "Bajwara Fort",
+   "district": "Hoshiarpur",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 31.5152,
+   "lng": 75.9494,
+   "why": "Old hill-foot fort near Hoshiarpur",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 131,
+   "name": "War Memorial, Kapurthala",
+   "district": "Kapurthala",
+   "category": "Memorial",
+   "g": "heritage",
+   "lat": 31.3701,
+   "lng": 75.3821,
+   "why": "Memorial to Kapurthala's soldiers of the World Wars",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 132,
+   "name": "Lodi Fort, Ludhiana",
+   "district": "Ludhiana",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.9239,
+   "lng": 75.8518,
+   "why": "Lodi-era fort in the city that took the dynasty's name",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 133,
+   "name": "Serai Lashkari Khan",
+   "district": "Ludhiana",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 30.7551,
+   "lng": 76.0901,
+   "why": "Mughal inn of 1667 near Khanna",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 134,
+   "name": "Kathlaur Kaushalya Wildlife Sanctuary",
+   "district": "Pathankot",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 32.2758,
+   "lng": 75.4403,
+   "why": "Ravi-side forest with chital",
+   "tier": "gem",
+   "months": [
+    11,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 135,
+   "name": "Madhopur Headworks",
+   "district": "Pathankot",
+   "category": "Dam",
+   "g": "water",
+   "lat": 32.3767,
+   "lng": 75.6062,
+   "why": "Old canal headworks on the Ravi, a picnic spot",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 136,
+   "name": "Manauli Fort",
+   "district": "SAS Nagar",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 30.6436,
+   "lng": 76.7242,
+   "why": "Mughal-era fort in the middle of a Mohali village",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
   }
  ],
  "festivals": [

@@ -2054,6 +2054,1526 @@
     "veg": true,
     "when": "Early morning"
    }
+  },
+  {
+   "n": 112,
+   "name": "Aggalayya Gutta",
+   "district": "Hanumakonda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.0002,
+   "lng": 79.5706,
+   "why": "Hill with 30-ft Jain figures in Hanamkonda",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 113,
+   "name": "Inavolu Mallikarjuna Temple",
+   "district": "Hanumakonda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.8664,
+   "lng": 79.5457,
+   "why": "Shiva temple with a big yearly fair, near Warangal",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 114,
+   "name": "Padmakshi Temple, Hanamkonda",
+   "district": "Hanumakonda",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.998,
+   "lng": 79.567,
+   "why": "Hilltop goddess shrine with 12th-century Jain figures cut in the rock",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 115,
+   "name": "Akkanna Madanna Temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3753,
+   "lng": 78.4744,
+   "why": "17th-century temple of the Bonalu procession",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 116,
+   "name": "Badshahi Ashurkhana",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3691,
+   "lng": 78.4757,
+   "why": "1590s mourning hall with glowing Persian tile mosaics",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 117,
+   "name": "Balkampet Yellamma Temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4475,
+   "lng": 78.4491,
+   "why": "Yellamma temple with the deity lying in a well below ground",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 118,
+   "name": "Bansilalpet Stepwell",
+   "district": "Hyderabad",
+   "category": "Stepwell",
+   "g": "heritage",
+   "lat": 17.4306,
+   "lng": 78.4931,
+   "why": "Restored 17th-century stepwell with lights and a small museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 119,
+   "name": "Basilica of Our Lady of the Assumption, Secunderabad",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.4421,
+   "lng": 78.5022,
+   "why": "1840s church made a basilica in 2008",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 120,
+   "name": "Birla Science Museum, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.4033,
+   "lng": 78.4706,
+   "why": "Science museum with a dinosaur skeleton and planetarium",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 121,
+   "name": "Char Kaman",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3622,
+   "lng": 78.4747,
+   "why": "Four 1590s arches north of Charminar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 122,
+   "name": "The Golden Threshold",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3883,
+   "lng": 78.4741,
+   "why": "Home of Sarojini Naidu, now a small museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 123,
+   "name": "Hayat Bakshi Mosque, Hayathnagar",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.395,
+   "lng": 78.3961,
+   "why": "1672 mosque and rest-house with a large arcaded court",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 124,
+   "name": "Hill Fort Palace",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.4033,
+   "lng": 78.474,
+   "why": "1915 palace on Naubat Pahad, once the Ritz hotel; seen from outside",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 125,
+   "name": "Jama Mosque, Golconda",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3842,
+   "lng": 78.4038,
+   "why": "1518 mosque by the Golconda gate where Sultan Quli was killed",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 126,
+   "name": "Lumbini Park",
+   "district": "Hyderabad",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.41,
+   "lng": 78.4722,
+   "why": "Boat jetty and laser show on Hussain Sagar",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 127,
+   "name": "Moazzam Jahi Market",
+   "district": "Hyderabad",
+   "category": "Market",
+   "g": "culture",
+   "lat": 17.3845,
+   "lng": 78.4751,
+   "why": "1935 stone market with a clock tower, known for fruit ice cream",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 128,
+   "name": "Monda Market",
+   "district": "Hyderabad",
+   "category": "Market",
+   "g": "culture",
+   "lat": 17.4342,
+   "lng": 78.4967,
+   "why": "1870s market street of vegetables, spices and pooja goods",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 129,
+   "name": "Public Gardens, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 17.3982,
+   "lng": 78.4695,
+   "why": "1846 garden with the Jubilee Hall and State Museum",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 130,
+   "name": "Purana Pul",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3676,
+   "lng": 78.4583,
+   "why": "1578 bridge over the Musi, the city's first",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 131,
+   "name": "Raymond's Tomb",
+   "district": "Hyderabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.3648,
+   "lng": 78.5152,
+   "why": "Hilltop tomb of the French general Raymond",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 132,
+   "name": "Sanjeevaiah Park",
+   "district": "Hyderabad",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.4328,
+   "lng": 78.4757,
+   "why": "Lakeside park with a 291-ft flagpole and rose garden",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 133,
+   "name": "Shrine of Our Lady of Health, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.407,
+   "lng": 78.4561,
+   "why": "Eight-sided 19th-century Khairatabad church",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 134,
+   "name": "Sitaram Bagh temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3843,
+   "lng": 78.457,
+   "why": "Rama temple mixing several Indian and European styles",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 135,
+   "name": "Spanish Mosque",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.4438,
+   "lng": 78.4726,
+   "why": "1906 mosque with Spanish-style arches and spires in Begumpet",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 136,
+   "name": "St Joseph's Cathedral, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.393,
+   "lng": 78.473,
+   "why": "1870s cathedral at Gunfoundry with Italian bells",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 137,
+   "name": "Statue of B. R. Ambedkar, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.4133,
+   "lng": 78.4675,
+   "why": "125-ft Ambedkar over a Parliament-shaped base",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 138,
+   "name": "Sudha Cars Museum",
+   "district": "Hyderabad",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.357,
+   "lng": 78.4544,
+   "why": "Museum of cars shaped like shoes, balls and handbags",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 139,
+   "name": "Toli Masjid",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3746,
+   "lng": 78.439,
+   "why": "1671 Qutb Shahi mosque with carved minarets at Karwan",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 140,
+   "name": "Ujjaini Mahakali Temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4367,
+   "lng": 78.4911,
+   "why": "1815 temple at the centre of Secunderabad Bonalu",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 141,
+   "name": "Dubba Rajanna Temple, Pembatla",
+   "district": "Jagtial",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.8703,
+   "lng": 78.9378,
+   "why": "Old Shiva temple by the Godavari",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 142,
+   "name": "Korutla Stepwell",
+   "district": "Jagtial",
+   "category": "Stepwell",
+   "g": "heritage",
+   "lat": 18.8192,
+   "lng": 78.7149,
+   "why": "Chalukya-era stepwell in the middle of Korutla",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 143,
+   "name": "Kaulas Fort",
+   "district": "Kamareddy",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 18.3225,
+   "lng": 77.6981,
+   "why": "Deserted hill fort of the 9th century onward",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 144,
+   "name": "Bommalagutta",
+   "district": "Karimnagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.5536,
+   "lng": 79.0153,
+   "why": "Rock with a 10th-century inscription in three languages and Jain figures",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 145,
+   "name": "Jamalapuram Temple",
+   "district": "Khammam",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.8317,
+   "lng": 80.5198,
+   "why": "Hill Venkateswara temple called Telangana's Chinna Tirupati",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 146,
+   "name": "Kumuram Bheem Tribal Museum",
+   "district": "Kumuram Bheem Asifabad",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 19.3678,
+   "lng": 79.161,
+   "why": "Museum and memorial to the Gond leader at Jodeghat",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 147,
+   "name": "Gollathagudi, Alwanpally",
+   "district": "Mahabubnagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.7596,
+   "lng": 78.2031,
+   "why": "Rare 7th–8th century brick Jain temple, 65 ft tall",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 148,
+   "name": "Gudem Satyanarayana Swamy Temple",
+   "district": "Mancherial",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.9059,
+   "lng": 79.1723,
+   "why": "Hill temple near the Godavari, like Annavaram",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 149,
+   "name": "Pranahita Wildlife Sanctuary",
+   "district": "Mancherial",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 19.0256,
+   "lng": 79.9053,
+   "why": "Teak forest and river cliffs along the Pranahita, with blackbuck",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 150,
+   "name": "Moula Ali Hill",
+   "district": "Medchal-Malkajgiri",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 17.4672,
+   "lng": 78.5567,
+   "why": "Granite dome with a hilltop shrine to Ali",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 151,
+   "name": "Rashtrapati Nilayam",
+   "district": "Medchal-Malkajgiri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.5046,
+   "lng": 78.5215,
+   "why": "President's southern retreat, with gardens open to visitors",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 152,
+   "name": "Devunigutta Temple, Kothur",
+   "district": "Mulugu",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.1152,
+   "lng": 80.037,
+   "why": "6th-century hill temple of stone blocks light enough to float",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 153,
+   "name": "Mudumal Megalithic Menhirs",
+   "district": "Narayanpet",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 16.3793,
+   "lng": 77.4109,
+   "why": "3,000-year-old standing stones up to 14 ft tall, on UNESCO's tentative list",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 154,
+   "name": "Himayat Sagar",
+   "district": "Rangareddy",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.3,
+   "lng": 78.35,
+   "why": "1927 reservoir south-west of Hyderabad with a long bund",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 155,
+   "name": "Hyderabad Botanical Garden",
+   "district": "Rangareddy",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 17.455,
+   "lng": 78.357,
+   "why": "Kondapur garden of theme groves and medicinal plants",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 156,
+   "name": "Karmanghat Hanuman Temple",
+   "district": "Rangareddy",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3397,
+   "lng": 78.5247,
+   "why": "12th-century Hanuman temple at Karmanghat",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 157,
+   "name": "Kothwalguda Eco Park",
+   "district": "Rangareddy",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.3159,
+   "lng": 78.3732,
+   "why": "Theme eco-park by Himayat Sagar with a walk-in aviary",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 158,
+   "name": "Mir Alam Tank",
+   "district": "Rangareddy",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.35,
+   "lng": 78.4333,
+   "why": "1806 reservoir with a dam of 21 arches, beside the zoo",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 159,
+   "name": "Sanghi Temple",
+   "district": "Rangareddy",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.2668,
+   "lng": 78.6758,
+   "why": "Hilltop marble temple on the way to Ramoji Film City",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Sri Peddamma Thalli Temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4306,
+   "lng": 78.405,
+   "why": "Jubilee Hills goddess temple with a five-storey gopuram",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 161,
+   "name": "Ameenpur Lake",
+   "district": "Sangareddy",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.5242,
+   "lng": 78.3306,
+   "why": "India's first lake to be made a biodiversity heritage site",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 162,
+   "name": "Heritage Jail Museum",
+   "district": "Sangareddy",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 17.6302,
+   "lng": 78.0868,
+   "why": "1796 jail where visitors can pay to spend a day inside",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 163,
+   "name": "Ramalingeswara Temple, Nandikandi",
+   "district": "Sangareddy",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.6101,
+   "lng": 77.9919,
+   "why": "11th-century star-plan temple with richly carved pillars",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 164,
+   "name": "Wargal Saraswati Temple",
+   "district": "Siddipet",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.7761,
+   "lng": 78.6153,
+   "why": "Hill temple to Saraswati where children start to write",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 165,
+   "name": "Yogananda Lakshmi Narasimha Temple, Arvapally",
+   "district": "Suryapet",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 16.72,
+   "lng": 79.82,
+   "why": "Old temple of a calm, seated Narasimha",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 166,
+   "name": "Surendrapuri",
+   "district": "Yadadri Bhuvanagiri",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.565,
+   "lng": 78.9444,
+   "why": "Sculpture park of temple replicas and epic scenes near Yadagirigutta",
+   "tier": "top",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Kakatiya Zoological Park",
+   "district": "Hanumakonda",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 17.9928,
+   "lng": 79.5589,
+   "why": "Zoo in Hanamkonda set beside a small forest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 168,
+   "name": "Waddepally Lake",
+   "district": "Hanumakonda",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.9937,
+   "lng": 79.5209,
+   "why": "Hanamkonda lake with a bund for evening walks",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 169,
+   "name": "Armenian cemetery in Hyderabad",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.341,
+   "lng": 78.4897,
+   "why": "300-year-old Armenian graves at Uppuguda",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 170,
+   "name": "Asman Garh Palace",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.3681,
+   "lng": 78.5157,
+   "why": "1885 hilltop palace built like a European castle",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 171,
+   "name": "CSI Garrison Wesley Church",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.4788,
+   "lng": 78.5149,
+   "why": "1880s church of the Secunderabad garrison",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 172,
+   "name": "Goshamahal Baradari",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3823,
+   "lng": 78.4703,
+   "why": "1682 pavilion, now a Masonic lodge",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 173,
+   "name": "Hare Krishna Golden Temple",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4112,
+   "lng": 78.4298,
+   "why": "Temple with a gold-covered deity house on a Banjara Hills rock",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 174,
+   "name": "Jagannath Temple, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4152,
+   "lng": 78.4262,
+   "why": "2009 sandstone copy of Puri's temple in Banjara Hills",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 175,
+   "name": "Jalagam Vengal Rao Park",
+   "district": "Hyderabad",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.4226,
+   "lng": 78.4488,
+   "why": "Banjara Hills park with a lake and children's area",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 176,
+   "name": "Jama Masjid, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3622,
+   "lng": 78.475,
+   "why": "1597 Qutb Shahi mosque by Charminar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 177,
+   "name": "Khursheed Jah Devdi",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.3581,
+   "lng": 78.4664,
+   "why": "Decaying Paigah mansion with tall Greek columns",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 178,
+   "name": "King Kothi Palace",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.3928,
+   "lng": 78.4808,
+   "why": "Last home of the seventh Nizam, part now a hospital",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 179,
+   "name": "Kulsum Begum Masjid",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3752,
+   "lng": 78.4433,
+   "why": "17th-century mosque of a Qutb Shahi princess",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 180,
+   "name": "Musheerabad Mosque",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.4183,
+   "lng": 78.4978,
+   "why": "Qutb Shahi mosque with two ornate minarets",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 181,
+   "name": "Nizamia Observatory",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.4317,
+   "lng": 78.4525,
+   "why": "1901 observatory that helped map the stars",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 182,
+   "name": "Parsi Fire Temple, Secunderabad",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.4403,
+   "lng": 78.4881,
+   "why": "1847 Parsi fire temple on MG Road; Parsis only inside",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 183,
+   "name": "Pathargatti",
+   "district": "Hyderabad",
+   "category": "Market",
+   "g": "culture",
+   "lat": 17.3635,
+   "lng": 78.475,
+   "why": "Arcaded stone street of pearl shops",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 184,
+   "name": "Premamati Mosque",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.3795,
+   "lng": 78.3796,
+   "why": "Mosque by the Taramati Baradari",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 185,
+   "name": "Ranganathaswamy Temple, Jiyaguda",
+   "district": "Hyderabad",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3695,
+   "lng": 78.4511,
+   "why": "400-year-old Ranganatha temple by the Musi",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 186,
+   "name": "Saidani Ma Tomb",
+   "district": "Hyderabad",
+   "category": "Monument",
+   "g": "heritage",
+   "lat": 17.4267,
+   "lng": 78.4871,
+   "why": "1880s white tomb near Tank Bund",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 187,
+   "name": "Saifabad Palace",
+   "district": "Hyderabad",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 17.4099,
+   "lng": 78.469,
+   "why": "1888 palace with European arches in the Secretariat area",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 188,
+   "name": "Sardar Mahal",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.3609,
+   "lng": 78.4764,
+   "why": "1900 European-style mansion near Charminar, being restored",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 189,
+   "name": "Secunderabad Clock Tower",
+   "district": "Hyderabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 17.4408,
+   "lng": 78.4985,
+   "why": "1890s tower in a small park",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 190,
+   "name": "Shaikpet Sarai",
+   "district": "Hyderabad",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 17.4063,
+   "lng": 78.3966,
+   "why": "Qutb Shahi mosque, rest-house and tomb near Golconda",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 191,
+   "name": "St. George's Church, Hyderabad",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.3934,
+   "lng": 78.4771,
+   "why": "1844 church at Abids",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 192,
+   "name": "St. John's Church, Secunderabad",
+   "district": "Hyderabad",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.4428,
+   "lng": 78.5066,
+   "why": "1813 church, Secunderabad's oldest",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 193,
+   "name": "Sultan Bazar",
+   "district": "Hyderabad",
+   "category": "Market",
+   "g": "culture",
+   "lat": 17.3833,
+   "lng": 78.4833,
+   "why": "Old cloth and book market, once the British Residency's bazaar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 194,
+   "name": "Kakatiya Trikutalayam Mutharam",
+   "district": "Jangaon",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.7319,
+   "lng": 79.234,
+   "why": "Kakatiya triple-shrine temple",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 195,
+   "name": "Koil Sagar Dam",
+   "district": "Mahabubnagar",
+   "category": "Dam",
+   "g": "water",
+   "lat": 16.7078,
+   "lng": 77.7764,
+   "why": "Dam between two hills near Deverakadra",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 196,
+   "name": "Fox Sagar Lake",
+   "district": "Medchal-Malkajgiri",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.524,
+   "lng": 78.47,
+   "why": "1897 lake at Jeedimetla",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 197,
+   "name": "Holy Trinity Church, Bolarum",
+   "district": "Medchal-Malkajgiri",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 17.5167,
+   "lng": 78.5236,
+   "why": "1847 Bolarum church built with a gift from Queen Victoria",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 198,
+   "name": "Hyderabad Kalibari",
+   "district": "Medchal-Malkajgiri",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.4875,
+   "lng": 78.531,
+   "why": "1974 Kali temple of the city's Bengalis",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 199,
+   "name": "Snow World",
+   "district": "Medchal-Malkajgiri",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.5149,
+   "lng": 78.4809,
+   "why": "Indoor snow park near Indira Park",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 200,
+   "name": "Deval Masjid, Bodhan",
+   "district": "Nizamabad",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 18.6635,
+   "lng": 77.8854,
+   "why": "Old pillared temple turned into a mosque in the 14th century, at Bodhan",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 201,
+   "name": "Ashtalakshmi Temple, Hyderabad",
+   "district": "Rangareddy",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.3647,
+   "lng": 78.5479,
+   "why": "1996 temple with all eight forms of Lakshmi at Kothapet",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 202,
+   "name": "Biodiversity Park, Gachibowli",
+   "district": "Rangareddy",
+   "category": "Park",
+   "g": "culture",
+   "lat": 17.4286,
+   "lng": 78.3752,
+   "why": "Park of native trees and a frame of rocks by HITEC City",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 203,
+   "name": "Neknampur Lake",
+   "district": "Rangareddy",
+   "category": "Lake",
+   "g": "water",
+   "lat": 17.3839,
+   "lng": 78.3703,
+   "why": "Lake cleaned with a floating wetland",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 204,
+   "name": "Singur Dam",
+   "district": "Sangareddy",
+   "category": "Dam",
+   "g": "water",
+   "lat": 17.7496,
+   "lng": 77.9278,
+   "why": "Manjira reservoir, Hyderabad's drinking water",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 205,
+   "name": "Saraswathi Kshetramu, Ananthasagar",
+   "district": "Siddipet",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 18.2058,
+   "lng": 78.9881,
+   "why": "Saraswati temple beside rock caves at Ananthasagar",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 206,
+   "name": "Govindarajula Gutta",
+   "district": "Warangal",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 17.9758,
+   "lng": 79.6044,
+   "why": "Rocky hill in the heart of Warangal with a Govindaraja shrine",
+   "tier": "gem",
+   "months": [
+    10,
+    3
+   ],
+   "time": "1 hr"
   }
  ],
  "festivals": [

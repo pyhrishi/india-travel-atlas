@@ -2436,6 +2436,1062 @@
     ],
     "warn": "High passes close for snow and landslides; check road status and carry permits"
    }
+  },
+  {
+   "n": 119,
+   "name": "Baisaran Valley",
+   "district": "Anantnag",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 34.0031,
+   "lng": 75.3339,
+   "why": "Pine-ringed meadow above Pahalgam; check local access advice before going",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 120,
+   "name": "Gadsar Lake",
+   "district": "Bandipora",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.4217,
+   "lng": 75.0573,
+   "why": "High lake on the Kashmir Great Lakes trek, ringed with flowers",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 121,
+   "name": "Satsar Lakes",
+   "district": "Ganderbal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.4617,
+   "lng": 74.9979,
+   "why": "Chain of seven small lakes on the Great Lakes trek",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 122,
+   "name": "Tulail Valley",
+   "district": "Bandipora",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 34.5561,
+   "lng": 75.0542,
+   "why": "Far Gurez valley of log villages by the Kishanganga",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 123,
+   "name": "Parihaspora Ruins",
+   "district": "Baramulla",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1333,
+   "lng": 74.6333,
+   "why": "Lalitaditya's 8th-century capital, now huge stone bases on a plateau",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 124,
+   "name": "Nilnag Lake",
+   "district": "Budgam",
+   "category": "Lake",
+   "g": "water",
+   "lat": 33.8558,
+   "lng": 74.6924,
+   "why": "Spring-fed forest lake above Yusmarg",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 125,
+   "name": "Padri (Bhal Padri), Bhaderwah",
+   "district": "Doda",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 32.9439,
+   "lng": 75.8416,
+   "why": "High pasture near Bhaderwah with a Naga temple",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 126,
+   "name": "Lal Draman",
+   "district": "Doda",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 33.1894,
+   "lng": 75.5131,
+   "why": "Bowl-shaped meadow at the foot of the Doda hills",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 127,
+   "name": "Nundkol Lake",
+   "district": "Ganderbal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.4179,
+   "lng": 74.9357,
+   "why": "Glacial lake at the foot of Harmukh, beside Gangabal",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 128,
+   "name": "Sind Valley",
+   "district": "Ganderbal",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 34.2892,
+   "lng": 74.8125,
+   "why": "Valley of Sonamarg, Kangan and the road to Zoji La",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 129,
+   "name": "Akhnoor Fort",
+   "district": "Jammu",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 32.8963,
+   "lng": 74.7407,
+   "why": "Two-storey fort on the Chenab, begun in 1762",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 130,
+   "name": "Dogra Art Museum, Jammu",
+   "district": "Jammu",
+   "category": "Museum",
+   "g": "culture",
+   "lat": 32.7389,
+   "lng": 74.875,
+   "why": "Basohli paintings and Dogra arms in Mubarak Mandi's Pink Hall",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 131,
+   "name": "Jambu Zoo",
+   "district": "Jammu",
+   "category": "Zoo",
+   "g": "wildlife",
+   "lat": 32.7919,
+   "lng": 74.8927,
+   "why": "Large forest zoo at Nagrota, opened in 2023",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 132,
+   "name": "Sukrala Mata Mandir",
+   "district": "Kathua",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.6533,
+   "lng": 75.588,
+   "why": "Hill goddess temple above Billawar",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 133,
+   "name": "Hirpora Wildlife Sanctuary",
+   "district": "Kulgam",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 33.5989,
+   "lng": 74.6156,
+   "why": "Pir Panjal reserve on the Mughal Road, home to markhor",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 134,
+   "name": "Siar Baba Waterfall",
+   "district": "Reasi",
+   "category": "Waterfall",
+   "g": "water",
+   "lat": 33.14,
+   "lng": 74.55,
+   "why": "About 100 m fall beside the Chenab near Reasi",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 135,
+   "name": "Anji Khad Rail Bridge",
+   "district": "Reasi",
+   "category": "Viewpoint",
+   "g": "hills",
+   "lat": 33.0811,
+   "lng": 74.9128,
+   "why": "India's first cable-stayed rail bridge, 331 m above the river bed",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 136,
+   "name": "Bhimgarh Fort",
+   "district": "Reasi",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 33.08,
+   "lng": 74.83,
+   "why": "Zorawar Singh's hill fort above Reasi",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 137,
+   "name": "Deva Mai Temple, Katra",
+   "district": "Reasi",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 32.972,
+   "lng": 74.8949,
+   "why": "Birthplace shrine on the old Vaishno Devi path",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 138,
+   "name": "Badamwari Garden",
+   "district": "Srinagar",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 34.1114,
+   "lng": 74.8217,
+   "why": "Almond garden where Srinagar marks the first bloom of spring",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 139,
+   "name": "Burzahom Neolithic Site",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1699,
+   "lng": 74.8668,
+   "why": "Neolithic pit-dwelling site on a karewa above Dal Lake",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 140,
+   "name": "Char Chinar",
+   "district": "Srinagar",
+   "category": "Island",
+   "g": "water",
+   "lat": 34.1004,
+   "lng": 74.8663,
+   "why": "Tiny Dal Lake island with four chinar trees",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 141,
+   "name": "Dastgeer Sahib",
+   "district": "Srinagar",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.093,
+   "lng": 74.8175,
+   "why": "Green-and-white Khanyar shrine, rebuilt after a 2012 fire",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 142,
+   "name": "Lal Chowk, Srinagar",
+   "district": "Srinagar",
+   "category": "Market",
+   "g": "culture",
+   "lat": 34.0712,
+   "lng": 74.8106,
+   "why": "Srinagar's central square with its clock tower",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 143,
+   "name": "Makhdoom Sahib Shrine, Srinagar",
+   "district": "Srinagar",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.1036,
+   "lng": 74.8152,
+   "why": "Hill shrine of Srinagar's patron saint, by ropeway or steps",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 144,
+   "name": "Mazar-i-Salatin (Budshah Tomb), Srinagar",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.095,
+   "lng": 74.8061,
+   "why": "15th-century royal graveyard with the brick tomb of Zain-ul-Abidin's mother",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 145,
+   "name": "Naseem Bagh",
+   "district": "Srinagar",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 34.138,
+   "lng": 74.838,
+   "why": "Akbar-era chinar grove by Hazratbal, inside the university",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 146,
+   "name": "Pandrethan Shiva Temple",
+   "district": "Srinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0564,
+   "lng": 74.8608,
+   "why": "10th-century temple in a tank inside the cantonment",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 147,
+   "name": "Pathar Mosque",
+   "district": "Srinagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.0919,
+   "lng": 74.8058,
+   "why": "Nur Jahan's 1623 grey limestone mosque",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 148,
+   "name": "Raghunath Temple, Srinagar",
+   "district": "Srinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0857,
+   "lng": 74.8054,
+   "why": "Dogra-era Rama temple on the Jhelum at Habba Kadal",
+   "tier": "top",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 149,
+   "name": "Salim Ali National Park (City Forest)",
+   "district": "Srinagar",
+   "category": "National park",
+   "g": "wildlife",
+   "lat": 34.081,
+   "lng": 74.804,
+   "why": "Forest below Zabarwan with the Kashmir stag; now a city forest park",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 150,
+   "name": "Surinsar–Mansar Wildlife Sanctuary",
+   "district": "Udhampur",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 32.75,
+   "lng": 75.2,
+   "why": "Sanctuary between two Shivalik lakes",
+   "tier": "top",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 151,
+   "name": "Mamal Temple",
+   "district": "Anantnag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0098,
+   "lng": 75.3118,
+   "why": "Small old stone temple above the Lidder at Pahalgam",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 152,
+   "name": "Shiva Bhagwati Temple Akingam",
+   "district": "Anantnag",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 33.7,
+   "lng": 75.33,
+   "why": "Kashmiri Pandit pilgrimage shrine near Achabal",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 153,
+   "name": "Limber Wildlife Sanctuary",
+   "district": "Baramulla",
+   "category": "Wildlife",
+   "g": "wildlife",
+   "lat": 34.1872,
+   "lng": 74.16,
+   "why": "Pir Panjal forest that shelters the markhor",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 154,
+   "name": "Shankaragaurishvara Temple",
+   "district": "Baramulla",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.1578,
+   "lng": 74.5569,
+   "why": "9th-century Shiva temple at Pattan, built by King Shankaravarman",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 155,
+   "name": "St. Joseph's Catholic Church (Baramulla)",
+   "district": "Baramulla",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 34.2036,
+   "lng": 74.3521,
+   "why": "1891 church and mission at Baramulla",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 156,
+   "name": "Aga Sahib Shrine",
+   "district": "Budgam",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.015,
+   "lng": 74.722,
+   "why": "Shia shrine in Budgam with papier-mâché work",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 157,
+   "name": "Khanpursar",
+   "district": "Ganderbal",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.2061,
+   "lng": 74.6758,
+   "why": "Shallow lake off the Srinagar–Ganderbal road known for lotus",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 158,
+   "name": "Hari Niwas Palace",
+   "district": "Jammu",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 32.7464,
+   "lng": 74.8725,
+   "why": "Early 20th-century palace over the Tawi, now a hotel",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 159,
+   "name": "Manda Harappan Site",
+   "district": "Jammu",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 32.9333,
+   "lng": 74.8,
+   "why": "Northernmost known Harappan site, on the Chenab at Akhnoor",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 160,
+   "name": "Hiranagar Fort",
+   "district": "Kathua",
+   "category": "Fort",
+   "g": "heritage",
+   "lat": 32.4618,
+   "lng": 75.2582,
+   "why": "Border-town fort of the Dogra kings",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 161,
+   "name": "K.K. Birla Garden",
+   "district": "Kathua",
+   "category": "Garden",
+   "g": "culture",
+   "lat": 32.3947,
+   "lng": 75.5153,
+   "why": "Small botanical garden at Kathua",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 162,
+   "name": "Brammah Massif",
+   "district": "Kishtwar",
+   "category": "Peak",
+   "g": "hills",
+   "lat": 33.5063,
+   "lng": 76.0512,
+   "why": "6,416 m massif above Kishtwar town's valley",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Half day"
+  },
+  {
+   "n": 163,
+   "name": "Devigol",
+   "district": "Kishtwar",
+   "category": "Meadow",
+   "g": "hills",
+   "lat": 33.145,
+   "lng": 75.9651,
+   "why": "High meadow settlement in Kishtwar's Patnazi",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 164,
+   "name": "Marwah Valley",
+   "district": "Kishtwar",
+   "category": "Valley",
+   "g": "hills",
+   "lat": 33.8168,
+   "lng": 75.9155,
+   "why": "Remote valley with hot springs beside Warwan",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 165,
+   "name": "Nandan Sar Lake",
+   "district": "Poonch",
+   "category": "Lake",
+   "g": "water",
+   "lat": 33.5589,
+   "lng": 74.5258,
+   "why": "Largest of the lakes near Pir Panjal pass, reached on foot",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "Full day"
+  },
+  {
+   "n": 166,
+   "name": "Ancient Temple, Ladhoo",
+   "district": "Pulwama",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 33.9922,
+   "lng": 74.9936,
+   "why": "Small stone temple standing in a spring pond",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 167,
+   "name": "Jwala Ji Temple, Khrew",
+   "district": "Pulwama",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0217,
+   "lng": 74.9949,
+   "why": "Hill shrine at Khrew with a yearly July fair",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 168,
+   "name": "Aali Masjid, Srinagar",
+   "district": "Srinagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.1049,
+   "lng": 74.7942,
+   "why": "Large wooden mosque of the 1470s at the Eidgah",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 169,
+   "name": "Akhund Mullah Shah Mosque",
+   "district": "Srinagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.1036,
+   "lng": 74.8174,
+   "why": "1649 stone mosque built for Dara Shikoh's teacher, below Hari Parbat",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 170,
+   "name": "Anchar Lake",
+   "district": "Srinagar",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.15,
+   "lng": 74.7833,
+   "why": "Marshy lake at Soura, once joined to Dal",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 171,
+   "name": "Habba Kadal Bridge",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.082,
+   "lng": 74.806,
+   "why": "1551 wooden bridge site, centre of old Srinagar life",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 172,
+   "name": "Holy Family Catholic Church (Srinagar)",
+   "district": "Srinagar",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 34.0746,
+   "lng": 74.819,
+   "why": "1896 Catholic church on Maulana Azad Road",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 173,
+   "name": "Imambara Zadibal",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1108,
+   "lng": 74.8029,
+   "why": "Kashmir's oldest imambara, first built in 1518",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 174,
+   "name": "Kathi Darwaza",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1037,
+   "lng": 74.8215,
+   "why": "Main gate of Akbar's walled town, with a Persian inscription",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 175,
+   "name": "Khushal Sar",
+   "district": "Srinagar",
+   "category": "Lake",
+   "g": "water",
+   "lat": 34.1115,
+   "lng": 74.7994,
+   "why": "Old-city lake being cleared by local volunteers",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "2 hrs"
+  },
+  {
+   "n": 176,
+   "name": "Madin Sahib",
+   "district": "Srinagar",
+   "category": "Mosque",
+   "g": "temple",
+   "lat": 34.117,
+   "lng": 74.8101,
+   "why": "15th-century mosque and tomb once covered in glazed tiles",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 177,
+   "name": "Malkha Cemetery",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.1004,
+   "lng": 74.8186,
+   "why": "Srinagar's old burial ground below Hari Parbat",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 178,
+   "name": "Roza Bal",
+   "district": "Srinagar",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.0942,
+   "lng": 74.8164,
+   "why": "Small Khanyar shrine that some claim is Jesus's tomb",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
+  },
+  {
+   "n": 179,
+   "name": "Sheikh Bagh Cemetery, Srinagar",
+   "district": "Srinagar",
+   "category": "Heritage",
+   "g": "heritage",
+   "lat": 34.0706,
+   "lng": 74.8128,
+   "why": "Old British cemetery of the Dogra period",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 180,
+   "name": "Sher Garhi Palace",
+   "district": "Srinagar",
+   "category": "Palace",
+   "g": "heritage",
+   "lat": 34.0723,
+   "lng": 74.8062,
+   "why": "18th-century Afghan and Dogra palace on the Jhelum",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "1–2 hrs"
+  },
+  {
+   "n": 181,
+   "name": "St. Luke's Church, Srinagar",
+   "district": "Srinagar",
+   "category": "Church",
+   "g": "heritage",
+   "lat": 34.0779,
+   "lng": 74.8306,
+   "why": "1896 church below Shankaracharya Hill, reopened in 2021",
+   "tier": "gem",
+   "months": [
+    4,
+    10
+   ],
+   "time": "30 min"
+  },
+  {
+   "n": 182,
+   "name": "Vichar Nag Temple",
+   "district": "Srinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.1344,
+   "lng": 74.8055,
+   "why": "Old spring and Shiva temple on Srinagar's north side",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 183,
+   "name": "Zeashta Devi Shrine",
+   "district": "Srinagar",
+   "category": "Temple",
+   "g": "temple",
+   "lat": 34.0782,
+   "lng": 74.8726,
+   "why": "Spring-side goddess shrine below the Zabarwan hills",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "1 hr"
+  },
+  {
+   "n": 184,
+   "name": "Ziyarat Naqshband Sahab",
+   "district": "Srinagar",
+   "category": "Dargah",
+   "g": "temple",
+   "lat": 34.0967,
+   "lng": 74.8128,
+   "why": "1633 shrine in wood and papier-mâché",
+   "tier": "gem",
+   "months": [
+    10,
+    4
+   ],
+   "time": "45 min"
   }
  ],
  "festivals": [
